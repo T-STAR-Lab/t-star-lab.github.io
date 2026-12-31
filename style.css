@@ -72,10 +72,7 @@ html:lang(zh) .intro h1 {
   text-wrap: pretty;
 }
 .mission:lang(zh) { line-height: 1.9; text-wrap: balance; }
-@media (min-width: 800px) {
-  .mission:lang(zh) span { display: block; }
-}
-.mission a { color: var(--purple); text-decoration: underline; text-decoration-color: #c2accf; text-underline-offset: 4px; }
+.mission a { color: var(--purple); text-decoration: underline; text-decoration-color: #c2accf; text-underline-offset: 4px; white-space: nowrap; }
 .social-link {
   display: flex;
   align-items: center;
@@ -192,8 +189,9 @@ html:lang(zh) #pi-name { font: 600 25px/1.25 var(--sans); }
 /* Research topics */
 .directions { margin-block: 46px 68px; }
 #focus-areas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 4%; padding-top: 26px; }
-.topic-figure { aspect-ratio: 1.6; width: 100%; margin-bottom: 21px; }
+.topic-figure { aspect-ratio: 16 / 9; width: 100%; margin-bottom: 21px; }
 .topic-figure img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.direction[data-area="safety"] .topic-figure img { inset-block: 6% auto; height: 92%; }
 .direction h3 { font-size: clamp(17px, 1.47vw, 20px); }
 .direction p { margin-top: 9px; font-size: 15px; line-height: 1.65; }
 .direction p:lang(zh) { line-height: 1.85; }
@@ -234,8 +232,7 @@ html:lang(zh) #pi-name { font: 600 25px/1.25 var(--sans); }
   #focus-areas { grid-template-columns: 1fr; padding: 0; }
   .direction { display: grid; grid-template-columns: 34% minmax(0,1fr); gap: 5%; align-items: center; padding-block: 23px; }
   .direction + .direction { border-top: 1px solid var(--line); }
-  .topic-figure { margin: 0; aspect-ratio: 1.75; }
-  .direction[data-area="safety"] .topic-figure { aspect-ratio: 920 / 646; }
+  .topic-figure { margin: 0; }
   .direction h3 { font-size: 19px; }
 }
 @media (max-width: 680px) {
