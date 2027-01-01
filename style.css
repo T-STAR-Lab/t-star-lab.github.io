@@ -442,10 +442,10 @@ footer { background: var(--wash); border-top: 1px solid var(--line); }
 .student-photo.jinzhe { object-position: center 12%; }
 .student-photo.jiaao { object-position: center 75%; object-view-box: inset(34% 26% 30% 26%); }
 .student-photo.yiyang { object-position: center 75%; object-view-box: inset(32% 27% 33.5% 27%); }
-.student-photo.xiaoyang { object-position: center top; }
+.student-photo.yu, .student-photo.xiaoyang { object-position: center top; }
 .student-photo.shengfang { object-position: center bottom; object-view-box: inset(29% 18% 31% 36%); }
-.student-photo.haoran { object-position: center 48%; }
-.student-photo.zhiyun { object-fit: contain; }
+.student-photo.haoran, .student-photo.zhiyun { object-fit: contain; }
+.student-photo.zhiyun { padding-top: 4%; }
 .student-photo.rui { object-position: center 6%; }
 .winter { filter: brightness(1.24); }
 .student-list h3 { font-size: 17px; letter-spacing: -.015em; font-weight: 550; }
