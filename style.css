@@ -72,7 +72,6 @@ html:lang(zh) .intro h1 {
   text-wrap: pretty;
 }
 .mission:lang(zh) { line-height: 1.9; text-wrap: balance; }
-.mission a { color: var(--purple); text-decoration: underline; text-decoration-color: #c2accf; text-underline-offset: 4px; white-space: nowrap; }
 .social-link {
   display: flex;
   align-items: center;
@@ -446,6 +445,7 @@ footer { background: var(--wash); border-top: 1px solid var(--line); }
 .student-photo.xiaoyang { object-position: center top; }
 .student-photo.shengfang { object-position: center bottom; object-view-box: inset(29% 18% 31% 36%); }
 .student-photo.haoran { object-position: center 48%; }
+.student-photo.zhiyun { object-fit: contain; }
 .student-photo.rui { object-position: center 6%; }
 .winter { filter: brightness(1.24); }
 .student-list h3 { font-size: 17px; letter-spacing: -.015em; font-weight: 550; }
