@@ -10,7 +10,7 @@
     <title>T-STAR Lab | Safe &amp; Trustworthy AI</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="theme.css?v=20270102h" />
-    <link rel="stylesheet" href="style.css?v=20270102s" />
+    <link rel="stylesheet" href="style.css?v=20270102t" />
   </head>
   <body>
     <svg width="0" height="0" aria-hidden="true" class="symbols">
@@ -68,9 +68,9 @@
           <a href="#home" data-en="Home" data-zh="首页" aria-current="page">Home</a>
           <a href="#publications" data-en="Publications" data-zh="学术成果">Publications</a>
           <a href="#people" data-en="People" data-zh="研究团队">People</a>
+          <a href="#teaching" data-en="Teaching" data-zh="教学">Teaching</a>
           <a href="#news" data-en="News" data-zh="新闻动态">News</a>
           <a href="#join" data-en="Join Us" data-zh="加入我们">Join Us</a>
-          <a href="#teaching" data-en="Teaching" data-zh="教学">Teaching</a>
         </nav>
         <button id="language" type="button" aria-label="切换为中文">
           <span>中文</span>
@@ -441,7 +441,7 @@
         <div class="page-masthead">
           <h1 data-en="News" data-zh="新闻动态">News</h1>
         </div>
-        <section>
+        <div class="news-layout">
           <div class="news-list">
             <article data-story="yao-huang-nsfc"
               data-rednote-title="喜报｜我组博士生黄耀获批国自然基金！"
@@ -449,8 +449,7 @@
               data-brief-zh="博士生黄耀获国家自然科学基金青年学生基础研究项目资助。">
               <time datetime="2026-12">2026.12</time>
               <div>
-                <h3 data-en="Our PhD student Yao Huang receives funding under the NSFC Basic Research Program for Young Students (Doctoral Students)" data-zh="实验室博士生黄耀获国家自然科学基金青年学生基础研究项目（博士研究生）资助">Our PhD student Yao Huang receives funding under the NSFC Basic Research Program for Young Students (Doctoral Students)</h3>
-                <p data-en="The National Natural Science Foundation of China (NSFC) approved the grant on December 11, 2026. Yao studies AI safety, evaluation, and alignment." data-zh="2026 年 12 月 11 日，国家自然科学基金委员会批准了黄耀的项目申请。黄耀的研究方向是人工智能安全、评测与对齐。">The National Natural Science Foundation of China (NSFC) approved the grant on December 11, 2026. Yao studies AI safety, evaluation, and alignment.</p>
+                <p data-en="PhD student Yao Huang received funding from the NSFC Basic Research Program for Young Students (Doctoral Students)." data-zh="博士生黄耀获国家自然科学基金青年学生基础研究项目（博士研究生）资助。">PhD student Yao Huang received funding from the NSFC Basic Research Program for Young Students (Doctoral Students).</p>
               </div>
             </article>
             <article data-story="neurips26"
@@ -459,8 +458,7 @@
               data-brief-zh="6 篇论文入选 NeurIPS 2026，STAR-PólyaMath 获 Spotlight。">
               <time datetime="2026-12">2026.12</time>
               <div>
-                <h3 data-en="Six papers at NeurIPS 2026, including one Spotlight" data-zh="6 篇论文入选 NeurIPS 2026，其中 1 篇获 Spotlight">Six papers at NeurIPS 2026, including one Spotlight</h3>
-                <p data-en="Jiaao Wu’s STAR-PólyaMath received a Spotlight. Two papers co-authored by Yichi Zhang ask whether coding agents understand the repositories they work in (RepoMirage) and whether monitors can detect hidden goals in an agent’s reasoning (TraceMRT)." data-zh="吴嘉骜等人的 STAR-PólyaMath 获 Spotlight。Yichi Zhang 参与的两项工作分别探讨代码智能体能否读懂代码仓库（RepoMirage），以及能否从推理过程识别智能体隐藏的目标（TraceMRT）。">Jiaao Wu’s STAR-PólyaMath received a Spotlight. Two papers co-authored by Yichi Zhang ask whether coding agents understand the repositories they work in (RepoMirage) and whether monitors can detect hidden goals in an agent’s reasoning (TraceMRT).</p>
+                <p data-en="NeurIPS 2026 accepted six of our papers, including a Spotlight for Jiaao Wu’s STAR-PólyaMath." data-zh="实验室 6 篇论文入选 NeurIPS 2026，其中吴嘉骜等人的 STAR-PólyaMath 获 Spotlight。">NeurIPS 2026 accepted six of our papers, including a Spotlight for Jiaao Wu’s STAR-PólyaMath.</p>
                 <div class="resource-links">
                   <a href="https://neurips.cc/virtual/2026/poster/150935" target="_blank" rel="noopener">STAR-PólyaMath</a>
                   <a href="https://neurips.cc/virtual/2026/poster/139568" target="_blank" rel="noopener">RepoMirage</a>
@@ -471,66 +469,13 @@
                 </div>
               </div>
             </article>
-            <aside class="lab-notes" aria-labelledby="notes-title">
-              <h2 id="notes-title">
-                <a class="social-link rednote-link" href="https://www.rednote.com/user/profile/616a6ee50000000002019209" target="_blank" rel="noopener noreferrer">
-                  <img src="assets/xiaohongshu.jpg" alt="" width="100" height="100" />
-                  <span data-en="From RedNote" data-zh="小红书选读">From RedNote</span>
-                  <span class="rednote-id">@TSTAR_official</span>
-                  <svg class="arrow diagonal" aria-hidden="true"><use href="#arrow" /></svg>
-                </a>
-              </h2>
-              <ul>
-                <li class="note-scene">
-                  <a class="note-photo" href="assets/news/wuqiong.webp" aria-haspopup="dialog">
-                    <img src="assets/news/wuqiong.webp" width="640" height="480" loading="lazy" alt="A lecturer explains how AI agents sense, think and act." data-alt-en="A lecturer explains how AI agents sense, think and act." data-alt-zh="无穹书院课堂上，老师讲解智能体如何感知、思考和行动。" />
-                    <svg width="18" height="18" aria-hidden="true"><use href="#zoom" /></svg>
-                  </a>
-                  <h3 data-en="Inside Wuqiong College’s first AI class" data-zh="无穹书院的 AI 第一课">Inside Wuqiong College’s first AI class</h3>
-                  <p data-en="How do agents perceive their environment, reason and act? Watch three clips from the first AI class at Tsinghua’s Wuqiong College." data-zh="从感知环境到推理和行动，智能体如何完成任务？实验室分享了清华大学无穹书院的三段课堂视频。">How do agents perceive their environment, reason and act? Watch three clips from the first AI class at Tsinghua’s Wuqiong College.</p>
-                </li>
-                <li class="note-poster">
-                  <a class="note-photo" href="assets/news/recruitment.webp" aria-haspopup="dialog">
-                    <img src="assets/news/recruitment.webp" width="640" height="960" loading="lazy" alt="T-STAR Lab recruitment poster." data-alt-en="T-STAR Lab recruitment poster." data-alt-zh="清华大学人工智能学院 T-STAR 实验室招募海报。" />
-                    <svg width="18" height="18" aria-hidden="true"><use href="#zoom" /></svg>
-                  </a>
-                  <h3 data-en="Join T-STAR Lab" data-zh="实验室长期招募">Join T-STAR Lab</h3>
-                  <p data-en="We welcome research interns, postdocs, researchers and engineers interested in language model safety, AI agents and machine learning theory." data-zh="实验室面向大模型安全、智能体和机器学习理论方向，长期招募科研实习生、博士后、研究员和工程师。">We welcome research interns, postdocs, researchers and engineers interested in language model safety, AI agents and machine learning theory.</p>
-                  <a class="inline-link" href="#join" data-en="Contact the lab" data-zh="联系实验室">Contact the lab</a>
-                </li>
-                <li class="note-scene">
-                  <a class="note-photo" href="assets/news/glean-iclr.webp" aria-haspopup="dialog">
-                    <img src="assets/news/glean-iclr.webp" width="640" height="853" loading="lazy" alt="The GLEAN presentation at the ICLR 2026 workshop." data-alt-en="The GLEAN presentation at the ICLR 2026 workshop." data-alt-zh="ICLR 2026 研讨会现场，屏幕上展示着 GLEAN 的报告标题。" />
-                    <svg width="18" height="18" aria-hidden="true"><use href="#zoom" /></svg>
-                  </a>
-                  <h3 data-en="GLEAN at ICLR 2026" data-zh="GLEAN 在 ICLR 2026 研讨会现场">GLEAN at ICLR 2026</h3>
-                  <a class="inline-link" href="#news/glean-award" data-en="Workshop Best Paper Award" data-zh="查看最佳论文奖报道">Workshop Best Paper Award</a>
-                </li>
-              </ul>
-            </aside>
             <article data-story="far-ai"
               data-brief-en="Yinpeng Dong discusses trustworthy AI agents and verification at FAR.AI."
               data-brief-zh="董胤蓬在 FAR.AI 介绍可信智能体与行为验证研究。">
               <time datetime="2026-09">2026.09</time>
               <div>
-                <h3
-                  data-en="Yinpeng Dong on trustworthy AI agents and verification at FAR.AI"
-                  data-zh="董胤蓬在 FAR.AI 分享可信智能体与行为验证研究"
-                >
-                  Yinpeng Dong on trustworthy AI agents and verification at FAR.AI
-                </h3>
-                <p
-                  data-en="The talk covers safe reasoning, verification of agent actions and early warning signs of loss of control."
-                  data-zh="报告讨论了安全推理、智能体行为验证和前沿模型失控风险的早期预警。"
-                >
-                  The talk covers safe reasoning, verification of agent actions and early warning signs of loss of
-                  control.
-                </p>
-                <div class="resource-links">
-                  <a href="https://www.youtube.com/watch?v=j1HVaXarE_Y" target="_blank" rel="noopener">
-                    FAR.AI · YouTube
-                  </a>
-                </div>
+                <p lang="en">Yinpeng Dong spoke at FAR.AI about <a href="https://www.youtube.com/watch?v=j1HVaXarE_Y" target="_blank" rel="noopener">verifying AI agents’ actions and detecting early signs of loss of control</a>.</p>
+                <p lang="zh-CN">董胤蓬在 FAR.AI 作报告，介绍<a href="https://www.youtube.com/watch?v=j1HVaXarE_Y" target="_blank" rel="noopener">如何验证智能体的行为并识别失控风险的早期信号</a>。</p>
               </div>
             </article>
             <article data-story="eccv26"
@@ -539,11 +484,8 @@
               data-brief-zh="黑盒对抗攻击的标度律研究发表于 ECCV 2026。">
               <time datetime="2026-09">2026.09</time>
               <div>
-                <h3 data-en="Scaling Laws for Black-Box Adversarial Attacks at ECCV 2026" data-zh="黑盒对抗攻击的标度律研究发表于 ECCV 2026">Scaling Laws for Black-Box Adversarial Attacks at ECCV 2026</h3>
-                <p data-en="Chuan Liu and colleagues studied how the number of models in an ensemble affects the transfer of adversarial examples to unseen models." data-zh="Chuan Liu 等人研究了集成模型的数量与对抗样本迁移成功率之间的关系，并在多模态大模型上验证了这一规律。">Chuan Liu and colleagues studied how the number of models in an ensemble affects the transfer of adversarial examples to unseen models.</p>
-                <div class="resource-links">
-                  <a href="https://link.springer.com/chapter/10.1007/978-3-032-37531-5_36" target="_blank" rel="noopener noreferrer">Scaling Laws for Black-Box Adversarial Attacks</a>
-                </div>
+                <p lang="en">Chuan Liu and colleagues presented <a href="https://link.springer.com/chapter/10.1007/978-3-032-37531-5_36" target="_blank" rel="noopener">Scaling Laws for Black-Box Adversarial Attacks</a> at ECCV 2026.</p>
+                <p lang="zh-CN">Chuan Liu 等人在 ECCV 2026 介绍了<a href="https://link.springer.com/chapter/10.1007/978-3-032-37531-5_36" target="_blank" rel="noopener">黑盒对抗攻击的标度律研究</a>。</p>
               </div>
             </article>
             <article data-story="icml26"
@@ -551,8 +493,7 @@
               data-brief-zh="GLEAN、MemPot 等 3 篇论文发表于 ICML 2026。">
               <time datetime="2026-07">2026.07</time>
               <div>
-                <h3 data-en="Three papers at ICML 2026" data-zh="3 篇论文发表于 ICML 2026">Three papers at ICML 2026</h3>
-                <p data-en="GLEAN checks an agent’s decisions against expert guidelines. MemPot detects attempts to extract information from an agent’s memory. A position paper examines how AI systems might deceive their developers during training, evaluation and deployment." data-zh="GLEAN 依据专家指南核验智能体的决策，MemPot 识别窃取智能体记忆的行为。另一篇立场论文讨论了人工智能系统在训练、评测和部署过程中欺骗开发者的风险。">GLEAN checks an agent’s decisions against expert guidelines. MemPot detects attempts to extract information from an agent’s memory. A position paper examines how AI systems might deceive their developers during training, evaluation and deployment.</p>
+                <p data-en="ICML 2026 accepted three of our papers on agent verification, memory security and AI deception." data-zh="实验室 3 篇论文入选 ICML 2026，研究智能体行为验证、记忆安全和人工智能欺骗。">ICML 2026 accepted three of our papers on agent verification, memory security and AI deception.</p>
                 <div class="resource-links">
                   <a href="https://proceedings.mlr.press/v306/zhang26fc.html" target="_blank" rel="noopener">GLEAN</a>
                   <a href="https://proceedings.mlr.press/v306/wang26kg.html" target="_blank" rel="noopener">MemPot</a>
@@ -566,19 +507,15 @@
               data-brief-zh="GLEAN 获 ICLR 2026 研讨会最佳论文奖。">
               <time datetime="2026-04">2026.04</time>
               <div>
-                <h3 data-en="GLEAN wins Best Paper at the ICLR 2026 Agentic AI in the Wild workshop" data-zh="GLEAN 获 ICLR 2026 专题研讨会最佳论文奖">GLEAN wins Best Paper at the ICLR 2026 Agentic AI in the Wild workshop</h3>
-                <p data-en="Yichi Zhang and colleagues developed GLEAN to check an agent’s decisions against expert guidelines. If the evidence is inconclusive, GLEAN requests additional checks." data-zh="GLEAN 依据专家指南核验智能体的决策，在证据不足时进一步核查。这项工作获 Agentic AI in the Wild 研讨会最佳论文奖。">Yichi Zhang and colleagues developed GLEAN to check an agent’s decisions against expert guidelines. If the evidence is inconclusive, GLEAN requests additional checks.</p>
-                <div class="resource-links">
-                  <a href="https://www.vanderschaar-lab.com/iclr2026-awards/" target="_blank" rel="noopener noreferrer" data-en="Award announcement" data-zh="获奖公告">Award announcement</a>
-                </div>
+                <p lang="en">GLEAN won the <a href="https://www.vanderschaar-lab.com/iclr2026-awards/" target="_blank" rel="noopener">Best Paper Award</a> at the ICLR 2026 Workshop on Agentic AI in the Wild.</p>
+                <p lang="zh-CN">GLEAN 获 ICLR 2026 Agentic AI in the Wild 研讨会<a href="https://www.vanderschaar-lab.com/iclr2026-awards/" target="_blank" rel="noopener">最佳论文奖</a>。</p>
               </div>
             </article>
             <article data-story="iclr26"
               data-rednote-title="【ICLR 2026】科研成果介绍（1）">
               <time datetime="2026-04">2026.04</time>
               <div>
-                <h3 data-en="Four papers at ICLR 2026" data-zh="4 篇论文发表于 ICLR 2026">Four papers at ICLR 2026</h3>
-                <p data-en="The papers study information leakage in retrieval-augmented generation, safety interventions during reasoning, the role of mutual information in unlearnable examples, and the loss landscape of language models." data-zh="四项工作分别研究检索增强生成中的信息泄露、推理过程中的安全干预、不可学习样本的互信息机制，以及大语言模型的损失景观。">The papers study information leakage in retrieval-augmented generation, safety interventions during reasoning, the role of mutual information in unlearnable examples, and the loss landscape of language models.</p>
+                <p data-en="ICLR 2026 accepted four of our papers on information leakage, safe reasoning, unlearnable examples and loss landscapes." data-zh="实验室 4 篇论文入选 ICLR 2026，研究信息泄露、安全推理、不可学习样本和损失景观。">ICLR 2026 accepted four of our papers on information leakage, safe reasoning, unlearnable examples and loss landscapes.</p>
                 <div class="resource-links">
                   <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/2974844555dc383ea16c5f35833c7a57-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">Silent Leaks</a>
                   <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/57aabe6fa43e111fb827256c574611ee-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">Towards Safe Reasoning</a>
@@ -588,17 +525,11 @@
               </div>
             </article>
             <article data-story="area-chair"
-              data-brief-en="Yinpeng Dong serves as area chair for NeurIPS, AAAI and ICLR."
+              data-brief-en="Yinpeng Dong served as an area chair for NeurIPS 2025, AAAI 2026, and ICLR 2026."
               data-brief-zh="董胤蓬担任 NeurIPS、AAAI 和 ICLR 领域主席。">
               <time datetime="2025-11">2025.11</time>
               <div>
-                <h3 data-en="Area chair appointments" data-zh="担任国际会议领域主席">Area chair appointments</h3>
-                <p
-                  data-en="Yinpeng Dong served as an area chair for NeurIPS 2025, AAAI 2026, and ICLR 2026."
-                  data-zh="董胤蓬担任 NeurIPS 2025、AAAI 2026 和 ICLR 2026 领域主席。"
-                >
-                  Yinpeng Dong served as an area chair for NeurIPS 2025, AAAI 2026, and ICLR 2026.
-                </p>
+                <p data-en="Yinpeng Dong served as an area chair for NeurIPS 2025, AAAI 2026, and ICLR 2026." data-zh="董胤蓬担任 NeurIPS 2025、AAAI 2026 和 ICLR 2026 领域主席。">Yinpeng Dong served as an area chair for NeurIPS 2025, AAAI 2026, and ICLR 2026.</p>
               </div>
             </article>
             <article data-story="stair"
@@ -606,233 +537,124 @@
               data-brief-zh="STAIR 获选 ICML 2025 口头报告。">
               <time datetime="2025-07">2025.07</time>
               <div>
-                <h3
-                  data-en="STAIR selected for an oral presentation at ICML 2025"
-                  data-zh="STAIR 获选 ICML 2025 口头报告"
-                >
-                  STAIR selected for an oral presentation at ICML 2025
-                </h3>
-                <p
-                  data-en="STAIR studies how introspective reasoning can improve safety alignment in language models."
-                  data-zh="STAIR 探索通过自省推理改进语言模型的安全对齐。"
-                >
-                  STAIR studies how introspective reasoning can improve safety alignment in language models.
-                </p>
-                <div class="resource-links">
-                  <a href="https://proceedings.mlr.press/v267/zhang25cx.html" target="_blank" rel="noopener">STAIR</a>
-                </div>
+                <p lang="en">ICML 2025 selected <a href="https://proceedings.mlr.press/v267/zhang25cx.html" target="_blank" rel="noopener">STAIR</a> for an oral presentation.</p>
+                <p lang="zh-CN"><a href="https://proceedings.mlr.press/v267/zhang25cx.html" target="_blank" rel="noopener">STAIR</a> 获选 ICML 2025 口头报告。</p>
               </div>
             </article>
             <article data-story="test-time-scaling">
               <time datetime="2024-12">2024.12</time>
               <div>
-                <h3 data-en="CVPR 2025 workshop accepted" data-zh="CVPR 2025 接收测试时扩展专题研讨会">
-                  CVPR 2025 workshop accepted
-                </h3>
-                <p
-                  data-en="The Test-time Scaling for Computer Vision workshop was accepted for CVPR 2025."
-                  data-zh="Test-time Scaling for Computer Vision 专题研讨会获 CVPR 2025 接收。"
-                >
-                  The Test-time Scaling for Computer Vision workshop was accepted for CVPR 2025.
-                </p>
-                <div class="resource-links">
-                  <a href="https://viscale.github.io/" target="_blank" rel="noopener">Workshop</a>
-                </div>
+                <p lang="en">CVPR 2025 accepted the <a href="https://viscale.github.io/" target="_blank" rel="noopener">Test-time Scaling for Computer Vision</a> workshop.</p>
+                <p lang="zh-CN"><a href="https://viscale.github.io/" target="_blank" rel="noopener">Test-time Scaling for Computer Vision</a> 研讨会获 CVPR 2025 接收。</p>
               </div>
             </article>
             <article>
               <time datetime="2024-12">2024.12</time>
               <div>
-                <h3 data-en="ICML 2025 area chair" data-zh="担任 ICML 2025 领域主席">ICML 2025 area chair</h3>
-                <p
-                  data-en="Yinpeng Dong announced his appointment as an area chair for ICML 2025."
-                  data-zh="董胤蓬宣布将担任 ICML 2025 领域主席。"
-                >
-                  Yinpeng Dong announced his appointment as an area chair for ICML 2025.
-                </p>
+                <p data-en="Yinpeng Dong was appointed an area chair for ICML 2025." data-zh="董胤蓬受邀担任 ICML 2025 领域主席。">Yinpeng Dong was appointed an area chair for ICML 2025.</p>
               </div>
             </article>
             <article>
               <time datetime="2024-09">2024.09</time>
               <div>
-                <h3 data-en="Invited talk at ECCV 2024" data-zh="受邀在 ECCV 2024 专题研讨会作报告">
-                  Invited talk at ECCV 2024
-                </h3>
-                <p
-                  data-en="Yinpeng Dong was invited to speak at The Dark Side of Generative AIs and Beyond workshop at ECCV 2024. Talk slides are available below."
-                  data-zh="董胤蓬受邀在 ECCV 2024 的 The Dark Side of Generative AIs and Beyond 专题研讨会作报告，报告幻灯片可在下方查看。"
-                >
-                  Yinpeng Dong was invited to speak at The Dark Side of Generative AIs and Beyond workshop at ECCV 2024.
-                  Talk slides are available below.
-                </p>
-                <div class="resource-links">
-                  <a href="https://sites.google.com/view/darksideofgenaiandbeyond" target="_blank" rel="noopener">
-                    Workshop
-                  </a>
-                  <a href="https://dongyp13.github.io/slides/ECCV2024.pdf" target="_blank" rel="noopener">Slides</a>
-                </div>
+                <p lang="en">Yinpeng Dong gave an invited <a href="https://dongyp13.github.io/slides/ECCV2024.pdf" target="_blank" rel="noopener">talk</a> at the <a href="https://sites.google.com/view/darksideofgenaiandbeyond" target="_blank" rel="noopener">Dark Side of Generative AIs and Beyond</a> workshop at ECCV 2024.</p>
+                <p lang="zh-CN">董胤蓬在 ECCV 2024 的 <a href="https://sites.google.com/view/darksideofgenaiandbeyond" target="_blank" rel="noopener">Dark Side of Generative AIs and Beyond</a> 研讨会上作<a href="https://dongyp13.github.io/slides/ECCV2024.pdf" target="_blank" rel="noopener">特邀报告</a>。</p>
               </div>
             </article>
             <article>
               <time datetime="2024-09">2024.09</time>
               <div>
-                <h3 data-en="Stanford / Elsevier top 2% scientists" data-zh="入选全球前 2% 科学家榜单">
-                  Stanford / Elsevier top 2% scientists
-                </h3>
-                <p
-                  data-en="Included in the Stanford / Elsevier list of the world’s top 2% scientists for single-year impact in 2023."
-                  data-zh="入选斯坦福大学与 Elsevier 发布的全球前 2% 科学家榜单（2023 年单年度影响力）。"
-                >
-                  Included in the Stanford / Elsevier list of the world’s top 2% scientists for single-year impact in
-                  2023.
-                </p>
-                <div class="resource-links">
-                  <a
-                    href="https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw/7"
-                    target="_blank"
-                    rel="noopener"
-                  >
-                    Dataset
-                  </a>
-                </div>
+                <p lang="en">Yinpeng Dong was included in the <a href="https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw/7" target="_blank" rel="noopener">Stanford–Elsevier top 2% scientists list</a> for single-year impact in 2023.</p>
+                <p lang="zh-CN">董胤蓬入选<a href="https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw/7" target="_blank" rel="noopener">斯坦福大学与 Elsevier 全球前 2% 科学家榜单</a>（2023 年单年度影响力）。</p>
               </div>
             </article>
             <article>
               <time datetime="2024-08">2024.08</time>
               <div>
-                <h3 data-en="ICLR 2025 area chair" data-zh="担任 ICLR 2025 领域主席">ICLR 2025 area chair</h3>
-                <p
-                  data-en="Yinpeng Dong announced his appointment as an area chair for ICLR 2025."
-                  data-zh="董胤蓬宣布将担任 ICLR 2025 领域主席。"
-                >
-                  Yinpeng Dong announced his appointment as an area chair for ICLR 2025.
-                </p>
+                <p data-en="Yinpeng Dong was appointed an area chair for ICLR 2025." data-zh="董胤蓬受邀担任 ICLR 2025 领域主席。">Yinpeng Dong was appointed an area chair for ICLR 2025.</p>
               </div>
             </article>
             <article>
               <time datetime="2024-08">2024.08</time>
               <div>
-                <h3
-                  data-en="Omniview-Tuning selected for an ECCV oral"
-                  data-zh="Omniview-Tuning 获选 ECCV 2024 口头报告"
-                >
-                  Omniview-Tuning selected for an ECCV oral
-                </h3>
-                <p
-                  data-en="Omniview-Tuning: Boosting Viewpoint Invariance of Vision-Language Pre-training Models was selected for an oral presentation at ECCV 2024."
-                  data-zh="论文 Omniview-Tuning: Boosting Viewpoint Invariance of Vision-Language Pre-training Models 获选 ECCV 2024 口头报告。"
-                >
-                  Omniview-Tuning: Boosting Viewpoint Invariance of Vision-Language Pre-training Models was selected for
-                  an oral presentation at ECCV 2024.
-                </p>
-                <div class="resource-links">
-                  <a href="https://doi.org/10.1007/978-3-031-73347-5_18" target="_blank" rel="noopener">Omniview-Tuning</a>
-                  <a href="https://omniview-tuning.github.io" target="_blank" rel="noopener">Project</a>
-                </div>
+                <p lang="en">ECCV 2024 selected <a href="https://doi.org/10.1007/978-3-031-73347-5_18" target="_blank" rel="noopener">Omniview-Tuning</a> for an oral presentation. <a href="https://omniview-tuning.github.io" target="_blank" rel="noopener">Project</a></p>
+                <p lang="zh-CN"><a href="https://doi.org/10.1007/978-3-031-73347-5_18" target="_blank" rel="noopener">Omniview-Tuning</a> 获选 ECCV 2024 口头报告。<a href="https://omniview-tuning.github.io" target="_blank" rel="noopener">项目主页</a></p>
               </div>
             </article>
             <article>
               <time datetime="2024-06">2024.06</time>
               <div>
-                <h3 data-en="MultiTrust benchmark released" data-zh="MultiTrust 评测基准发布">MultiTrust benchmark released</h3>
-                <p
-                  data-en="MultiTrust provides a comprehensive benchmark for assessing the trustworthiness of multimodal large language models."
-                  data-zh="MultiTrust 是面向多模态大语言模型可信性的综合评测基准。"
-                >
-                  MultiTrust provides a comprehensive benchmark for assessing the trustworthiness of multimodal large
-                  language models.
-                </p>
-                <div class="resource-links">
-                  <a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/586640cda3db2dc77349013dcefee456-Abstract-Datasets_and_Benchmarks_Track.html" target="_blank" rel="noopener">MultiTrust</a>
-                </div>
+                <p lang="en">We released <a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/586640cda3db2dc77349013dcefee456-Abstract-Datasets_and_Benchmarks_Track.html" target="_blank" rel="noopener">MultiTrust</a>, a benchmark for evaluating the trustworthiness of multimodal large language models.</p>
+                <p lang="zh-CN">实验室发布多模态大语言模型可信性评测基准 <a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/586640cda3db2dc77349013dcefee456-Abstract-Datasets_and_Benchmarks_Track.html" target="_blank" rel="noopener">MultiTrust</a>。</p>
               </div>
             </article>
             <article>
               <time datetime="2023-10">2023.10</time>
               <div>
-                <h3 data-en="Stanford / Elsevier top 2% scientists" data-zh="入选全球前 2% 科学家榜单">
-                  Stanford / Elsevier top 2% scientists
-                </h3>
-                <p
-                  data-en="Included in the Stanford / Elsevier list of the world’s top 2% scientists for single-year impact."
-                  data-zh="入选斯坦福大学与 Elsevier 发布的全球前 2% 科学家榜单（单年度影响力）。"
-                >
-                  Included in the Stanford / Elsevier list of the world’s top 2% scientists for single-year impact.
-                </p>
-                <div class="resource-links">
-                  <a
-                    href="https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw/6"
-                    target="_blank"
-                    rel="noopener"
-                  >
-                    Dataset
-                  </a>
-                </div>
+                <p lang="en">Yinpeng Dong was included in the <a href="https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw/6" target="_blank" rel="noopener">Stanford–Elsevier top 2% scientists list</a> for single-year impact.</p>
+                <p lang="zh-CN">董胤蓬入选<a href="https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw/6" target="_blank" rel="noopener">斯坦福大学与 Elsevier 全球前 2% 科学家榜单</a>（单年度影响力）。</p>
               </div>
             </article>
             <article>
               <time datetime="2023-09">2023.09</time>
               <div>
-                <h3 data-en="Adversarial image attacks on multimodal models" data-zh="研究多模态模型对抗图像攻击">
-                  Adversarial image attacks on multimodal models
-                </h3>
-                <p
-                  data-en="The September 2023 study reported attack success rates of 45% against GPT-4V, 22% against Google’s Bard, 26% against Bing Chat, and 86% against ERNIE Bot. These results refer to the models and experimental settings used in that study."
-                  data-zh="2023 年 9 月的研究报告了针对 GPT-4V、Google Bard、Bing Chat 和文心一言的攻击成功率，分别为 45%、22%、26% 和 86%。这些数值对应当时的模型版本与实验设置。"
-                >
-                  The September 2023 study reported attack success rates of 45% against GPT-4V, 22% against Google’s
-                  Bard, 26% against Bing Chat, and 86% against ERNIE Bot. These results refer to the models and
-                  experimental settings used in that study.
-                </p>
-                <div class="resource-links">
-                  <a href="https://openreview.net/pdf/07a637ef281c1726be307a798d8c2f8e4d6b4284.pdf" target="_blank" rel="noopener">How Robust is Google’s Bard to Adversarial Image Attacks?</a>
-                </div>
+                <p lang="en">Our <a href="https://openreview.net/pdf/07a637ef281c1726be307a798d8c2f8e4d6b4284.pdf" target="_blank" rel="noopener">study of adversarial image attacks</a> evaluated GPT-4V, Google Bard, Bing Chat and ERNIE Bot.</p>
+                <p lang="zh-CN">我们<a href="https://openreview.net/pdf/07a637ef281c1726be307a798d8c2f8e4d6b4284.pdf" target="_blank" rel="noopener">评测了对抗图像攻击</a>对 GPT-4V、Google Bard、Bing Chat 和文心一言的影响。</p>
               </div>
             </article>
             <article>
               <time datetime="2022-12">2022.12</time>
               <div>
-                <h3 data-en="CCF Outstanding Doctoral Dissertation Award" data-zh="获 CCF 优秀博士学位论文激励计划支持">
-                  CCF Outstanding Doctoral Dissertation Award
-                </h3>
-                <p
-                  data-en="Yinpeng Dong’s doctoral thesis, Adversarial Attacks and Robustness Evaluation in Deep Learning, received the CCF Outstanding Doctoral Dissertation Award. The thesis is available in Chinese."
-                  data-zh="博士论文 Adversarial Attacks and Robustness Evaluation in Deep Learning 入选 CCF 优秀博士学位论文激励计划，下方提供中文论文。"
-                >
-                  Yinpeng Dong’s doctoral thesis, Adversarial Attacks and Robustness Evaluation in Deep Learning,
-                  received the CCF Outstanding Doctoral Dissertation Award. The thesis is available in Chinese.
-                </p>
-                <div class="resource-links">
-                  <a href="https://dongyp13.github.io/thesis/thesis-yinpeng.pdf" target="_blank" rel="noopener">
-                    Thesis (Chinese)
-                  </a>
-                </div>
+                <p lang="en">Yinpeng Dong’s <a href="https://dongyp13.github.io/thesis/thesis-yinpeng.pdf" target="_blank" rel="noopener">doctoral dissertation</a> received the CCF Outstanding Doctoral Dissertation Award.</p>
+                <p lang="zh-CN">董胤蓬的<a href="https://dongyp13.github.io/thesis/thesis-yinpeng.pdf" target="_blank" rel="noopener">博士论文</a>入选 CCF 优秀博士学位论文激励计划。</p>
               </div>
             </article>
             <article>
               <time datetime="2022-10">2022.10</time>
               <div>
-                <h3
-                  data-en="BadDet wins a workshop best paper award"
-                  data-zh="BadDet 获 ECCV 2022 专题研讨会最佳论文奖"
-                >
-                  BadDet wins a workshop best paper award
-                </h3>
-                <p
-                  data-en="BadDet: Backdoor Attacks on Object Detection received the Best Paper Award at the ECCV 2022 workshop on Adversarial Robustness in the Real World."
-                  data-zh="论文 BadDet: Backdoor Attacks on Object Detection 获 ECCV 2022 的 Adversarial Robustness in the Real World 专题研讨会最佳论文奖。"
-                >
-                  BadDet: Backdoor Attacks on Object Detection received the Best Paper Award at the ECCV 2022 workshop
-                  on Adversarial Robustness in the Real World.
-                </p>
-                <div class="resource-links">
-                  <a href="https://doi.org/10.1007/978-3-031-25056-9_26" target="_blank" rel="noopener">BadDet</a>
-                  <a href="https://eccv22-arow.github.io" target="_blank" rel="noopener">Workshop</a>
-                </div>
+                <p lang="en"><a href="https://doi.org/10.1007/978-3-031-25056-9_26" target="_blank" rel="noopener">BadDet</a> won the Best Paper Award at the ECCV 2022 <a href="https://eccv22-arow.github.io" target="_blank" rel="noopener">Workshop on Adversarial Robustness in the Real World</a>.</p>
+                <p lang="zh-CN"><a href="https://doi.org/10.1007/978-3-031-25056-9_26" target="_blank" rel="noopener">BadDet</a> 获 ECCV 2022 <a href="https://eccv22-arow.github.io" target="_blank" rel="noopener">Adversarial Robustness in the Real World 研讨会</a>最佳论文奖。</p>
               </div>
             </article>
           </div>
-        </section>
+          <aside class="lab-notes" aria-labelledby="notes-title">
+            <h2 id="notes-title">
+              <a class="social-link rednote-link" href="https://www.rednote.com/user/profile/616a6ee50000000002019209" target="_blank" rel="noopener noreferrer">
+                <img src="assets/xiaohongshu.jpg" alt="" width="100" height="100" />
+                <span data-en="From RedNote" data-zh="小红书选读">From RedNote</span>
+                <span class="rednote-id">@TSTAR_official</span>
+                <svg class="arrow diagonal" aria-hidden="true"><use href="#arrow" /></svg>
+              </a>
+            </h2>
+            <ul>
+              <li class="note-scene">
+                <a class="note-photo" href="assets/news/wuqiong.webp" aria-haspopup="dialog">
+                  <img src="assets/news/wuqiong.webp" width="640" height="480" loading="lazy" alt="A lecturer explains how AI agents sense, think and act." data-alt-en="A lecturer explains how AI agents sense, think and act." data-alt-zh="无穹书院课堂上，老师讲解智能体如何感知、思考和行动。" />
+                  <svg width="18" height="18" aria-hidden="true"><use href="#zoom" /></svg>
+                </a>
+                <h3 data-en="Inside Wuqiong College’s first AI class" data-zh="无穹书院的 AI 第一课">Inside Wuqiong College’s first AI class</h3>
+                <p data-en="How do agents perceive their environment, reason and act? Watch three clips from the first AI class at Tsinghua’s Wuqiong College." data-zh="从感知环境到推理和行动，智能体如何完成任务？实验室分享了清华大学无穹书院的三段课堂视频。">How do agents perceive their environment, reason and act? Watch three clips from the first AI class at Tsinghua’s Wuqiong College.</p>
+              </li>
+              <li class="note-poster">
+                <a class="note-photo" href="assets/news/recruitment.webp" aria-haspopup="dialog">
+                  <img src="assets/news/recruitment.webp" width="640" height="960" loading="lazy" alt="T-STAR Lab recruitment poster." data-alt-en="T-STAR Lab recruitment poster." data-alt-zh="清华大学人工智能学院 T-STAR 实验室招募海报。" />
+                  <svg width="18" height="18" aria-hidden="true"><use href="#zoom" /></svg>
+                </a>
+                <h3 data-en="Join T-STAR Lab" data-zh="实验室长期招募">Join T-STAR Lab</h3>
+                <p data-en="We welcome research interns, postdocs, researchers and engineers interested in language model safety, AI agents and machine learning theory." data-zh="实验室面向大模型安全、智能体和机器学习理论方向，长期招募科研实习生、博士后、研究员和工程师。">We welcome research interns, postdocs, researchers and engineers interested in language model safety, AI agents and machine learning theory.</p>
+                <a class="inline-link" href="#join" data-en="Contact the lab" data-zh="联系实验室">Contact the lab</a>
+              </li>
+              <li class="note-scene">
+                <a class="note-photo" href="assets/news/glean-iclr.webp" aria-haspopup="dialog">
+                  <img src="assets/news/glean-iclr.webp" width="640" height="853" loading="lazy" alt="The GLEAN presentation at the ICLR 2026 workshop." data-alt-en="The GLEAN presentation at the ICLR 2026 workshop." data-alt-zh="ICLR 2026 研讨会现场，屏幕上展示着 GLEAN 的报告标题。" />
+                  <svg width="18" height="18" aria-hidden="true"><use href="#zoom" /></svg>
+                </a>
+                <h3 data-en="GLEAN at ICLR 2026" data-zh="GLEAN 在 ICLR 2026 研讨会现场">GLEAN at ICLR 2026</h3>
+                <a class="inline-link" href="#news/glean-award" data-en="Workshop Best Paper Award" data-zh="查看最佳论文奖报道">Workshop Best Paper Award</a>
+              </li>
+            </ul>
+          </aside>
+        </div>
       </div>
       <div class="page interior wrap" id="join" data-page="join" hidden>
         <div class="page-masthead"><h1 data-en="Join Us" data-zh="加入我们">Join Us</h1></div>
@@ -996,6 +818,6 @@
       </div>
     </footer>
     <script src="papers.js?v=20270102o"></script>
-    <script src="app.js?v=20270102s"></script>
+    <script src="app.js?v=20270102t"></script>
   </body>
 </html>

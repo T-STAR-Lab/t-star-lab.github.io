@@ -238,8 +238,7 @@ for (const article of news) {
   }
   const { rednoteTitle, rednoteUrl } = article.dataset;
   if (!rednoteTitle) continue;
-  const source = document.createElement('div');
-  source.className = 'note-source';
+  const source = article.querySelector('.resource-links') || article.querySelector('div');
   const link = document.createElement('a');
   // A title fragment can highlight the card on the profile when the browser and page support it.
   const fragment = encodeURIComponent(rednoteTitle).replace(/-/g, '%2D');
@@ -249,11 +248,9 @@ for (const article of news) {
   link.dataset.en = rednoteUrl ? 'RedNote post' : 'RedNote profile';
   link.dataset.zh = rednoteUrl ? '小红书原文' : '小红书主页';
   link.textContent = link.dataset.en;
-  const title = document.createElement('cite');
-  title.lang = 'zh-CN';
-  title.textContent = rednoteTitle;
-  source.append(link, title);
-  article.querySelector('div').append(source);
+  link.className = 'note-source';
+  link.title = rednoteTitle;
+  source.append(link);
 }
 
 function renderNews() {
@@ -273,7 +270,7 @@ function renderNews() {
     const title = document.createElement('h3');
     const brief =
       (language === 'zh' ? article.dataset.briefZh : article.dataset.briefEn) ||
-      article.querySelector('h3').textContent.trim();
+      article.querySelector(language === 'zh' ? 'p[lang="zh-CN"], p[data-zh]' : 'p[lang="en"], p[data-en]').textContent.trim();
     title.innerHTML = escapeHTML(brief)
       .replace(/STAR-PólyaMath/g, '<span>STAR-PólyaMath</span>')
       .replace(

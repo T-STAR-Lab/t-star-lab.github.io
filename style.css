@@ -475,24 +475,25 @@ footer { background: var(--wash); border-top: 1px solid var(--line); }
 #people { padding-bottom: 34px; }
 
 /* News and contact */
-.news-list article { display: grid; grid-template-columns: 12% 1fr; border-top: 1px solid var(--line); padding-block: 20px; }
-.news-list article h3 { font-size: 17px; line-height: 1.5; }
-.news-list article:first-child { border-top: 0; }
-.news-list article > div { max-width: 900px; }
-.news-list p { margin-top: 8px; }
-.note-source {
-  display: flex;
+/* Keep the archive independent of the height of the RedNote column. */
+.news-list article {
+  display: grid;
+  grid-template-columns: 5.5rem minmax(0, 1fr);
+  gap: 4px 12px;
   align-items: baseline;
-  gap: 10px;
-  margin-top: 12px;
-  color: var(--quiet);
-  font-size: 13px;
-  line-height: 1.65;
+  border-top: 1px solid var(--line);
+  padding-block: 15px;
 }
-.note-source a { color: var(--purple); white-space: nowrap; }
-.note-source a::after { content: " ↗"; }
-.note-source a:hover { text-decoration: underline; text-underline-offset: 3px; }
-.note-source cite { font-style: normal; text-wrap: pretty; -webkit-user-select: all; user-select: all; }
+.news-list time { font: 500 14px/1.6 Inter, var(--sans); font-variant-numeric: tabular-nums; }
+.news-list p { display: inline; font-size: 16px; line-height: 1.65; }
+html:lang(en) .news-list p[lang="zh-CN"],
+html:lang(zh) .news-list p[lang="en"] { display: none; }
+.news-list p a, .note-source { color: var(--purple); text-decoration: underline; text-decoration-color: #c7b5d0; text-underline-offset: 3px; }
+.news-list p a:hover, .note-source:hover { text-decoration-color: currentColor; }
+.news-list .resource-links { gap: 4px 16px; margin-top: 6px; }
+.note-source { white-space: nowrap; font-size: 13px; }
+.news-list p ~ .note-source { margin-left: 10px; }
+.note-source::after { content: " ↗"; }
 .lab-notes { padding-block: 20px; border-top: 1px solid var(--line); }
 .lab-notes h2 { font-size: 16px; }
 .lab-notes .rednote-link { font-size: 16px; font-weight: 620; }
@@ -506,20 +507,18 @@ footer { background: var(--wash); border-top: 1px solid var(--line); }
 .lab-notes p { margin-top: 4px; font-size: 14px; line-height: 1.7; color: var(--quiet); }
 .lab-notes .inline-link { margin-top: 6px; font-size: 13px; text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 900px) {
-  .lab-notes ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 5%; }
+  .lab-notes ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 3%; }
+  .lab-notes { margin-top: 20px; }
 }
 @media (max-width: 600px) {
+  .news-list article { grid-template-columns: 1fr; padding-block: 12px; }
   .lab-notes ul { grid-template-columns: 1fr; }
   .note-scene .note-photo { float: right; width: 36%; margin: 2px 0 8px 14px; }
   .note-scene img { aspect-ratio: 1; }
 }
 @media (min-width: 901px) {
-  .news-list { display: grid; grid-template-columns: minmax(0, 1fr) 29%; column-gap: 4%; }
-  .news-list article { grid-column: 1; }
+  .news-layout { display: grid; grid-template-columns: minmax(0, 1fr) clamp(260px, 28%, 400px); column-gap: 4%; align-items: start; }
   .lab-notes {
-    grid-column: 2;
-    grid-row: 1 / span 6;
-    align-self: start;
     margin-top: 20px;
     padding: 0 0 0 clamp(24px, 2.6vw, 36px);
     border: 0;
@@ -592,7 +591,6 @@ body:has(dialog[open]) { overflow: hidden; }
   nav a { font-size: 14px; }
   #language::before { margin-right: 18px; }
   .footer-top { gap: 12px; font-size: 13px; }
-  .news-list article { grid-template-columns: 16% minmax(0,1fr); }
 }
 @media (max-width: 900px) {
   .archive-toolbar {
@@ -621,8 +619,6 @@ body:has(dialog[open]) { overflow: hidden; }
   .authors, .venue { font-size: 15px; }
   .page-masthead { padding: 33px 0 21px; }
   .page-masthead p { font-size: 16px; }
-  .news-list article { display: block; padding-block: 22px; }
-  .news-list article h3 { margin-top: 8px; }
   .search-controls { gap: 10px; }
   #year, .search { padding-inline: 8px; font-size: 14px; min-width: 0; }
   .search { gap: 6px; }
@@ -702,7 +698,7 @@ body:has(dialog[open]) { overflow: hidden; }
 .home-sections { margin-bottom: clamp(36px, 5vw, 64px); }
 footer .updates-footer { padding-block: 16px; }
 footer .footer-top { padding-bottom: 22px; }
-.news-year { grid-column: 1; color: var(--purple); font-size: 23px; padding-block: 24px 10px; }
+.news-year { color: var(--purple); font-size: 23px; padding-block: 24px 10px; }
 .contact-intro h3 { font-size: 18px; margin-top: 24px; }
 .contact-intro p { margin-top: 9px; font-size: 16px; }
 #paper-list .paper:not(.illustrated) { padding-left: 27%; }
