@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 392" width="800" height="392">
+  <title>Four functional contracts in AI agent design</title>
+  <g fill="#faf8fc" stroke="#835da0" stroke-width="3">
+    <rect x="12" y="12" width="316" height="130" rx="16"/>
+    <rect x="472" y="12" width="316" height="130" rx="16"/>
+    <rect x="12" y="250" width="316" height="130" rx="16"/>
+    <rect x="472" y="250" width="316" height="130" rx="16"/>
+    <path d="M328 78Q400 78 400 196T472 315M472 78Q400 78 400 196T328 315" fill="none"/>
+    <circle cx="400" cy="196" r="68" fill="#61377c" stroke="none"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="27" text-anchor="middle" fill="#372547">
+    <text x="400" y="205" font-weight="bold" fill="white">Agent</text>
+    <text x="170" y="69">Memory &amp; state<tspan x="170" dy="34">management</tspan></text>
+    <text x="630" y="69">Observation–action<tspan x="630" dy="34">interface</tspan></text>
+    <text x="170" y="324">Reasoning</text>
+    <text x="630" y="324">Runtime control</text>
+  </g>
+</svg>

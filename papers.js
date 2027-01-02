@@ -141,7 +141,7 @@ const papers = [
     "year": 2026,
     "award": "",
     "authors": "Shengfang Zhai, Leo Marchyok, Yuling Shi, Huanran Chen, Yinpeng Dong, Jiaheng Zhang, and Sanghyun Hong",
-    "venue": "Findings of the Association for Computational Linguistics: Conference on Empirical Methods in Natural Language Processing (EMNLP), 2026",
+    "venue": "EMNLP Findings, 2026",
     "url": "https://aclanthology.org/2026.findings-emnlp.194/",
     "links": [],
     "figure": {
@@ -160,7 +160,7 @@ const papers = [
     "year": 2026,
     "award": "",
     "authors": "Siyu Chen, Haoran Wang, Xiaojian Li, Yao Huang, Yinpeng Dong#, and Wei Xu#",
-    "venue": "Findings of the Association for Computational Linguistics: Conference on Empirical Methods in Natural Language Processing (EMNLP), 2026",
+    "venue": "EMNLP Findings, 2026",
     "url": "https://aclanthology.org/2026.findings-emnlp.1642/",
     "links": [],
     "figure": {
@@ -221,7 +221,7 @@ const papers = [
     "title": "MemPot: Defending Against Memory Extraction Attack with Optimized Honeypots",
     "year": 2026,
     "award": "",
-    "authors": "Yuhao Wang*, Shengfang Zhai*#, Guanghao Jin, Yinpeng Dong, Linyi Yang#, and Jiaheng Zhang",
+    "authors": "Yuhao Wang, Shengfang Zhai, Guanghao Jin, Yinpeng Dong, Linyi Yang, and Jiaheng Zhang",
     "venue": "International Conference on Machine Learning (ICML), 2026",
     "url": "https://proceedings.mlr.press/v306/wang26kg.html",
     "links": [],
@@ -334,30 +334,6 @@ const papers = [
       "number": 2,
       "en": "The IKEA framework for implicit knowledge extraction from RAG systems",
       "zh": "面向检索增强生成系统的隐式知识提取框架 IKEA"
-    }
-  },
-  {
-    "areas": ["safety", "robustness"],
-    "title": "Understanding and Benchmarking the Trustworthiness in Multimodal LLMs for Video Understanding",
-    "year": 2026,
-    "award": "Oral, Accept rate ≈ 4.5%",
-    "authors": "Youze Wang, Zijun Chen, Ruoyu Chen, Shishen Gu, Wenbo Hu, Jiayang Liu, Yinpeng Dong, Hang Su, Jun Zhu, Meng Wang, and Richang Hong",
-    "venue": "The Fortieth AAAI Conference on Artificial Intelligence (AAAI), 2026",
-    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/41135",
-    "links": [
-      {
-        "label": "Code",
-        "url": "https://github.com/wangyouze/Trust-videoLLMs"
-      }
-    ],
-    "figure": {
-      "file": "assets/papers/trust-videollms.jpg",
-      "width": 1026,
-      "height": 352,
-      "source": "https://arxiv.org/pdf/2506.12336#page=3",
-      "number": 1,
-      "en": "Five dimensions of trustworthiness in Trust-videoLLMs",
-      "zh": "Trust-videoLLMs 的五个可信性评测维度"
     }
   },
   {
@@ -487,6 +463,63 @@ const papers = [
       "number": null,
       "en": "MLA-Trust evaluation framework for GUI agents, from the project website",
       "zh": "作者项目页展示的 MLA-Trust 图形界面智能体可信性评测框架"
+    }
+  },
+  {
+    "areas": ["robustness", "safety", "foundations"],
+    "title": "Towards the Worst-case Robustness of Large Language Models",
+    "year": 2026,
+    "award": "",
+    "authors": "Huanran Chen, Zeming Wei, Yao Huang, Yinpeng Dong, and Jun Zhu",
+    "venue": "Transactions on Machine Learning Research (TMLR), 2026",
+    "url": "https://arxiv.org/pdf/2501.19040",
+    "links": [],
+    "figure": {
+      "file": "assets/papers/worst-case-llms.png",
+      "width": 903,
+      "height": 620,
+      "source": "https://arxiv.org/pdf/2501.19040#page=44",
+      "number": 2,
+      "en": "Comparison of DiffPure for images and DiffTextPure for text",
+      "zh": "图像净化方法 DiffPure 与文本净化方法 DiffTextPure 的对比"
+    }
+  },
+  {
+    "areas": ["agents", "foundations"],
+    "title": "SpatialWorld: Benchmarking Interactive Spatial Reasoning of Multimodal Agents in Real-World Tasks",
+    "year": 2026,
+    "award": "",
+    "authors": "Hongcheng Gao*#, Hailong Qu*, Jingyi Tang, Jiahao Wang, Hengkang Qiao, Zihao Huang, Shihong Huang, Junming Yang, Yi Li, Hongyixuan Yuan, Wenjie Li, Bohan Zeng, Wenbo Li, Bo Wang, Jianhui Liu, Zhiqi Huang, Haoyang Huang, Wentao Zhang, Guoqing Huang, Nan Duan, and Yinpeng Dong#",
+    "venue": "Transactions on Machine Learning Research (TMLR), 2026",
+    "url": "https://openreview.net/pdf?id=aMQf3U2A7c",
+    "links": [],
+    "figure": {
+      "file": "assets/papers/spatialworld.png",
+      "width": 1000,
+      "height": 775,
+      "source": "https://spatial-world.github.io/",
+      "number": null,
+      "en": "SpatialWorld environments, interactive agent and evaluation metrics",
+      "zh": "SpatialWorld 的任务环境、智能体交互流程与评测指标"
+    }
+  },
+  {
+    "areas": ["agents", "foundations"],
+    "title": "Towards an Agentic Era of AI",
+    "year": 2026,
+    "award": "",
+    "authors": "Tianyu Liu, Dingyuan Dai, Weihao Xuan, Jialin Chen, Qingcheng Zeng, Rui Yang, Ada Fang, Zhen Yang, Peng Cui, Yinpeng Dong, Yuanqi Du, Marinka Zitnik, James Zou, and Jie Tang",
+    "venue": "SSRN preprint, 2026",
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7245280",
+    "links": [],
+    "figure": {
+      "file": "assets/papers/agentic-era.svg",
+      "width": 800,
+      "height": 392,
+      "source": "https://doi.org/10.2139/ssrn.7245280",
+      "number": null,
+      "en": "Four functional contracts in agent design, illustrated from the review’s abstract",
+      "zh": "依据综述摘要绘制的智能体架构四项功能示意图"
     }
   },
   {
@@ -623,8 +656,8 @@ const papers = [
     "year": 2025,
     "award": "",
     "authors": "Siyuan Zhang, Yichi Zhang, Yinpeng Dong, Hang Su",
-    "venue": "Empirical Methods in Natural Language Processing (EMNLP), 2025",
-    "url": "https://aclanthology.org/2025.findings-emnlp.211.pdf",
+    "venue": "EMNLP Findings, 2025",
+    "url": "https://aclanthology.org/2025.findings-emnlp.211/",
     "links": [],
     "figure": {
       "file": "assets/papers/p-11.webp",
@@ -643,8 +676,8 @@ const papers = [
     "year": 2025,
     "award": "",
     "authors": "Yao Huang, Yitong Sun, Shouwei Ruan, Yichi Zhang, Yinpeng Dong#, and Xingxing Wei#",
-    "venue": "The 63rd Annual Meeting of the Association for Computational Linguistics (ACL), 2025",
-    "url": "https://aclanthology.org/2025.findings-acl.410.pdf",
+    "venue": "ACL Findings, 2025",
+    "url": "https://aclanthology.org/2025.findings-acl.410/",
     "links": [],
     "figure": {
       "file": "assets/papers/p-12.webp",
@@ -1560,7 +1593,7 @@ const papers = [
     "title": "Query-Efficient Black-box Adversarial Attacks Guided by a Transfer-based Prior",
     "year": 2021,
     "award": "",
-    "authors": "Yinpeng Dong*, Shuyu Cheng*, Tianyu Pang, Hang Su, and Jun Zhu",
+    "authors": "Yinpeng Dong, Shuyu Cheng, Tianyu Pang, Hang Su, and Jun Zhu",
     "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2021",
     "url": "https://ieeexplore.ieee.org/document/9609659",
     "links": [],

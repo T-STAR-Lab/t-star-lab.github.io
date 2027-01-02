@@ -111,7 +111,7 @@ figure.addEventListener('click', (event) => {
     figure.close();
 });
 
-// Equal credit applies to the full group. Correspondence is marked individually.
+// Show the full credit group when a lab member shares that role.
 const labAuthors = new Set([
   'Yinpeng Dong',
   ...Array.from(document.querySelectorAll('#students h3[data-en]'), el => el.dataset.en),
@@ -120,12 +120,16 @@ const labAuthors = new Set([
 function authorLine(paper) {
   const parts = paper.authors.split(/(, and |, | and )/);
   const isMember = part => labAuthors.has(part.replace(/[*#]+$/, ''));
-  const showEqual = parts.some(part => part.includes('*') && isMember(part));
-  const authors = parts.map(part => {
-    const credit = showEqual ? part : part.replaceAll('*', '');
-    return isMember(part) ? credit : credit.replaceAll('#', '');
-  }).join('');
-  return escapeHTML(authors).replace(/\bYinpeng Dong\b/g, '<strong>$&</strong>');
+  const showRole = mark => parts.some(part => part.includes(mark) && isMember(part));
+  const equal = showRole('*');
+  const corresponding = showRole('#');
+  const authors = paper.authors.replace(/[*#]/g, mark => {
+    const visible = mark === '*' ? equal : corresponding;
+    return visible ? mark : '';
+  });
+  return authors.split(/(\bYinpeng Dong\b|[*#]+)/g)
+    .map((part, i) => i % 2 ? '<strong>' + escapeHTML(part) + '</strong>' : escapeHTML(part))
+    .join('');
 }
 function awardLabel(paper) {
   return paper.award ? ` <span class="award">(${escapeHTML(paper.award)})</span>` : '';
