@@ -130,7 +130,6 @@ html:lang(zh) .intro h1 {
 .pi-bio { align-self: end; }
 #pi-name { font: 535 clamp(27px, 2.55vw, 35px)/1.1 var(--display); letter-spacing: -.025em; }
 html:lang(zh) #pi-name { font: 600 25px/1.25 var(--sans); }
-#pi-name span { font: 500 20px/1.2 var(--display); color: #58505f; white-space: nowrap; margin-left: 4px; letter-spacing: 0; }
 .pi-bio p { margin-top: 7px; font-size: 15.5px; line-height: 1.6; text-wrap: pretty; }
 .pi-email, .pi-links { font-size: 14px; color: var(--purple); }
 .pi-email { display: inline-block; margin-top: 12px; overflow-wrap: anywhere; }
@@ -253,7 +252,6 @@ html:lang(zh) #pi-name { font: 600 25px/1.25 var(--sans); }
   .pi-bio p { font-size: 14px; line-height: 1.5; margin-top: 4px; }
   .pi-email { display: none; }
   .pi-links { margin-top: 7px; font-size: 13px; line-height: 1.48; }
-  #pi-name span { font-size: 16px; margin-left: 1px; }
   #pi-name, html:lang(zh) #pi-name { font-size: 23px; }
   .section-head { padding-bottom: 9px; }
   .section-head h2 { font-size: 18px; }
@@ -282,7 +280,6 @@ html:lang(zh) #pi-name { font: 600 25px/1.25 var(--sans); }
   .section-head h2 { font-size: 16px; }
   .section-head .more { font-size: 12px; }
   #pi-name, html:lang(zh) #pi-name { font-size: 21px; }
-  #pi-name span { font-size: 14px; }
   .pi-invite .opening { font-size: 13px; text-wrap: balance; }
   .intro h1 { font-size: 28px; }
 }
@@ -425,7 +422,7 @@ footer { background: var(--wash); border-top: 1px solid var(--line); }
 #students h2 { margin-bottom: 16px; }
 .student-list {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 28px 3%;
   text-align: center;
 }
@@ -433,6 +430,8 @@ footer { background: var(--wash); border-top: 1px solid var(--line); }
 .student-initials {
   display: grid;
   place-items: center;
+  aspect-ratio: 1;
+  margin-bottom: 12px;
   background: #f1eef3;
   color: #796981;
   font: 440 clamp(36px, 4.2vw, 56px)/1 Newsreader, Georgia, serif;
@@ -753,7 +752,6 @@ footer .footer-top { padding-bottom: 22px; }
 .paper-scope { grid-area: scope; display: flex; align-items: center; gap: 20px; }
 .paper-scope button { color: var(--quiet); border-bottom: 2px solid transparent; padding-block: 4px; }
 .paper-scope button[aria-pressed="true"] { color: var(--purple); font-weight: 600; border-color: currentColor; }
-#paper-count { font-size: 13px; color: var(--quiet); }
 .publication-legend, #reset-papers { justify-self: end; }
 #area { border: 1px solid #cfcad1; background: transparent; border-radius: 3px; padding-inline: 10px; height: 44px; font-size: 14px; }
 .search-controls { min-width: 0; }
@@ -776,7 +774,6 @@ footer .footer-top { padding-bottom: 22px; }
   .search { grid-column: 1/-1; }
   #area { width: 100%; padding-inline: 5px; }
   .paper-scope { gap: 14px; }
-  #paper-count { margin-left: auto; }
   #featured article { padding-block: 19px; grid-template-columns: 32% minmax(0,1fr); }
   #featured h3 { font-size: 17px; }
   #featured p { font-size: 14px; }
@@ -794,8 +791,7 @@ footer .footer-top { padding-bottom: 22px; }
 .person-copy .affiliations { margin-bottom: 12px; }
 .contact-card .affiliations { margin-top: 12px; }
 .pi-bio .affiliations { font-size: 14px; text-wrap: pretty; }
-.member-role, .roman-name { display: block; font-size: 13px; color: var(--quiet); margin-top: 3px; }
-html:lang(en) .roman-name { display: none; }
+.member-role { display: block; font-size: 13px; color: var(--quiet); margin-top: 3px; }
 .member-role { color: var(--purple); }
 .member-links { display: flex; justify-content: center; gap: 4px 12px; flex-wrap: wrap; margin-top: 8px; font-size: 13px; color: var(--purple); }
 .member-links a:hover { text-decoration: underline; text-underline-offset: 3px; }
@@ -808,3 +804,6 @@ html:lang(en) .roman-name { display: none; }
   .pi-row .pi-invite { grid-column: 1/-1; }
   .pi-bio .affiliations { font-size: 13px; }
 }
+
+.feature-venue { display: block; line-height: 1.5; margin-bottom: 6px; }
+.member-role { text-wrap: balance; }

@@ -117,7 +117,7 @@ function renderHighlights() {
     <article>
       ${paperImage(p)}
       <div>
-        <span class="feature-venue" lang="en">${escapeHTML(venueName(p))}</span>
+        <span class="feature-venue" lang="en">${escapeHTML(p.venue)}</span>
         <h3 lang="en"><a href="${escapeHTML(p.url)}" target="_blank" rel="noopener">${escapeHTML(p.highlight.title)}</a></h3>
         <p>${escapeHTML(p.highlight[language])}</p>
         ${supplementaryLinks(p)}
@@ -125,22 +125,16 @@ function renderHighlights() {
     </article>`).join('');
 }
 
-function venueName(p) {
-  if (p.shortVenue) return p.shortVenue.split(' · ')[0];
-  if (/workshop|challenge/i.test(p.venue)) return p.venue.split(',')[0];
-  const acronym = p.venue.match(/\(([^)]+)\)/)?.[1];
-  return acronym ? acronym.replace(/ '\d+$/, '') + ' ' + p.year : p.venue;
-}
-
 function supplementaryLinks(paper) {
-  const labels = { Paper: '论文', Listing: '论文目录', Slide: '幻灯片', Poster: '海报', Video: '视频', Appendix: '附录', Code: '代码', Project: '项目', Dataset: '数据集' };
-  const links = [{ label: paper.listing ? 'Listing' : 'Paper', url: paper.url }, ...paper.links];
+  const labels = { Slide: '幻灯片', Poster: '海报', Video: '视频', Appendix: '附录', Code: '代码', Project: '项目', Dataset: '数据集' };
+  const links = paper.links.filter(link => link.url !== paper.url && link.label !== 'Paper');
+  if (!links.length) return '';
   return '<div class="paper-links">' + links.map(({label, url}) =>
     `<a href="${escapeHTML(url)}" target="_blank" rel="noopener">${escapeHTML(language === 'zh' ? labels[label] || label : label)} ↗</a>`
   ).join('') + '</div>';
 }
 
-const memberNames = new Set(['Yinpeng Dong', ...Array.from(document.querySelectorAll('.student-photo'), img => img.alt)]);
+const memberNames = new Set(['Yinpeng Dong', ...Array.from(document.querySelectorAll('.student-list h3'), heading => heading.dataset.en)]);
 function authorLine(paper) {
   return paper.authors.split(/(, and |, | and )/).map(part =>
     memberNames.has(part.replace(/[*#]+$/, '')) ? '<strong>' + escapeHTML(part) + '</strong>' : escapeHTML(part)
@@ -171,7 +165,6 @@ function render(animate = false) {
 
   allPapers.setAttribute('aria-pressed', String(!selectedOnly));
   selectedPapers.setAttribute('aria-pressed', String(selectedOnly));
-  document.getElementById('paper-count').textContent = language === 'zh' ? result.length + ' 篇' : result.length + (result.length === 1 ? ' paper' : ' papers');
   const key = language + result.map((p) => p.title).join('|');
   if (renderedKey === key) return;
   renderedKey = key;
@@ -207,7 +200,7 @@ function render(animate = false) {
         <h3 lang="en">${titleLink(p)}</h3>
         <p class="authors" lang="en">${authors}</p>
         <div class="venue" lang="en">
-          <span title="${escapeHTML(p.venue)}">${escapeHTML(venueName(p))}</span>
+          <span>${escapeHTML(p.venue)}</span>
           ${p.award ? `<span class="award">${escapeHTML(p.award)}</span>` : ''}
         </div>
         ${supplementaryLinks(p)}
