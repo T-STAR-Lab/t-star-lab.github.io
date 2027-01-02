@@ -499,6 +499,8 @@ html:lang(zh) .news-list p[lang="en"] { display: none; }
 .lab-notes .rednote-link { font-size: 16px; font-weight: 620; }
 .lab-notes ul { list-style: none; padding: 0; }
 .lab-notes li { display: flow-root; margin-top: 20px; }
+.note-photo { cursor: pointer; }
+.lab-notes h3 a:is(:hover, :focus-visible) { color: var(--purple); text-decoration: underline; text-underline-offset: 3px; }
 .note-scene .note-photo { margin-bottom: 10px; }
 .note-scene img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: center 61%; }
 .note-poster .note-photo { float: right; width: min(34%, 110px); margin: 2px 0 8px 14px; }

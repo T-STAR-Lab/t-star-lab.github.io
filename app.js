@@ -73,10 +73,10 @@ function paperImage(paper) {
 }
 
 document.addEventListener('click', (event) => {
-  const image = event.target.closest('.paper-image, .topic-figure, .note-photo');
+  const image = event.target.closest('.paper-image, .topic-figure');
   if (!image || !figure.showModal || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
   event.preventDefault();
-  const section = image.closest('.direction, .lab-notes li');
+  const section = image.closest('.direction');
   const paper = papers[image.dataset.paper];
   const preview = image.querySelector('img');
   const heading = figure.querySelector('h2');
@@ -93,7 +93,7 @@ document.addEventListener('click', (event) => {
     (number ? (language === 'zh' ? '图 ' + number + '　' : 'Figure ' + number + '. ') : '') + img.alt;
   figure.querySelector('.source-link').href = paper
     ? paper.figure.source
-    : section.matches('.direction') ? 'sources.html#topics' : 'sources.html#news-photos';
+    : 'sources.html#topics';
   setZoom(false);
   figure.showModal();
   figure.scrollTop = 0;
