@@ -65,7 +65,7 @@ html:lang(zh) .intro h1 {
 }
 .mission {
   margin-top: 17px;
-  max-width: 61ch;
+  max-width: 80ch;
   font-size: clamp(15px, 1.29vw, 17px);
   line-height: 1.7;
   text-wrap: pretty;
@@ -417,6 +417,9 @@ footer { background: var(--wash); border-top: 1px solid var(--line); }
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 28px 3%;
   text-align: center;
+}
+@media (min-width: 1500px) {
+  .student-list { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
 }
 .student-photo { width: 100%; aspect-ratio: 1; height: auto; object-fit: cover; object-position: center 33%; margin-bottom: 12px; }
 .student-initials {
