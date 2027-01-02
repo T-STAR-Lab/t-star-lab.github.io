@@ -4,7 +4,7 @@ const papers = [
     "selected": true,
     "title": "STAR-PólyaMath: Multi-Agent Reasoning under Persistent Meta-Strategic Supervision",
     "year": 2026,
-    "award": "Spotlight",
+    "award": "Spotlight, Accept rate ≈ 0.95%",
     "authors": "Jiaao Wu, Xian Zhang#, Hanzhang Liu, Sophia Zhang, Fan Yang, and Yinpeng Dong#",
     "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2026",
     "url": "https://neurips.cc/virtual/2026/poster/150935",
@@ -200,7 +200,7 @@ const papers = [
     "year": 2026,
     "award": "",
     "authors": "Yichi Zhang#, Nabeel Seedat, Yinpeng Dong#, Peng Cui, Jun Zhu, and Mihaela van der Schaar#",
-    "venue": "International Conference on Machine Learning (ICML), PMLR 306, 158266–158287, 2026",
+    "venue": "International Conference on Machine Learning (ICML), 2026",
     "url": "https://proceedings.mlr.press/v306/zhang26fc.html",
     "links": [],
     "figure": {
@@ -222,7 +222,7 @@ const papers = [
     "year": 2026,
     "award": "",
     "authors": "Yuhao Wang*, Shengfang Zhai*#, Guanghao Jin, Yinpeng Dong, Linyi Yang#, and Jiaheng Zhang",
-    "venue": "International Conference on Machine Learning (ICML), PMLR 306, 132129–132152, 2026",
+    "venue": "International Conference on Machine Learning (ICML), 2026",
     "url": "https://proceedings.mlr.press/v306/wang26kg.html",
     "links": [],
     "figure": {
@@ -244,7 +244,7 @@ const papers = [
     "year": 2026,
     "award": "",
     "authors": "Isabella Duan*#, Xudong Pan*, Yawen Duan*, Adam Gleave, Ranjie Duan, Yang Zhang, Xiaojian Li, Chaochao Lu, Naying Hu, Sören Mindermann, Dongrui Liu, Jie Fu, Peng Xu, Tianxing He, Xudong Guo, Chen Zheng, Wenqi Chen, Jianfeng Cao, Geng Hong, Jiarun Dai, Yinpeng Dong, Brian Tse, Xia Hu, and Min Yang",
-    "venue": "International Conference on Machine Learning (ICML), Position paper, PMLR 306, 170046–170060, 2026",
+    "venue": "International Conference on Machine Learning (ICML), Position Paper, 2026",
     "url": "https://proceedings.mlr.press/v306/duan26g.html",
     "links": [],
     "figure": {
@@ -340,7 +340,7 @@ const papers = [
     "areas": ["safety", "robustness"],
     "title": "Understanding and Benchmarking the Trustworthiness in Multimodal LLMs for Video Understanding",
     "year": 2026,
-    "award": "Oral",
+    "award": "Oral, Accept rate ≈ 4.5%",
     "authors": "Youze Wang, Zijun Chen, Ruoyu Chen, Shishen Gu, Wenbo Hu, Jiayang Liu, Yinpeng Dong, Hang Su, Jun Zhu, Meng Wang, and Richang Hong",
     "venue": "The Fortieth AAAI Conference on Artificial Intelligence (AAAI), 2026",
     "url": "https://ojs.aaai.org/index.php/AAAI/article/view/41135",
@@ -495,7 +495,7 @@ const papers = [
     "year": 2025,
     "award": "",
     "authors": "Yichuan Cao, Yibo Miao, Xiao-Shan Gao, and Yinpeng Dong#",
-    "venue": "Advances in Neural Information Processing Systems (NeurIPS), San Diego, USA, 2025",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2025",
     "url": "https://neurips.cc/virtual/2025/poster/118448",
     "links": [],
     "figure": {
@@ -515,7 +515,7 @@ const papers = [
     "year": 2025,
     "award": "",
     "authors": "Yao Huang, Huanran Chen, Shouwei Ruan, Yichi Zhang, Xingxing Wei, and Yinpeng Dong#",
-    "venue": "Advances in Neural Information Processing Systems (NeurIPS), San Diego, USA, 2025",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2025",
     "url": "https://neurips.cc/virtual/2025/poster/119969",
     "links": [],
     "figure": {
@@ -538,7 +538,7 @@ const papers = [
     "year": 2025,
     "award": "",
     "authors": "Yao Huang, Yitong Sun, Yichi Zhang, Ruochen Zhang, Yinpeng Dong, and Xingxing Wei",
-    "venue": "Advances in Neural Information Processing Systems (NeurIPS), San Diego, USA, 2025",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2025",
     "url": "https://neurips.cc/virtual/2025/poster/121389",
     "links": [],
     "figure": {
@@ -559,9 +559,9 @@ const papers = [
     "selected": true,
     "title": "STAIR: Improving Safety Alignment with Introspective Reasoning",
     "year": 2025,
-    "award": "Oral, Accept rate ~1%",
+    "award": "Oral, Accept rate ≈ 0.89%",
     "authors": "Yichi Zhang, Siyuan Zhang, Yao Huang, Zeyu Xia, Zhengwei Fang, Xiao Yang, Ranjie Duan, Dong Yan, Yinpeng Dong#, and Jun Zhu#",
-    "venue": "International Conference on Machine Learning (ICML), Vancouver, Canada, 2025",
+    "venue": "International Conference on Machine Learning (ICML), 2025",
     "url": "https://proceedings.mlr.press/v267/zhang25cx.html",
     "links": [],
     "figure": {
@@ -581,9 +581,9 @@ const papers = [
     "areas": ["generative", "robustness"],
     "title": "Efficient Input-level Backdoor Defense on Text-to-Image Synthesis via Neuron Activation Variation",
     "year": 2025,
-    "award": "Highlight, Accept rate ~2%",
+    "award": "Highlight, Accept rate ≈ 2.3%",
     "authors": "Shengfang Zhai, Jiajun Li, Yue Liu, Huanran Chen, Zhihua Tian, Wenjie Qu, Qingni Shen, Ruoxi Jia, Yinpeng Dong#, and Jiaheng Zhang",
-    "venue": "International Conference on Computer Vision (ICCV), Honolulu, Hawaii, USA, 2025",
+    "venue": "International Conference on Computer Vision (ICCV), 2025",
     "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Zhai_Efficient_Input-level_Backdoor_Defense_on_Text-to-Image_Synthesis_via_Neuron_Activation_ICCV_2025_paper.pdf",
     "links": [],
     "figure": {
@@ -601,9 +601,9 @@ const papers = [
     "areas": ["safety", "robustness"],
     "title": "AdvDreamer Unveils: Are Vision-Language Models Truly Ready for Real-World 3D Variations?",
     "year": 2025,
-    "award": "Highlight, Accept rate ~2%",
+    "award": "Highlight, Accept rate ≈ 2.3%",
     "authors": "Shouwei Ruan, Hanqing Liu, Yao Huang, Xiaoqi Wang, Caixin Kang, Hang Su, Yinpeng Dong, and Xingxing Wei",
-    "venue": "International Conference on Computer Vision (ICCV), Honolulu, Hawaii, USA, 2025",
+    "venue": "International Conference on Computer Vision (ICCV), 2025",
     "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Ruan_AdvDreamer_Unveils_Are_Vision-Language_Models_Truly_Ready_for_Real-World_3D_ICCV_2025_paper.pdf",
     "links": [],
     "figure": {
@@ -623,7 +623,7 @@ const papers = [
     "year": 2025,
     "award": "",
     "authors": "Siyuan Zhang, Yichi Zhang, Yinpeng Dong, Hang Su",
-    "venue": "Empirical Methods in Natural Language Processing (EMNLP), Suzhou, China, 2025",
+    "venue": "Empirical Methods in Natural Language Processing (EMNLP), 2025",
     "url": "https://aclanthology.org/2025.findings-emnlp.211.pdf",
     "links": [],
     "figure": {
@@ -643,7 +643,7 @@ const papers = [
     "year": 2025,
     "award": "",
     "authors": "Yao Huang, Yitong Sun, Shouwei Ruan, Yichi Zhang, Yinpeng Dong#, and Xingxing Wei#",
-    "venue": "The 63rd Annual Meeting of the Association for Computational Linguistics (ACL), Vienna, Austria, 2025",
+    "venue": "The 63rd Annual Meeting of the Association for Computational Linguistics (ACL), 2025",
     "url": "https://aclanthology.org/2025.findings-acl.410.pdf",
     "links": [],
     "figure": {
@@ -704,7 +704,7 @@ const papers = [
     "year": 2025,
     "award": "",
     "authors": "Xingxing Wei, Caixin Kang, Yinpeng Dong, Zhengyi Wang, Shouwei Ruan, Yubo Chen, and Hang Su",
-    "venue": "IEEE Transaction on Pattern Analysis and Machine Intelligence (TPAMI), 2025",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2025",
     "url": "https://ieeexplore.ieee.org/document/11114945",
     "links": [],
     "figure": {
@@ -724,7 +724,7 @@ const papers = [
     "year": 2025,
     "award": "",
     "authors": "Xingxing Wei#, Shouwei Ruan, Yinpeng Dong, Hang Su, and Xiaochun Cao#",
-    "venue": "IEEE Transaction on Pattern Analysis and Machine Intelligence (TPAMI), 2025",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2025",
     "url": "https://ieeexplore.ieee.org/document/10829780",
     "links": [],
     "figure": {
@@ -746,7 +746,7 @@ const papers = [
     "year": 2024,
     "award": "",
     "authors": "Yichi Zhang, Yao Huang, Yitong Sun, Chang Liu, Zhe Zhao, Zhengwei Fang, Yifan Wang, Huanran Chen, Xiao Yang, Xingxing Wei, Hang Su, Yinpeng Dong#, and Jun Zhu",
-    "venue": "Advances in Neural Information Processing Systems (NeurIPS) Datasets and Benchmarks Track, Vancouver, Canada, 2024",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS) Datasets and Benchmarks Track, 2024",
     "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/586640cda3db2dc77349013dcefee456-Abstract-Datasets_and_Benchmarks_Track.html",
     "links": [],
     "figure": {
@@ -768,7 +768,7 @@ const papers = [
     "year": 2024,
     "award": "",
     "authors": "Yibo Miao, Yifan Zhu, Lijia Yu, Jun Zhu, Xiao-Shan Gao, and Yinpeng Dong#",
-    "venue": "Advances in Neural Information Processing Systems (NeurIPS) Datasets and Benchmarks Track, Vancouver, Canada, 2024",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS) Datasets and Benchmarks Track, 2024",
     "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/74eed5f568354c2e77dd9b018f38a9d4-Paper-Datasets_and_Benchmarks_Track.pdf",
     "links": [],
     "figure": {
@@ -788,7 +788,7 @@ const papers = [
     "year": 2024,
     "award": "",
     "authors": "Huanran Chen, Yinpeng Dong, Shitong Shao, Zhongkai Hao, Xiao Yang, Hang Su, and Jun Zhu",
-    "venue": "Advances in Neural Information Processing Systems (NeurIPS), Vancouver, Canada, 2024",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2024",
     "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/59a3444d39b97ba01a17994f938e1ccc-Paper-Conference.pdf",
     "links": [],
     "figure": {
@@ -808,7 +808,7 @@ const papers = [
     "year": 2024,
     "award": "",
     "authors": "Shengfang Zhai, Huanran Chen, Yinpeng Dong#, Jiajun Li, Qingni Shen, Yansong Gao, Hang Su, and Yang Liu",
-    "venue": "Advances in Neural Information Processing Systems (NeurIPS), Vancouver, Canada, 2024",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2024",
     "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/874411a224a1934b80d499068384808b-Paper-Conference.pdf",
     "links": [],
     "figure": {
@@ -828,7 +828,7 @@ const papers = [
     "year": 2024,
     "award": "",
     "authors": "Yibo Miao, Yinpeng Dong#, Jinlai Zhang, Lijia Yu, Xiao Yang, and Xiao-Shan Gao",
-    "venue": "Advances in Neural Information Processing Systems (NeurIPS), Vancouver, Canada, 2024",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2024",
     "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/7e0af0d1bc0ec2a90fc294be2e00447e-Paper-Conference.pdf",
     "links": [],
     "figure": {
@@ -846,9 +846,9 @@ const papers = [
     "areas": ["foundations"],
     "title": "Omniview-Tuning: Boosting Viewpoint Invariance of Vision-Language Pre-training Models",
     "year": 2024,
-    "award": "Oral",
+    "award": "Oral, Accept rate ≈ 2.3%",
     "authors": "Shouwei Ruan, Yinpeng Dong, Liu Hanqing, Yao Huang, Hang Su, and Xingxing Wei",
-    "venue": "European Conference on Computer Vision (ECCV), Milano, Italy, 2024",
+    "venue": "European Conference on Computer Vision (ECCV), 2024",
     "url": "https://doi.org/10.1007/978-3-031-73347-5_18",
     "links": [],
     "figure": {
@@ -868,7 +868,7 @@ const papers = [
     "year": 2024,
     "award": "",
     "authors": "Caixin Kang, Yinpeng Dong, Zhengyi Wang, Shouwei Ruan, Yubo Chen, Hang Su, and Xingxing Wei",
-    "venue": "European Conference on Computer Vision (ECCV), Milano, Italy, 2024",
+    "venue": "European Conference on Computer Vision (ECCV), 2024",
     "url": "https://doi.org/10.1007/978-3-031-72943-0_8",
     "links": [],
     "figure": {
@@ -888,7 +888,7 @@ const papers = [
     "year": 2024,
     "award": "",
     "authors": "Xiaopei Zhu, Peiyang Xu, Guanning Zeng, Yinpeng Dong, and Xiaolin Hu",
-    "venue": "ACM International Conference on Multimedia (MM), Melbourne, Australia, 2024",
+    "venue": "ACM International Conference on Multimedia (MM), 2024",
     "url": "https://openreview.net/forum?id=5snfb4ip0a",
     "links": [],
     "figure": {
@@ -908,7 +908,7 @@ const papers = [
     "year": 2024,
     "award": "",
     "authors": "Tong Liu, Yingjie Zhang, Zhe Zhao, Yinpeng Dong, Guozhu Meng, and Kai Chen",
-    "venue": "33rd USENIX Security Symposium (USENIX Security '24), Philadelphia, PA, USA, 2024",
+    "venue": "33rd USENIX Security Symposium (USENIX Security), 2024",
     "url": "https://www.usenix.org/system/files/usenixsecurity24-liu-tong.pdf",
     "links": [],
     "figure": {
@@ -929,7 +929,7 @@ const papers = [
     "year": 2024,
     "award": "",
     "authors": "Huanran Chen, Yinpeng Dong, Zhengyi Wang, Xiao Yang, Chengqi Duan, Hang Su, and Jun Zhu",
-    "venue": "International Conference on Machine Learning (ICML), Vienna, Austria, 2024",
+    "venue": "International Conference on Machine Learning (ICML), 2024",
     "url": "https://proceedings.mlr.press/v235/chen24k.html",
     "links": [],
     "figure": {
@@ -949,7 +949,7 @@ const papers = [
     "year": 2024,
     "award": "",
     "authors": "Shuyu Cheng, Yibo Miao, Yinpeng Dong#, Xiao Yang, Xiao-Shan Gao, and Jun Zhu",
-    "venue": "International Conference on Machine Learning (ICML), Vienna, Austria, 2024",
+    "venue": "International Conference on Machine Learning (ICML), 2024",
     "url": "https://proceedings.mlr.press/v235/cheng24h.html",
     "links": [],
     "figure": {
@@ -969,7 +969,7 @@ const papers = [
     "year": 2024,
     "award": "",
     "authors": "Zhuo Huang, Chang Liu, Yinpeng Dong, Hang Su, Shibao Zheng, and Tongliang Liu",
-    "venue": "International Conference on Machine Learning (ICML), Vienna, Austria, 2024",
+    "venue": "International Conference on Machine Learning (ICML), 2024",
     "url": "https://proceedings.mlr.press/v235/huang24o.html",
     "links": [],
     "figure": {
@@ -989,7 +989,7 @@ const papers = [
     "year": 2024,
     "award": "",
     "authors": "Yifan Zhu, Yibo Miao, Yinpeng Dong, and Xiao-Shan Gao",
-    "venue": "International Conference on Machine Learning (ICML), Vienna, Austria, 2024",
+    "venue": "International Conference on Machine Learning (ICML), 2024",
     "url": "https://proceedings.mlr.press/v235/zhu24i.html",
     "links": [],
     "figure": {
@@ -1007,9 +1007,9 @@ const papers = [
     "areas": ["robustness"],
     "title": "Exploring the Transferability of Visual Prompting for Multimodal Large Language Models",
     "year": 2024,
-    "award": "Highlight, Accept rate ~2.8%",
+    "award": "Highlight, Accept rate ≈ 2.8%",
     "authors": "Yichi Zhang, Yinpeng Dong#, Siyuan Zhang, Tianzan Min, Hang Su, and Jun Zhu",
-    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), Seattle, USA, 2024",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2024",
     "url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Zhang_Exploring_the_Transferability_of_Visual_Prompting_for_Multimodal_Large_Language_CVPR_2024_paper.pdf",
     "links": [],
     "figure": {
@@ -1029,7 +1029,7 @@ const papers = [
     "year": 2024,
     "award": "",
     "authors": "Yao Huang, Yinpeng Dong#, Shouwei Ruan, Xiao Yang, Hang Su, and Xingxing Wei",
-    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), Seattle, USA, 2024",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2024",
     "url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Huang_Towards_Transferable_Targeted_3D_Adversarial_Attack_in_the_Physical_World_CVPR_2024_paper.pdf",
     "links": [],
     "figure": {
@@ -1049,7 +1049,7 @@ const papers = [
     "year": 2024,
     "award": "",
     "authors": "Qian Li, Yuxiao Hu, Yinpeng Dong, Dongxiao Zhang, and Yuntian Chen",
-    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), Seattle, USA, 2024",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2024",
     "url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Li_Focus_on_Hiders_Exploring_Hidden_Threats_for_Enhancing_Adversarial_Training_CVPR_2024_paper.pdf",
     "links": [],
     "figure": {
@@ -1069,7 +1069,7 @@ const papers = [
     "year": 2024,
     "award": "",
     "authors": "Huanran Chen, Yichi Zhang, Yinpeng Dong#, Xiao Yang, Hang Su, and Jun Zhu",
-    "venue": "International Conference on Learning Representations (ICLR), Vienna, Austria, 2024",
+    "venue": "International Conference on Learning Representations (ICLR), 2024",
     "url": "https://openreview.net/forum?id=AcJrSoArlh",
     "links": [],
     "figure": {
@@ -1089,7 +1089,7 @@ const papers = [
     "year": 2024,
     "award": "",
     "authors": "Lingxuan Wu, Xiao Yang, Yinpeng Dong, Liuwei Xie, Hang Su, and Jun Zhu",
-    "venue": "International Conference on Learning Representations (ICLR), Vienna, Austria, 2024",
+    "venue": "International Conference on Learning Representations (ICLR), 2024",
     "url": "https://openreview.net/forum?id=uXjfOmTiDt",
     "links": [],
     "figure": {
@@ -1110,7 +1110,7 @@ const papers = [
     "year": 2023,
     "award": "",
     "authors": "Yinpeng Dong, Huanran Chen, Jiawei Chen, Zhengwei Fang, Xiao Yang, Yichi Zhang, Yu Tian, Hang Su, and Jun Zhu",
-    "venue": "NeurIPS 2023 Workshop on Robustness of Few-shot and Zero-shot Learning in Foundation Models, New Orleans, USA, 2023",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS) Workshop on Robustness of Few-shot and Zero-shot Learning in Foundation Models, 2023",
     "url": "https://openreview.net/pdf/07a637ef281c1726be307a798d8c2f8e4d6b4284.pdf",
     "links": [],
     "figure": {
@@ -1130,7 +1130,7 @@ const papers = [
     "year": 2023,
     "award": "",
     "authors": "Peng Cui, Dan Zhang, Zhijie Deng, Yinpeng Dong, and Jun Zhu",
-    "venue": "Advances in Neural Information Processing Systems (NeurIPS), New Orleans, USA, 2023",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2023",
     "url": "https://papers.nips.cc/paper_files/paper/2023/file/50251f54848a433f3e47ae3b7cbded53-Paper-Conference.pdf",
     "links": [],
     "figure": {
@@ -1150,7 +1150,7 @@ const papers = [
     "year": 2023,
     "award": "",
     "authors": "Shouwei Ruan, Yinpeng Dong, Hang Su, Jianteng Peng, Ning Chen, and Xingxing Wei",
-    "venue": "International Conference on Computer Vision (ICCV), Paris, France, 2023",
+    "venue": "International Conference on Computer Vision (ICCV), 2023",
     "url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Ruan_Towards_Viewpoint-Invariant_Visual_Recognition_via_Adversarial_Training_ICCV_2023_paper.pdf",
     "links": [],
     "figure": {
@@ -1170,7 +1170,7 @@ const papers = [
     "year": 2023,
     "award": "",
     "authors": "Yikai Wang, Yinpeng Dong, Fuchun Sun, and Xiao Yang",
-    "venue": "International Conference on Computer Vision (ICCV), Paris, France, 2023",
+    "venue": "International Conference on Computer Vision (ICCV), 2023",
     "url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Wang_Root_Pose_Decomposition_Towards_Generic_Non-rigid_3D_Reconstruction_with_Monocular_ICCV_2023_paper.pdf",
     "links": [],
     "figure": {
@@ -1188,9 +1188,9 @@ const papers = [
     "areas": ["safety", "generative", "robustness"],
     "title": "Text-to-Image Diffusion Models can be Easily Backdoored through Multimodal Data Poisoning",
     "year": 2023,
-    "award": "Oral",
+    "award": "Oral, Accept rate ≈ 5.4%",
     "authors": "Shengfang Zhai, Yinpeng Dong#, Qingni Shen, Shi Pu, Yuejian Fang, and Hang Su",
-    "venue": "ACM International Conference on Multimedia (MM), Ottawa, Canada, 2023",
+    "venue": "ACM International Conference on Multimedia (MM), 2023",
     "url": "https://dl.acm.org/doi/10.1145/3581783.3612108",
     "links": [],
     "figure": {
@@ -1230,7 +1230,7 @@ const papers = [
     "year": 2023,
     "award": "",
     "authors": "Zhongkai Hao, Zhengyi Wang, Hang Su, Chengyang Ying, Yinpeng Dong, Songming Liu, Ze Cheng, Jian Song, Jun Zhu",
-    "venue": "International Conference on Machine Learning (ICML), Honolulu, Hawaii, USA, 2023",
+    "venue": "International Conference on Machine Learning (ICML), 2023",
     "url": "https://proceedings.mlr.press/v202/hao23c/hao23c.pdf",
     "links": [],
     "figure": {
@@ -1250,7 +1250,7 @@ const papers = [
     "year": 2023,
     "award": "",
     "authors": "Yinpeng Dong, Caixin Kang, Jinlai Zhang, Zijian Zhu, Yikai Wang, Xiao Yang, Hang Su, Xingxing Wei, and Jun Zhu",
-    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), Vancouver, Canada, 2023",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2023",
     "url": "https://openaccess.thecvf.com/content/CVPR2023/papers/Dong_Benchmarking_Robustness_of_3D_Object_Detection_to_Common_Corruptions_CVPR_2023_paper.pdf",
     "links": [],
     "figure": {
@@ -1268,9 +1268,9 @@ const papers = [
     "areas": ["robustness"],
     "title": "Towards Effective Adversarial Textured 3D Meshes on Physical Face Recognition",
     "year": 2023,
-    "award": "Highlight, Accept rate ~2.5%",
+    "award": "Highlight, Accept rate ≈ 2.6%",
     "authors": "Xiao Yang, Chang Liu, Longlong Xu, Yikai Wang, Yinpeng Dong#, Ning Chen, Hang Su, and Jun Zhu",
-    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), Vancouver, Canada, 2023",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2023",
     "url": "https://openaccess.thecvf.com/content/CVPR2023/papers/Yang_Towards_Effective_Adversarial_Textured_3D_Meshes_on_Physical_Face_Recognition_CVPR_2023_paper.pdf",
     "links": [],
     "figure": {
@@ -1290,7 +1290,7 @@ const papers = [
     "year": 2023,
     "award": "",
     "authors": "Zijian Zhu, Yichi Zhang, Hai Chen, Yinpeng Dong#, Shu Zhao, Wenbo Ding, Jiachen Zhong, and Shibao Zheng",
-    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), Vancouver, Canada, 2023",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2023",
     "url": "https://openaccess.thecvf.com/content/CVPR2023/papers/Zhu_Understanding_the_Robustness_of_3D_Object_Detection_With_Birds-Eye-View_Representations_CVPR_2023_paper.pdf",
     "links": [],
     "figure": {
@@ -1310,7 +1310,7 @@ const papers = [
     "year": 2023,
     "award": "",
     "authors": "Yikai Wang, Wenbing Huang, Yinpeng Dong, Fuchun Sun, and Anbang Yao",
-    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), Vancouver, Canada, 2023",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2023",
     "url": "https://openaccess.thecvf.com/content/CVPR2023/papers/Wang_Compacting_Binary_Neural_Networks_by_Sparse_Kernel_Selection_CVPR_2023_paper.pdf",
     "links": [],
     "figure": {
@@ -1331,7 +1331,7 @@ const papers = [
     "year": 2022,
     "award": "",
     "authors": "Yinpeng Dong, Shouwei Ruan, Hang Su, Caixin Kang, Xingxing Wei, and Jun Zhu",
-    "venue": "Advances in Neural Information Processing Systems (NeurIPS), New Orleans, USA, 2022",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2022",
     "url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/eee7ae5cf0c4356c2aeca400771791aa-Paper-Conference.pdf",
     "links": [
       {
@@ -1356,7 +1356,7 @@ const papers = [
     "year": 2022,
     "award": "",
     "authors": "Yuanhao Ban and Yinpeng Dong#",
-    "venue": "Advances in Neural Information Processing Systems (NeurIPS), New Orleans, USA, 2022",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2022",
     "url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/084727e8abf90a8365b940036329cb6f-Paper-Conference.pdf",
     "links": [],
     "figure": {
@@ -1376,7 +1376,7 @@ const papers = [
     "year": 2022,
     "award": "",
     "authors": "Yibo Miao, Yinpeng Dong#, Jun Zhu, and Xiao-Shan Gao",
-    "venue": "Advances in Neural Information Processing Systems (NeurIPS), New Orleans, USA, 2022",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2022",
     "url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/7c818dd40651b420873af70b8a790e3f-Paper-Conference.pdf",
     "links": [],
     "figure": {
@@ -1396,7 +1396,7 @@ const papers = [
     "year": 2022,
     "award": "",
     "authors": "Xiaoyi Chen, Yinpeng Dong, Zeyu Sun, Shengfang Zhai, Qingni Shen, and Zhonghai Wu",
-    "venue": "European Symposium on Research in Computer Security (ESORICS), Online, 2022",
+    "venue": "European Symposium on Research in Computer Security (ESORICS), 2022",
     "url": "https://link.springer.com/chapter/10.1007/978-3-031-17140-6_22",
     "links": [],
     "figure": {
@@ -1416,7 +1416,7 @@ const papers = [
     "year": 2022,
     "award": "",
     "authors": "Xiao Yang, Yinpeng Dong, Tianyu Pang, Hang Su, and Jun Zhu",
-    "venue": "Advances in European Conference on Computer Vision (ECCV), Tel Aviv, Israel, 2022",
+    "venue": "European Conference on Computer Vision (ECCV), 2022",
     "url": "https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136640714.pdf",
     "links": [],
     "figure": {
@@ -1436,7 +1436,7 @@ const papers = [
     "year": 2022,
     "award": "Best Paper Award",
     "authors": "Shih-Han Chan, Yinpeng Dong, Jun Zhu, Xiaolu Zhang, Jun Zhou",
-    "venue": "ECCV 2022 workshop on Adversarial Robustness in the Real World, Tel Aviv, Israel, 2022",
+    "venue": "European Conference on Computer Vision (ECCV) Workshop on Adversarial Robustness in the Real World, 2022",
     "url": "https://doi.org/10.1007/978-3-031-25056-9_26",
     "links": [],
     "figure": {
@@ -1476,7 +1476,7 @@ const papers = [
     "year": 2022,
     "award": "",
     "authors": "Qi-An Fu, Yinpeng Dong, Hang Su, Jun Zhu, and Chao Zhang",
-    "venue": "31st USENIX Security Symposium (USENIX Security '22), Boston, MA, USA, 2022",
+    "venue": "31st USENIX Security Symposium (USENIX Security), 2022",
     "url": "https://www.usenix.org/system/files/sec22-fu-qi.pdf",
     "links": [],
     "figure": {
@@ -1496,7 +1496,7 @@ const papers = [
     "year": 2022,
     "award": "",
     "authors": "Zhongkai Hao, Chengyang Ying, Yinpeng Dong, Hang Su, Jian Song, and Jun Zhu",
-    "venue": "International Conference on Machine Learning (ICML), Baltimore, Maryland, USA, 2022",
+    "venue": "International Conference on Machine Learning (ICML), 2022",
     "url": "https://proceedings.mlr.press/v162/hao22c/hao22c.pdf",
     "links": [],
     "figure": {
@@ -1516,7 +1516,7 @@ const papers = [
     "year": 2022,
     "award": "",
     "authors": "Tianyu Pang, Huishuai Zhang, Di He, Yinpeng Dong, Hang Su, Wei Chen, Jun Zhu, and Tie-Yan Liu",
-    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), New Orleans, Louisiana, USA, 2022",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2022",
     "url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Pang_Two_Coupled_Rejection_Metrics_Can_Tell_Adversarial_Examples_Apart_CVPR_2022_paper.pdf",
     "links": [],
     "figure": {
@@ -1536,7 +1536,7 @@ const papers = [
     "year": 2022,
     "award": "",
     "authors": "Yinpeng Dong, Ke Xu, Xiao Yang, Tianyu Pang, Zhijie Deng, Hang Su, and Jun Zhu",
-    "venue": "International Conference on Learning Representations (ICLR), Online, 2022",
+    "venue": "International Conference on Learning Representations (ICLR), 2022",
     "url": "https://openreview.net/forum?id=7gE9V9GBZaI",
     "links": [
       {
@@ -1561,7 +1561,7 @@ const papers = [
     "year": 2021,
     "award": "",
     "authors": "Yinpeng Dong*, Shuyu Cheng*, Tianyu Pang, Hang Su, and Jun Zhu",
-    "venue": "IEEE Transaction on Pattern Analysis and Machine Intelligence (TPAMI), 2021",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2021",
     "url": "https://ieeexplore.ieee.org/document/9609659",
     "links": [],
     "figure": {
@@ -1581,7 +1581,7 @@ const papers = [
     "year": 2021,
     "award": "",
     "authors": "Tianyu Pang*, Xiao Yang*, Yinpeng Dong, Hang Su, and Jun Zhu",
-    "venue": "Advances in Neural Information Processing Systems (NeurIPS), Online, 2021",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2021",
     "url": "https://proceedings.neurips.cc/paper/2021/file/16d11e9595188dbad0418a85f0351aba-Paper.pdf",
     "links": [],
     "figure": {
@@ -1601,7 +1601,7 @@ const papers = [
     "year": 2021,
     "award": "",
     "authors": "Yinpeng Dong, Xiao Yang, Zhijie Deng, Tianyu Pang, Zihao Xiao, Hang Su, and Jun Zhu",
-    "venue": "International Conference on Computer Vision (ICCV), Online, 2021",
+    "venue": "International Conference on Computer Vision (ICCV), 2021",
     "url": "https://openaccess.thecvf.com/content/ICCV2021/papers/Dong_Black-Box_Detection_of_Backdoor_Attacks_With_Limited_Information_and_Data_ICCV_2021_paper.pdf",
     "links": [
       {
@@ -1634,7 +1634,7 @@ const papers = [
     "year": 2021,
     "award": "",
     "authors": "Xiao Yang, Yinpeng Dong, Tianyu Pang, Hang Su, Jun Zhu, Yuefeng Chen, and Hui Xue",
-    "venue": "International Conference on Computer Vision (ICCV), Online, 2021",
+    "venue": "International Conference on Computer Vision (ICCV), 2021",
     "url": "https://openaccess.thecvf.com/content/ICCV2021/papers/Yang_Towards_Face_Encryption_by_Generating_Adversarial_Identity_Masks_ICCV_2021_paper.pdf",
     "links": [],
     "figure": {
@@ -1654,7 +1654,7 @@ const papers = [
     "year": 2021,
     "award": "",
     "authors": "Zihao Xiao, Xianfeng Gao, Chilin Fu, Yinpeng Dong, Wei Gao, Xiaolu Zhang, Jun Zhou, and Jun Zhu",
-    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), Online, 2021",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2021",
     "url": "https://openaccess.thecvf.com/content/CVPR2021/papers/Xiao_Improving_Transferability_of_Adversarial_Patches_on_Face_Recognition_With_Generative_CVPR_2021_paper.pdf",
     "links": [],
     "figure": {
@@ -1674,7 +1674,7 @@ const papers = [
     "year": 2021,
     "award": "",
     "authors": "Tianyu Pang, Xiao Yang, Yinpeng Dong, Hang Su, and Jun Zhu",
-    "venue": "International Conference on Learning Representations (ICLR), Vienna, Austria, 2021",
+    "venue": "International Conference on Learning Representations (ICLR), 2021",
     "url": "https://openreview.net/forum?id=Xb8xvrtB8Ce",
     "links": [],
     "figure": {
@@ -1694,7 +1694,7 @@ const papers = [
     "year": 2020,
     "award": "",
     "authors": "Yinpeng Dong*, Zhijie Deng*, Tianyu Pang, Hang Su, and Jun Zhu",
-    "venue": "Advances in Neural Information Processing Systems (NeurIPS), Vancouver, Canada, 2020",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2020",
     "url": "https://papers.nips.cc/paper/2020/file/5de8a36008b04a6167761fa19b61aa6c-Paper.pdf",
     "links": [
       {
@@ -1723,7 +1723,7 @@ const papers = [
     "year": 2020,
     "award": "",
     "authors": "Zhijie Deng, Yinpeng Dong, Shifeng Zhang, and Jun Zhu",
-    "venue": "Advances in Neural Information Processing Systems (NeurIPS), Vancouver, Canada, 2020",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2020",
     "url": "https://papers.nips.cc/paper/2020/file/aa85e45da94cb0d78853c50ba636a15a-Paper.pdf",
     "links": [],
     "figure": {
@@ -1743,7 +1743,7 @@ const papers = [
     "year": 2020,
     "award": "",
     "authors": "Tianyu Pang, Xiao Yang, Yinpeng Dong, Kun Xu, Hang Su, and Jun Zhu",
-    "venue": "Advances in Neural Information Processing Systems (NeurIPS), Vancouver, Canada, 2020",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2020",
     "url": "https://papers.nips.cc/paper/2020/file/5898d8095428ee310bf7fa3da1864ff7-Paper.pdf",
     "links": [],
     "figure": {
@@ -1762,9 +1762,9 @@ const papers = [
     "selected": true,
     "title": "Benchmarking Adversarial Robustness on Image Classification",
     "year": 2020,
-    "award": "Oral",
+    "award": "Oral, Accept rate ≈ 5.7%",
     "authors": "Yinpeng Dong, Qi-An Fu, Xiao Yang, Tianyu Pang, Hang Su, Zihao Xiao, and Jun Zhu",
-    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), Seattle, USA, 2020",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2020",
     "url": "https://openaccess.thecvf.com/content_CVPR_2020/papers/Dong_Benchmarking_Adversarial_Robustness_on_Image_Classification_CVPR_2020_paper.pdf",
     "links": [
       {
@@ -1797,7 +1797,7 @@ const papers = [
     "year": 2020,
     "award": "",
     "authors": "Tianyu Pang, Kun Xu, Yinpeng Dong, Chao Du, Ning Chen, and Jun Zhu",
-    "venue": "International Conference on Learning Representations (ICLR), Addis Ababa, Ethiopia, 2020",
+    "venue": "International Conference on Learning Representations (ICLR), 2020",
     "url": "https://openreview.net/forum?id=Byg9A24tvB",
     "links": [],
     "figure": {
@@ -1817,7 +1817,7 @@ const papers = [
     "year": 2019,
     "award": "",
     "authors": "Shuyu Cheng*, Yinpeng Dong*, Tianyu Pang, Hang Su, and Jun Zhu",
-    "venue": "Advances in Neural Information Processing Systems (NeurIPS), Vancouver, Canada, 2019",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2019",
     "url": "https://papers.nips.cc/paper/9275-improving-black-box-adversarial-attacks-with-a-transfer-based-prior.pdf",
     "links": [],
     "figure": {
@@ -1836,9 +1836,9 @@ const papers = [
     "selected": true,
     "title": "Evading Defenses to Transferable Adversarial Examples by Translation-Invariant Attacks",
     "year": 2019,
-    "award": "Oral",
+    "award": "Oral, Accept rate ≈ 6.3%",
     "authors": "Yinpeng Dong, Tianyu Pang, Hang Su, and Jun Zhu",
-    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), Long Beach, USA, 2019",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2019",
     "url": "https://openaccess.thecvf.com/content_CVPR_2019/papers/Dong_Evading_Defenses_to_Transferable_Adversarial_Examples_by_Translation-Invariant_Attacks_CVPR_2019_paper.pdf",
     "links": [
       {
@@ -1871,7 +1871,7 @@ const papers = [
     "year": 2019,
     "award": "",
     "authors": "Yinpeng Dong, Hang Su, Baoyuan Wu, Zhifeng Li, Wei Liu, Tong Zhang, and Jun Zhu",
-    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), Long Beach, USA, 2019",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2019",
     "url": "https://openaccess.thecvf.com/content_CVPR_2019/papers/Dong_Efficient_Decision-Based_Black-Box_Adversarial_Attacks_on_Face_Recognition_CVPR_2019_paper.pdf",
     "links": [
       {
@@ -1920,7 +1920,7 @@ const papers = [
     "year": 2019,
     "award": "",
     "authors": "Zhijie Deng, Yinpeng Dong, and Jun Zhu",
-    "venue": "ICML 2019 Workshop on Learning and Reasoning with Graph-Structured Representation, Long Beach, USA, 2019",
+    "venue": "International Conference on Machine Learning (ICML) Workshop on Learning and Reasoning with Graph-Structured Representation, 2019",
     "url": "https://graphreason.github.io/papers/3.pdf",
     "links": [],
     "figure": {
@@ -1940,7 +1940,7 @@ const papers = [
     "year": 2019,
     "award": "",
     "authors": "Yinpeng Dong, Hang Su, Jun Zhu, Fan Bao, and Bo Zhang",
-    "venue": "AAAI-19 Workshop on Network Interpretability for Deep Learning, Honolulu, Hawaii, USA, 2019",
+    "venue": "AAAI Conference on Artificial Intelligence (AAAI) Workshop on Network Interpretability for Deep Learning, 2019",
     "url": "https://dongyp13.github.io/#:~:text=Towards%20Interpretable%20Deep%20Neural%20Networks%20by%20Leveraging%20Adversarial%20Examples",
     "links": [],
     "figure": {
@@ -1961,7 +1961,7 @@ const papers = [
     "year": 2019,
     "award": "",
     "authors": "You Qiaoben, Zheng Wang, Jianguo Li, Yinpeng Dong, Yu-Gang Jiang, and Jun Zhu",
-    "venue": "The Thirty-Third AAAI Conference on Artificial Intelligence (AAAI), Honolulu, Hawaii, USA, 2019",
+    "venue": "The Thirty-Third AAAI Conference on Artificial Intelligence (AAAI), 2019",
     "url": "https://ojs.aaai.org/index.php/AAAI/article/view/4401",
     "links": [],
     "figure": {
@@ -1999,9 +1999,9 @@ const papers = [
     "areas": ["robustness"],
     "title": "Towards Robust Detection of Adversarial Examples",
     "year": 2018,
-    "award": "Spotlight",
+    "award": "Spotlight, Accept rate ≈ 3.5%",
     "authors": "Tianyu Pang, Chao Du, Yinpeng Dong, and Jun Zhu",
-    "venue": "Advances in Neural Information Processing Systems (NeurIPS), Montreal, Canada, 2018",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2018",
     "url": "https://proceedings.neurips.cc/paper_files/paper/2018/file/e0f7a4d0ef9b84b83b693bbf3feb8e6e-Paper.pdf",
     "links": [],
     "figure": {
@@ -2041,7 +2041,7 @@ const papers = [
     "year": 2018,
     "award": "",
     "authors": "Zhou Su, Chen Zhu, Yinpeng Dong, Dongqi Cai, Yurong Chen, and Jianguo Li",
-    "venue": "IEEE Conference on Computer Vision and Pattern Recognition (CVPR), Salt Lake City, USA, 2018",
+    "venue": "IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2018",
     "url": "https://openaccess.thecvf.com/content_cvpr_2018/papers/Su_Learning_Visual_Knowledge_CVPR_2018_paper.pdf",
     "links": [],
     "figure": {
@@ -2061,7 +2061,7 @@ const papers = [
     "year": 2018,
     "award": "",
     "authors": "Fangzhou Liao, Ming Liang, Yinpeng Dong, Tianyu Pang, Jun Zhu, and Xiaolin Hu",
-    "venue": "IEEE Conference on Computer Vision and Pattern Recognition (CVPR), Salt Lake City, USA, 2018",
+    "venue": "IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2018",
     "url": "https://openaccess.thecvf.com/content_cvpr_2018/papers/Liao_Defense_Against_Adversarial_CVPR_2018_paper.pdf",
     "links": [],
     "figure": {
@@ -2080,9 +2080,9 @@ const papers = [
     "selected": true,
     "title": "Boosting Adversarial Attacks with Momentum",
     "year": 2018,
-    "award": "Spotlight",
+    "award": "Spotlight, Accept rate ≈ 6.6%",
     "authors": "Yinpeng Dong, Fangzhou Liao, Tianyu Pang, Hang Su, Jun Zhu, Xiaolin Hu, and Jianguo Li",
-    "venue": "IEEE Conference on Computer Vision and Pattern Recognition (CVPR), Salt Lake City, USA, 2018",
+    "venue": "IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2018",
     "url": "https://openaccess.thecvf.com/content_cvpr_2018/papers/Dong_Boosting_Adversarial_Attacks_CVPR_2018_paper.pdf",
     "links": [
       {
@@ -2104,9 +2104,9 @@ const papers = [
     "areas": ["foundations"],
     "title": "Learning Accurate Low-Bit Deep Neural Networks with Stochastic Quantization",
     "year": 2017,
-    "award": "Oral, Best Paper Nomination",
+    "award": "Oral, Accept rate ≈ 5.7%, Best Paper Nomination",
     "authors": "Yinpeng Dong, Renkun Ni, Jianguo Li, Yurong Chen, Jun Zhu, and Hang Su",
-    "venue": "British Machine Vision Conference (BMVC), London, UK, 2017",
+    "venue": "British Machine Vision Conference (BMVC), 2017",
     "url": "https://www.bmva-archive.org.uk/bmvc/2017/papers/paper189/paper189.pdf",
     "links": [
       {
@@ -2135,7 +2135,7 @@ const papers = [
     "year": 2017,
     "award": "",
     "authors": "Hang Su, Jun Zhu, Yinpeng Dong, and Bo Zhang",
-    "venue": "International Joint Conference on Artificial Intelligence (IJCAI), Melbourne, Australia, 2017",
+    "venue": "International Joint Conference on Artificial Intelligence (IJCAI), 2017",
     "url": "https://www.ijcai.org/proceedings/2017/0386.pdf",
     "links": [],
     "figure": {
@@ -2155,7 +2155,7 @@ const papers = [
     "year": 2017,
     "award": "",
     "authors": "Yinpeng Dong, Hang Su, Jun Zhu, and Bo Zhang",
-    "venue": "IEEE Conference on Computer Vision and Pattern Recognition (CVPR), Honolulu, Hawaii, USA, 2017",
+    "venue": "IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2017",
     "url": "https://openaccess.thecvf.com/content_cvpr_2017/papers/Dong_Improving_Interpretability_of_CVPR_2017_paper.pdf",
     "links": [
       {
@@ -2184,7 +2184,7 @@ const papers = [
     "year": 2016,
     "award": "",
     "authors": "Hang Su, Jun Zhu, Zhaozheng Yin, Yinpeng Dong, and Bo Zhang",
-    "venue": "European Conference on Computer Vision (ECCV), Amsterdam, The Netherlands, 2016",
+    "venue": "European Conference on Computer Vision (ECCV), 2016",
     "url": "https://doi.org/10.1007/978-3-319-46484-8_35",
     "links": [],
     "figure": {
@@ -2204,7 +2204,7 @@ const papers = [
     "year": 2016,
     "award": "",
     "authors": "Yujie Qian*, Yinpeng Dong*, Ye Ma*, Hailong Jin, and Juanzi Li",
-    "venue": "SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD) Workshop KDDCUP, San Francisco, USA, 2016",
+    "venue": "SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD) Workshop KDDCUP, 2016",
     "url": "https://people.csail.mit.edu/yujieq/#:~:text=Feature%20Engineering%20and%20Ensemble%20Modeling%20for%20Paper%20Acceptance%20Rank%20Prediction",
     "links": [],
     "figure": {
@@ -2225,7 +2225,7 @@ const papers = [
     "year": 2016,
     "award": "",
     "authors": "Hang Su, Yinpeng Dong, Jun Zhu, Haibin Ling, and Bo Zhang",
-    "venue": "International Joint Conference on Artificial Intelligence (IJCAI), New York, USA, 2016",
+    "venue": "International Joint Conference on Artificial Intelligence (IJCAI), 2016",
     "url": "https://www.ijcai.org/Proceedings/16/Papers/490.pdf",
     "links": [
       {

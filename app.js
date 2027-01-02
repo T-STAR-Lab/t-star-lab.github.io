@@ -111,17 +111,18 @@ figure.addEventListener('click', (event) => {
     figure.close();
 });
 
-function supplementaryLinks(paper) {
-  const labels = { Slide: '幻灯片', Poster: '海报', Video: '视频', Appendix: '附录', Code: '代码', Project: '项目', Dataset: '数据集' };
-  const links = paper.links.filter(link => link.url !== paper.url && link.label !== 'Paper');
-  if (!links.length) return '';
-  return '<div class="paper-links">' + links.map(({label, url}) =>
-    `<a href="${escapeHTML(url)}" target="_blank" rel="noopener">${escapeHTML(language === 'zh' ? labels[label] || label : label)} ↗</a>`
-  ).join('') + '</div>';
-}
+// Preserve the source byline, but show contribution markers only for the lab.
+const labAuthors = new Set([
+  'Yinpeng Dong',
+  ...Array.from(document.querySelectorAll('#students h3[data-en]'), el => el.dataset.en),
+]);
 
 function authorLine(paper) {
-  return escapeHTML(paper.authors).replace(/\bYinpeng Dong\b/g, '<strong>$&</strong>');
+  const authors = paper.authors.split(/(, | and )/).map(part => {
+    const name = part.replace(/^and /, '').replace(/[*#]+$/, '');
+    return labAuthors.has(name) ? part : part.replace(/[*#]+$/, '');
+  }).join('');
+  return escapeHTML(authors).replace(/\bYinpeng Dong\b/g, '<strong>$&</strong>');
 }
 function awardLabel(paper) {
   return paper.award ? ` <span class="award">(${escapeHTML(paper.award)})</span>` : '';
@@ -188,7 +189,6 @@ function render(animate = false) {
         <div class="venue" lang="en">
           <span>${escapeHTML(p.venue)}</span>
         </div>
-        ${supplementaryLinks(p)}
       </div>`;
     list.append(article);
   });
