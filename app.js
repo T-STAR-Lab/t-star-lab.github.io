@@ -321,7 +321,12 @@ languageButton.addEventListener('click', () => {
 function showPage(initial = false) {
   if (!initial && figure.open) figure.close();
   const [pageName, slug, subset] = location.hash.slice(1).split('/');
-  const route = pageName === 'research' ? 'home' : pageName === 'people' && slug === 'openings' ? 'join' : pageName;
+  let route = pageName === 'research' ? 'home' : pageName;
+  if (pageName === 'people' && slug === 'openings') route = 'join';
+  if (pageName === 'people' && slug === 'teaching') {
+    route = 'teaching';
+    history.replaceState(null, '', '#teaching');
+  }
   const aliases = {
     reasoning: 'agents',
     evaluation: 'safety',
@@ -338,7 +343,7 @@ function showPage(initial = false) {
   });
   updateTitle();
   let target;
-  if (route === 'people' && ['students', 'teaching'].includes(section)) {
+  if (route === 'people' && section === 'students') {
     target = document.getElementById(section);
   } else if (route === 'home' && (section || pageName === 'research')) {
     target =

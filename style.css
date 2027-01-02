@@ -371,8 +371,8 @@ footer { background: var(--wash); border-top: 1px solid var(--line); }
 .workshop-award { margin-top: 3px; }
 .opening, .award, .workshop-award { color: #ac2331; font-weight: 650; }
 .opening:hover, #openings a:hover { color: #781622; }
-#people .page-masthead, #news .page-masthead { padding-block: 28px 15px; }
-#people h1, #news h1 { font-size: 30px; }
+:is(#people, #news, #teaching) .page-masthead { padding-block: 28px 15px; }
+:is(#people, #news, #teaching) h1 { font-size: 30px; }
 .people-inner {
   display: grid;
   grid-template-columns: minmax(175px, 21%) minmax(0, 1fr);
@@ -451,10 +451,27 @@ footer { background: var(--wash); border-top: 1px solid var(--line); }
   .student-photo { margin-bottom: 9px; }
   .student-initials { font-size: clamp(36px, 11vw, 60px); }
 }
-.courses li { display: grid; grid-template-columns: 35.33% 1fr; align-items: baseline; }
-.courses li + li { border-top: 1px solid var(--line); padding-top: 14px; margin-top: 14px; }
-.courses time { font: 500 15px/1.5 var(--sans); }
-.courses strong { font: 500 16px/1.5 var(--heading); text-wrap: balance; }
+/* Teaching */
+.teaching-section { padding-block: 26px; }
+.teaching-section + .teaching-section { border-top: 1px solid var(--line); }
+.teaching-section h2 { font-size: 22px; margin-bottom: 8px; }
+.courses li {
+  display: grid;
+  grid-template-columns: clamp(225px, 23%, 310px) 1fr;
+  align-items: baseline;
+  gap: 4px 24px;
+  padding-block: 16px;
+}
+.courses li + li { border-top: 1px solid var(--line); }
+.courses span { color: var(--purple); font: 500 15px/1.5 Inter, var(--sans); }
+.courses strong { font: 500 18px/1.45 var(--heading); text-wrap: pretty; }
+@media (max-width: 720px) {
+  .teaching-section { padding-block: 18px; }
+  .teaching-section h2 { font-size: 20px; margin-bottom: 2px; }
+  .courses li { grid-template-columns: 1fr; padding-block: 13px; }
+  .courses span { font-size: 14px; }
+  .courses strong { font-size: 16px; }
+}
 #people { padding-bottom: 34px; }
 
 /* News and contact */
@@ -598,7 +615,6 @@ body:has(dialog[open]) { overflow: hidden; }
   .logo-icon { width: 32px; }
   .people-row { display: block; padding-block: 22px; }
   .people-row h2 { font-size: 20px; margin-bottom: 16px; }
-  .courses li { grid-template-columns: 34.67% 1fr; }
 
   .interior { padding-bottom: 42px; }
   .citation h3 { font-size: 18px; }
@@ -631,9 +647,6 @@ body:has(dialog[open]) { overflow: hidden; }
   .contact-card { border: none; border-top: 1px solid var(--line); padding: 30px 0 0; }
 }
 @media (max-width: 560px) {
-  .courses li { grid-template-columns: minmax(79px, 29%) 1fr; column-gap: 4%; }
-  .courses time { font-size: 13px; }
-  .courses strong { font-size: 15px; }
   .person-links { grid-column: 1/-1; margin: 8px 0 0; }
   .illustrated { grid-template-columns: minmax(0,1fr); gap: 18px; }
   .paper-image { width: 100%; }
@@ -647,7 +660,7 @@ body:has(dialog[open]) { overflow: hidden; }
   .year-select label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .year-select { flex: none; }
 }
-@media (max-width: 720px) {
+@media (max-width: 800px) {
   :root { --bar: 96px; }
   .nav-wrap {
     display: grid;
@@ -667,8 +680,13 @@ body:has(dialog[open]) { overflow: hidden; }
   }
   nav a { flex: none; white-space: nowrap; padding-block: 11px; }
 }
+@media (max-width: 450px) {
+  :root { --bar: 132px; }
+  .nav-wrap { grid-template-rows: 48px 84px; }
+  nav { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; }
+  nav a { justify-self: center; padding-block: 10px; }
+}
 @media (max-width: 380px) {
-  nav a { font-size: 12px; }
   .footer-top, .figure-head h2 { overflow-wrap: anywhere; }
   .figure-tools { gap: 13px; font-size: 13px; }
 }
