@@ -235,20 +235,6 @@ for (const article of news) {
     article.before(heading);
     previousYear = year;
   }
-  const { rednoteTitle, rednoteUrl } = article.dataset;
-  // Keep the profile in the sidebar. Only a verified post URL belongs on a story.
-  if (!rednoteUrl) continue;
-  const source = article.querySelector('.resource-links') || article.querySelector('div');
-  const link = document.createElement('a');
-  link.href = rednoteUrl;
-  link.target = '_blank';
-  link.rel = 'noopener noreferrer';
-  link.dataset.en = 'RedNote post';
-  link.dataset.zh = '小红书原文';
-  link.textContent = link.dataset.en;
-  link.className = 'note-source';
-  if (rednoteTitle) link.title = rednoteTitle;
-  source.append(link);
 }
 
 function renderNews() {
