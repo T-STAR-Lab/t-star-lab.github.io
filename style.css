@@ -370,7 +370,8 @@ footer { background: var(--wash); border-top: 1px solid var(--line); }
 @keyframes enter { from { opacity: 0; transform: translateY(4px); } }
 
 /* People */
-.opening, .award { color: #ac2331; font-weight: 650; }
+.workshop-award { margin-top: 3px; }
+.opening, .award, .workshop-award { color: #ac2331; font-weight: 650; }
 .opening:hover, #openings a:hover { color: #781622; }
 #people .page-masthead, #news .page-masthead { padding-block: 28px 15px; }
 #people h1, #news h1 { font-size: 30px; }

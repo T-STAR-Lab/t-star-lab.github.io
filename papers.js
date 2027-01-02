@@ -141,7 +141,7 @@ const papers = [
     "year": 2026,
     "award": "",
     "authors": "Shengfang Zhai, Leo Marchyok, Yuling Shi, Huanran Chen, Yinpeng Dong, Jiaheng Zhang, and Sanghyun Hong",
-    "venue": "EMNLP Findings, 2026",
+    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP Findings), 2026",
     "url": "https://aclanthology.org/2026.findings-emnlp.194/",
     "links": [],
     "figure": {
@@ -160,7 +160,7 @@ const papers = [
     "year": 2026,
     "award": "",
     "authors": "Siyu Chen, Haoran Wang, Xiaojian Li, Yao Huang, Yinpeng Dong#, and Wei Xu#",
-    "venue": "EMNLP Findings, 2026",
+    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP Findings), 2026",
     "url": "https://aclanthology.org/2026.findings-emnlp.1642/",
     "links": [],
     "figure": {
@@ -199,6 +199,7 @@ const papers = [
     "title": "GLEAN: Guideline-Grounded Evidence Accumulation for High-Stakes Agent Verification",
     "year": 2026,
     "award": "",
+    "workshopAward": "Best Paper Award at the ICLR 2026 Workshop on Agentic AI in the Wild",
     "authors": "Yichi Zhang#, Nabeel Seedat, Yinpeng Dong#, Peng Cui, Jun Zhu, and Mihaela van der Schaar#",
     "venue": "International Conference on Machine Learning (ICML), 2026",
     "url": "https://proceedings.mlr.press/v306/zhang26fc.html",
@@ -261,25 +262,6 @@ const papers = [
     "shortTitle": "AI Systems That Deceive Developers"
   },
   {
-    "areas": ["robustness", "foundations"],
-    "title": "Why Do Unlearnable Examples Work: A Novel Perspective of Mutual Information",
-    "year": 2026,
-    "award": "",
-    "authors": "Yifan Zhu*, Yibo Miao*, Yinpeng Dong, and Xiao-Shan Gao",
-    "venue": "International Conference on Learning Representations (ICLR), 2026",
-    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/afb715947210f5656cbe8917fb8a55ce-Abstract-Conference.html",
-    "links": [],
-    "figure": {
-      "file": "assets/papers/unlearnable-mi.jpg",
-      "width": 770,
-      "height": 264,
-      "source": "https://arxiv.org/pdf/2603.03725#page=4",
-      "number": 1,
-      "en": "Mutual information estimates for clean and poisoned features",
-      "zh": "干净特征与投毒特征的互信息估计"
-    }
-  },
-  {
     "areas": ["safety", "learning"],
     "title": "Towards Safe Reasoning in Large Reasoning Models via Corrective Intervention",
     "year": 2026,
@@ -318,11 +300,30 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness", "foundations"],
+    "title": "Why Do Unlearnable Examples Work: A Novel Perspective of Mutual Information",
+    "year": 2026,
+    "award": "",
+    "authors": "Yifan Zhu*, Yibo Miao*, Yinpeng Dong, and Xiao-Shan Gao",
+    "venue": "International Conference on Learning Representations (ICLR), 2026",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/afb715947210f5656cbe8917fb8a55ce-Abstract-Conference.html",
+    "links": [],
+    "figure": {
+      "file": "assets/papers/unlearnable-mi.jpg",
+      "width": 770,
+      "height": 264,
+      "source": "https://arxiv.org/pdf/2603.03725#page=4",
+      "number": 1,
+      "en": "Mutual information estimates for clean and poisoned features",
+      "zh": "干净特征与投毒特征的互信息估计"
+    }
+  },
+  {
     "areas": ["safety"],
     "title": "Silent Leaks: Implicit Knowledge Extraction Attack on RAG Systems",
     "year": 2026,
     "award": "",
-    "authors": "Yuhao Wang*, Wenjie Qu*, Shengfang Zhai*, Yanze Jiang, Liu Zichen, Yue Liu, Yinpeng Dong, and Jiaheng Zhang",
+    "authors": "Yuhao Wang, Wenjie Qu, Shengfang Zhai, Yanze Jiang, Liu Zichen, Yue Liu, Yinpeng Dong, and Jiaheng Zhang",
     "venue": "International Conference on Learning Representations (ICLR), 2026",
     "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/2974844555dc383ea16c5f35833c7a57-Abstract-Conference.html",
     "links": [],
@@ -413,13 +414,13 @@ const papers = [
       }
     ],
     "figure": {
-      "file": "assets/papers/unindm.svg",
-      "width": 840,
-      "height": 400,
+      "file": "assets/papers/unindm-noise.webp",
+      "width": 1000,
+      "height": 491,
       "source": "https://arxiv.org/abs/2607.16828",
-      "number": null,
-      "en": "Average detection accuracy for four methods, plotted from Table I",
-      "zh": "四种方法的平均检测准确率，依据论文表 I 绘制"
+      "number": 9,
+      "en": "Predicted noise for benign and harmful prompts in SD 1.4 and SD 3, visualized with t-SNE",
+      "zh": "SD 1.4 和 SD 3 在无害与有害提示下的预测噪声分布（t-SNE）"
     }
   },
   {
@@ -553,14 +554,13 @@ const papers = [
     "url": "https://neurips.cc/virtual/2025/poster/119969",
     "links": [],
     "figure": {
-      "file": "assets/papers/steering.webp",
-      "thumb": "assets/papers/thumbs/steering.webp",
-      "width": 720,
-      "height": 119,
-      "source": "https://neurips.cc/virtual/2025/poster/119969",
-      "number": 1,
-      "en": "Residual stream activations at different model layers",
-      "zh": "不同模型层的残差流激活分布"
+      "file": "assets/papers/steering-transfer.webp",
+      "width": 403,
+      "height": 340,
+      "source": "https://arxiv.org/pdf/2505.22411#page=7",
+      "number": 3,
+      "en": "Accuracy and token usage on LiveCodeBench and GPQA-Diamond with and without manifold steering",
+      "zh": "流形引导前后在 LiveCodeBench 和 GPQA-Diamond 上的准确率和词元用量"
     },
     "shortVenue": "NeurIPS 2025"
   },
@@ -621,14 +621,13 @@ const papers = [
     "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Zhai_Efficient_Input-level_Backdoor_Defense_on_Text-to-Image_Synthesis_via_Neuron_Activation_ICCV_2025_paper.pdf",
     "links": [],
     "figure": {
-      "file": "assets/papers/p-9.webp",
-      "thumb": "assets/papers/thumbs/p-9.webp",
-      "width": 640,
-      "height": 144,
-      "source": "https://openaccess.thecvf.com/content/ICCV2025/papers/Zhai_Efficient_Input-level_Backdoor_Defense_on_Text-to-Image_Synthesis_via_Neuron_Activation_ICCV_2025_paper.pdf",
-      "number": 1,
-      "en": "Early changes in neuron activations across four models",
-      "zh": "四种模型在生成初期的神经元激活变化"
+      "file": "assets/papers/navit2i-examples.webp",
+      "width": 473,
+      "height": 328,
+      "source": "https://arxiv.org/pdf/2503.06453#page=4",
+      "number": 3,
+      "en": "Image generation over successive steps with and without backdoor triggers",
+      "zh": "有无后门触发词时的图像生成过程"
     }
   },
   {
@@ -657,7 +656,7 @@ const papers = [
     "year": 2025,
     "award": "",
     "authors": "Siyuan Zhang, Yichi Zhang, Yinpeng Dong, Hang Su",
-    "venue": "EMNLP Findings, 2025",
+    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP Findings), 2025",
     "url": "https://aclanthology.org/2025.findings-emnlp.211/",
     "links": [],
     "figure": {
@@ -677,7 +676,7 @@ const papers = [
     "year": 2025,
     "award": "",
     "authors": "Yao Huang, Yitong Sun, Shouwei Ruan, Yichi Zhang, Yinpeng Dong#, and Xingxing Wei#",
-    "venue": "ACL Findings, 2025",
+    "venue": "Annual Meeting of the Association for Computational Linguistics (ACL Findings), 2025",
     "url": "https://aclanthology.org/2025.findings-acl.410/",
     "links": [],
     "figure": {
@@ -906,14 +905,13 @@ const papers = [
     "url": "https://doi.org/10.1007/978-3-031-72943-0_8",
     "links": [],
     "figure": {
-      "file": "assets/papers/p-23.webp",
-      "thumb": "assets/papers/thumbs/p-23.webp",
-      "width": 640,
-      "height": 130,
-      "source": "https://doi.org/10.1007/978-3-031-72943-0_8",
-      "number": 1,
-      "en": "Denoising an image with a localized patch",
-      "zh": "局部补丁图像的去噪过程"
+      "file": "assets/papers/diffender-pipeline.webp",
+      "width": 527,
+      "height": 249,
+      "source": "https://arxiv.org/pdf/2306.09124#page=4",
+      "number": 2,
+      "en": "How DIFFender locates and removes adversarial patches",
+      "zh": "DIFFender 定位和去除对抗补丁的流程"
     }
   },
   {
@@ -1107,14 +1105,13 @@ const papers = [
     "url": "https://openreview.net/forum?id=AcJrSoArlh",
     "links": [],
     "figure": {
-      "file": "assets/papers/p-33.webp",
-      "thumb": "assets/papers/thumbs/p-33.webp",
-      "width": 640,
-      "height": 119,
-      "source": "https://openreview.net/forum?id=AcJrSoArlh",
-      "number": 1,
-      "en": "Loss landscapes across different models",
-      "zh": "不同模型的损失曲面"
+      "file": "assets/papers/ensemble-loss.webp",
+      "width": 513,
+      "height": 224,
+      "source": "https://arxiv.org/pdf/2303.09105#page=9",
+      "number": "4(a–b)",
+      "en": "Loss landscapes near the convergence points of MI and MI-CWA",
+      "zh": "MI 和 MI-CWA 收敛点附近的损失曲面截面"
     }
   },
   {
@@ -1148,14 +1145,13 @@ const papers = [
     "url": "https://openreview.net/pdf/07a637ef281c1726be307a798d8c2f8e4d6b4284.pdf",
     "links": [],
     "figure": {
-      "file": "assets/papers/p-35.webp",
-      "thumb": "assets/papers/thumbs/p-35.webp",
-      "width": 640,
-      "height": 258,
-      "source": "https://openreview.net/pdf/07a637ef281c1726be307a798d8c2f8e4d6b4284.pdf",
-      "number": 2,
-      "en": "Bard’s responses to image classification queries",
-      "zh": "Bard 对图像分类问题的回答"
+      "file": "assets/papers/bard-tasks.webp",
+      "width": 790,
+      "height": 687,
+      "source": "https://arxiv.org/pdf/2309.11751#page=2",
+      "number": 1,
+      "en": "Bard’s responses to natural and adversarial images across three tasks",
+      "zh": "Bard 在三项任务中对自然图像与对抗图像的回答"
     }
   },
   {
@@ -1815,14 +1811,13 @@ const papers = [
       }
     ],
     "figure": {
-      "file": "assets/papers/p-66.webp",
-      "thumb": "assets/papers/thumbs/p-66.webp",
-      "width": 640,
-      "height": 135,
-      "source": "https://openaccess.thecvf.com/content_CVPR_2020/papers/Dong_Benchmarking_Adversarial_Robustness_on_Image_Classification_CVPR_2020_paper.pdf",
-      "number": 1,
-      "en": "Accuracy at different perturbation budgets",
-      "zh": "不同扰动预算下的准确率"
+      "file": "assets/papers/benchmark-transfer.webp",
+      "width": 403,
+      "height": 362,
+      "source": "https://openaccess.thecvf.com/content_CVPR_2020/papers/Dong_Benchmarking_Adversarial_Robustness_on_Image_Classification_CVPR_2020_paper.pdf#page=6",
+      "number": null,
+      "en": "Figures 4 and 6. CIFAR-10 accuracy by perturbation budget and query count for Boundary and Evolutionary attacks",
+      "zh": "图 4 和图 6　Boundary 和 Evolutionary 攻击下，CIFAR-10 准确率随扰动预算和查询次数的变化"
     }
   },
   {

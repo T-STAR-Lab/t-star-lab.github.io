@@ -143,7 +143,7 @@ function searchable(text) {
   return text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 }
 const searchIndex = papers.map((p) =>
-  searchable([p.title, p.shortTitle, p.authors, p.year, p.venue, p.shortVenue, p.award].join(' ')),
+  searchable([p.title, p.shortTitle, p.authors, p.year, p.venue, p.shortVenue, p.award, p.workshopAward].join(' ')),
 );
 
 function render(animate = false) {
@@ -195,6 +195,7 @@ function render(animate = false) {
         <p class="authors" lang="en">${authors}</p>
         <div class="venue" lang="en">
           <span>${escapeHTML(p.venue)}</span>
+          ${p.workshopAward ? `<div class="workshop-award">${escapeHTML(p.workshopAward)}</div>` : ''}
         </div>
       </div>`;
     list.append(article);
