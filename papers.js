@@ -141,7 +141,7 @@ const papers = [
     "year": 2026,
     "award": "",
     "authors": "Shengfang Zhai, Leo Marchyok, Yuling Shi, Huanran Chen, Yinpeng Dong, Jiaheng Zhang, and Sanghyun Hong",
-    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP Findings), 2026",
+    "venue": "Findings of the Conference on Empirical Methods in Natural Language Processing (EMNLP), 2026",
     "url": "https://aclanthology.org/2026.findings-emnlp.194/",
     "links": [],
     "figure": {
@@ -160,7 +160,7 @@ const papers = [
     "year": 2026,
     "award": "",
     "authors": "Siyu Chen, Haoran Wang, Xiaojian Li, Yao Huang, Yinpeng Dong#, and Wei Xu#",
-    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP Findings), 2026",
+    "venue": "Findings of the Conference on Empirical Methods in Natural Language Processing (EMNLP), 2026",
     "url": "https://aclanthology.org/2026.findings-emnlp.1642/",
     "links": [],
     "figure": {
@@ -656,7 +656,7 @@ const papers = [
     "year": 2025,
     "award": "",
     "authors": "Siyuan Zhang, Yichi Zhang, Yinpeng Dong, Hang Su",
-    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP Findings), 2025",
+    "venue": "Findings of the Conference on Empirical Methods in Natural Language Processing (EMNLP), 2025",
     "url": "https://aclanthology.org/2025.findings-emnlp.211/",
     "links": [],
     "figure": {
@@ -676,7 +676,7 @@ const papers = [
     "year": 2025,
     "award": "",
     "authors": "Yao Huang, Yitong Sun, Shouwei Ruan, Yichi Zhang, Yinpeng Dong#, and Xingxing Wei#",
-    "venue": "Annual Meeting of the Association for Computational Linguistics (ACL Findings), 2025",
+    "venue": "Findings of the Annual Meeting of the Association for Computational Linguistics (ACL), 2025",
     "url": "https://aclanthology.org/2025.findings-acl.410/",
     "links": [],
     "figure": {
