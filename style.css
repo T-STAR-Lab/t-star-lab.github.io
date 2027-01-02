@@ -381,7 +381,7 @@ footer { background: var(--wash); border-top: 1px solid var(--line); }
 .authors { font-size: 15px; margin: 9px 0 6px; }
 .authors strong { color: var(--ink); font-weight: 600; }
 .venue { font-size: 14px; color: var(--quiet); }
-.award { margin-left: 10px; }
+.award { font-size: .92em; white-space: normal; text-wrap: balance; }
 .empty { padding: 48px 0; }
 .paper-enter { animation: enter .25s ease-out both; animation-delay: calc(18ms * var(--item-index)); }
 @keyframes enter { from { opacity: 0; transform: translateY(4px); } }

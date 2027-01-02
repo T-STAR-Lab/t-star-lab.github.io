@@ -118,7 +118,7 @@ function renderHighlights() {
       ${paperImage(p)}
       <div>
         <span class="feature-venue" lang="en">${escapeHTML(p.venue)}</span>
-        <h3 lang="en"><a href="${escapeHTML(p.url)}" target="_blank" rel="noopener">${escapeHTML(p.highlight.title)}</a></h3>
+        <h3 lang="en"><a href="${escapeHTML(p.url)}" target="_blank" rel="noopener">${escapeHTML(p.highlight.title)}</a>${awardLabel(p)}</h3>
         <p>${escapeHTML(p.highlight[language])}</p>
         ${supplementaryLinks(p)}
       </div>
@@ -134,11 +134,11 @@ function supplementaryLinks(paper) {
   ).join('') + '</div>';
 }
 
-const memberNames = new Set(['Yinpeng Dong', ...Array.from(document.querySelectorAll('.student-list h3'), heading => heading.dataset.en)]);
 function authorLine(paper) {
-  return paper.authors.split(/(, and |, | and )/).map(part =>
-    memberNames.has(part.replace(/[*#]+$/, '')) ? '<strong>' + escapeHTML(part) + '</strong>' : escapeHTML(part)
-  ).join('');
+  return escapeHTML(paper.authors).replace(/\bYinpeng Dong\b/g, '<strong>$&</strong>');
+}
+function awardLabel(paper) {
+  return paper.award ? ` <span class="award">(${escapeHTML(paper.award)})</span>` : '';
 }
 function titleLink(paper) {
   const hint = paper.listing ? (language === 'zh' ? '作者论文目录' : 'Author listing') : '';
@@ -197,11 +197,10 @@ function render(animate = false) {
     article.innerHTML = `
       ${p.figure ? paperImage(p) : ''}
       <div class="citation">
-        <h3 lang="en">${titleLink(p)}</h3>
+        <h3 lang="en">${titleLink(p)}${awardLabel(p)}</h3>
         <p class="authors" lang="en">${authors}</p>
         <div class="venue" lang="en">
           <span>${escapeHTML(p.venue)}</span>
-          ${p.award ? `<span class="award">${escapeHTML(p.award)}</span>` : ''}
         </div>
         ${supplementaryLinks(p)}
       </div>`;

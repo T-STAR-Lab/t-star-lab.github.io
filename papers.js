@@ -145,12 +145,13 @@ const papers = [
     "shortVenue": "ECCV 2026",
     "url": "https://link.springer.com/chapter/10.1007/978-3-032-37531-5_36",
     "figure": {
-      "file": "assets/papers/scaling-law.svg",
-      "width": 720,
-      "height": 410,
-      "source": "https://link.springer.com/chapter/10.1007/978-3-032-37531-5_36",
-      "en": "Schematic of the reported log-linear relationship between ensemble size and attack success rate. No measured values are plotted.",
-      "zh": "根据论文结论绘制的示意图，展示攻击成功率与集成规模对数的线性关系，无实测数据点。"
+      "file": "assets/papers/scaling-law.png",
+      "width": 484,
+      "height": 500,
+      "source": "https://arxiv.org/pdf/2411.16782v4#page=1",
+      "number": 1,
+      "en": "Attack success rate and loss as the number of surrogate models increases.",
+      "zh": "随着代理模型数量增加，攻击成功率与损失的变化。"
     },
     "links": []
   },
