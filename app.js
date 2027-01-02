@@ -225,7 +225,6 @@ document.getElementById('reset-papers').addEventListener('click', () => {
 });
 // Keep the landing page and the news archive in sync.
 const news = [...document.querySelectorAll('.news-list article')];
-const rednoteProfile = document.querySelector('.updates-footer .rednote-link').href;
 let previousYear;
 for (const article of news) {
   const year = article.querySelector('time').dateTime.slice(0, 4);
@@ -237,19 +236,18 @@ for (const article of news) {
     previousYear = year;
   }
   const { rednoteTitle, rednoteUrl } = article.dataset;
-  if (!rednoteTitle) continue;
+  // Keep the profile in the sidebar. Only a verified post URL belongs on a story.
+  if (!rednoteUrl) continue;
   const source = article.querySelector('.resource-links') || article.querySelector('div');
   const link = document.createElement('a');
-  // A title fragment can highlight the card on the profile when the browser and page support it.
-  const fragment = encodeURIComponent(rednoteTitle).replace(/-/g, '%2D');
-  link.href = rednoteUrl || rednoteProfile + '#:~:text=' + fragment;
+  link.href = rednoteUrl;
   link.target = '_blank';
   link.rel = 'noopener noreferrer';
-  link.dataset.en = rednoteUrl ? 'RedNote post' : 'RedNote profile';
-  link.dataset.zh = rednoteUrl ? '小红书原文' : '小红书主页';
+  link.dataset.en = 'RedNote post';
+  link.dataset.zh = '小红书原文';
   link.textContent = link.dataset.en;
   link.className = 'note-source';
-  link.title = rednoteTitle;
+  if (rednoteTitle) link.title = rednoteTitle;
   source.append(link);
 }
 
@@ -261,7 +259,7 @@ function renderNews() {
     anchor.href = '#news/' + article.dataset.story;
     const date = article.querySelector('time').cloneNode(true);
     const [year, month] = date.dateTime.split('-');
-    date.textContent =
+    date.textContent = !month ? year :
       language === 'zh'
         ? year + '.' + month
         : new Intl.DateTimeFormat('en-US', { month: 'short', year: 'numeric' }).format(
