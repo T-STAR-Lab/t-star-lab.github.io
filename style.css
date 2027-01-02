@@ -788,3 +788,23 @@ footer .footer-top { padding-bottom: 22px; }
   #paper-list .paper:not(.illustrated) { padding-left: 0; }
 }
 .student-list h3 a::after { content: ' ↗'; font-size: .75em; color: var(--purple); }
+
+.affiliations span { display: block; }
+.affiliations { color: var(--body); line-height: 1.65; }
+.person-copy .affiliations { margin-bottom: 12px; }
+.contact-card .affiliations { margin-top: 12px; }
+.pi-bio .affiliations { font-size: 14px; text-wrap: pretty; }
+.member-role, .roman-name { display: block; font-size: 13px; color: var(--quiet); margin-top: 3px; }
+html:lang(en) .roman-name { display: none; }
+.member-role { color: var(--purple); }
+.member-links { display: flex; justify-content: center; gap: 4px 12px; flex-wrap: wrap; margin-top: 8px; font-size: 13px; color: var(--purple); }
+.member-links a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.student-list p:lang(zh) { word-break: normal; }
+.student-list li { min-width: 0; }
+.paper-image { grid-template-columns: minmax(0,1fr); }
+.paper .paper-image img { width: 100%; height: auto; max-height: 153px; object-fit: contain; }
+@media (max-width: 600px) {
+  .pi-row .pi-photo { grid-area: 1/2/2/3; align-self: start; }
+  .pi-row .pi-invite { grid-column: 1/-1; }
+  .pi-bio .affiliations { font-size: 13px; }
+}

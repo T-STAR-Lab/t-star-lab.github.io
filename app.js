@@ -42,6 +42,24 @@ zoomButton.addEventListener('click', (event) => {
 });
 zoomLabel.addEventListener('click', () => setZoom(!viewport.classList.contains('expanded')));
 
+// Load the full figure if a thumbnail is unavailable. Keep the source link usable offline.
+document.addEventListener('error', event => {
+  const img = event.target;
+  if (!(img instanceof HTMLImageElement)) return;
+  const link = img.closest('.paper-image');
+  if (!link) return;
+  if (img.src !== link.href) {
+    img.src = link.href;
+    return;
+  }
+  const paper = papers[link.dataset.paper];
+  link.className = 'more';
+  link.href = paper.figure.source;
+  link.removeAttribute('aria-haspopup');
+  link.removeAttribute('aria-label');
+  link.textContent = language === 'zh' ? '查看论文原图 ↗' : 'View source ↗';
+}, true);
+
 function paperImage(paper) {
   const { file, thumb, width, height, en, zh, number } = paper.figure;
   const label =
@@ -50,7 +68,7 @@ function paperImage(paper) {
       : 'Enlarge figure' + (number ? ' ' + number : '') + '. ' + en;
   return `<a href="${file}" class="paper-image" aria-haspopup="dialog"
              data-paper="${papers.indexOf(paper)}" aria-label="${escapeHTML(label)}">
-            <img loading="lazy" src="${thumb || file}" width="${width}" height="${height}" alt="${escapeHTML(paper.figure[language])}">
+            <img decoding="async" src="${thumb || file}" width="${width}" height="${height}" alt="${escapeHTML(paper.figure[language])}">
             <svg width="18" height="18" aria-hidden="true"><use href="#zoom"/></svg>
           </a>`;
 }

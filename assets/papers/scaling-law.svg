@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="410" viewBox="0 0 720 410">
+  <title>Log-linear scaling of black-box attack success with ensemble size (schematic)</title>
+  <rect width="720" height="410" fill="white"/>
+  <g font-family="Arial, sans-serif" fill="#2c3041" font-size="24">
+    <text x="98" y="38" font-size="26" font-weight="bold">Black-box transfer</text>
+    <text x="662" y="38" text-anchor="end" font-size="20" fill="#67697a">Schematic</text>
+    <path d="M100 122H660M100 190H660M100 258H660" fill="none" stroke="#d5d9e4" stroke-width="2" stroke-dasharray="6 5"/>
+    <path d="M100 65V325H668" fill="none" stroke="#363748" stroke-width="3"/>
+    <path d="M132 290L638 88" stroke="#396ea1" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <text transform="translate(57 197) rotate(-90)" text-anchor="middle">Attack success rate</text>
+    <text x="380" y="374" text-anchor="middle">Log ensemble size</text>
+  </g>
+</svg>
