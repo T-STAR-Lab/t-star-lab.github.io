@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" width="1080" height="540">
+  <title>Frontier risk evaluation</title>
+  <rect width="360" height="180" rx="10" fill="#f8f6fa"/>
+  <g fill="none" stroke="#693e83" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M86 90H172C228 90 211 47 263 47M172 90C228 90 211 133 263 133" stroke="#9881ae" stroke-dasharray="5 6"/>
+    <path d="M256 41l8 6-8 6M256 127l8 6-8 6"/>
+    <g transform="translate(54 90)">
+      <path d="M-12-30v60M0-30v60M12-30v60M-30-12h60M-30 0h60M-30 12h60"/>
+      <rect x="-23" y="-23" width="46" height="46" rx="8" fill="#e8dff0"/>
+      <path d="M-12-9L10-1-12 10ZM10-1V-12" stroke-width="2"/>
+      <g fill="#693e83" stroke="none"><circle cx="-12" cy="-9" r="4"/><circle cx="-12" cy="10" r="4"/><circle cx="10" cy="-1" r="4"/><circle cx="10" cy="-12" r="3"/></g>
+    </g>
+    <circle cx="161" cy="83" r="54" fill="#eee8f4" stroke="none"/>
+    <path d="M189 112l27 27" stroke-width="11"/>
+    <circle cx="161" cy="83" r="40" fill="white" stroke-width="4"/>
+    <path d="M132 84h13l7-13 10 31 11-44 7 26h10" stroke="#bd505e" stroke-width="3.6"/>
+    <g stroke="#b44354" fill="#fbe9ed">
+      <path d="M300 24q3-5 6 0l22 39q3 5-3 5h-44q-6 0-3-5Z"/>
+      <path d="M303 38v12m0 8v.5" stroke-width="4"/>
+      <path d="M284 112h38q6 0 6 6v24q0 6-6 6h-19l-13 10v-10h-6q-6 0-6-6v-24q0-6 6-6Z"/>
+      <path d="M290 125h26m-26 10h16"/>
+    </g>
+  </g>
+</svg>

@@ -111,20 +111,6 @@ figure.addEventListener('click', (event) => {
     figure.close();
 });
 
-function renderHighlights() {
-  const highlights = papers.filter(p => p.highlight).sort((a, b) => a.highlight.order - b.highlight.order);
-  document.getElementById('featured').innerHTML = highlights.map(p => `
-    <article>
-      ${paperImage(p)}
-      <div>
-        <span class="feature-venue" lang="en">${escapeHTML(p.venue)}</span>
-        <h3 lang="en"><a href="${escapeHTML(p.url)}" target="_blank" rel="noopener">${escapeHTML(p.highlight.title)}</a>${awardLabel(p)}</h3>
-        <p>${escapeHTML(p.highlight[language])}</p>
-        ${supplementaryLinks(p)}
-      </div>
-    </article>`).join('');
-}
-
 function supplementaryLinks(paper) {
   const labels = { Slide: '幻灯片', Poster: '海报', Video: '视频', Appendix: '附录', Code: '代码', Project: '项目', Dataset: '数据集' };
   const links = paper.links.filter(link => link.url !== paper.url && link.label !== 'Paper');
@@ -344,7 +330,6 @@ languageButton.addEventListener('click', () => {
     .forEach((el) => el.setAttribute('alt', el.dataset[en ? 'altEn' : 'altZh']));
   setMenu(false);
   renderNews();
-  renderHighlights();
   if (!document.getElementById('publications').hidden) render();
   updateTitle();
 });
@@ -421,5 +406,4 @@ document.getElementById('back-to-top').addEventListener('click', () => {
   main.focus({ preventScroll: true });
 });
 renderNews();
-renderHighlights();
 showPage(true);

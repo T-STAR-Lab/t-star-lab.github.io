@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" width="1080" height="540">
+  <title>Agent safety and control</title>
+  <rect width="360" height="180" rx="10" fill="#f8f6fa"/>
+  <g fill="none" stroke="#693e83" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M86 90h73" stroke-dasharray="5 6"/>
+    <path d="M159 90C222 90 206 47 267 47m-8-6 8 6-8 6" stroke="#207e79"/>
+    <path d="M159 90C222 90 206 133 267 133" stroke="#ba4c5e" stroke-dasharray="5 6"/>
+    <g transform="translate(54 90)">
+      <path d="M-12-30v60M0-30v60M12-30v60M-30-12h60M-30 0h60M-30 12h60"/>
+      <rect x="-23" y="-23" width="46" height="46" rx="8" fill="#e8dff0"/>
+      <path d="M-12-9L10-1-12 10ZM10-1V-12" stroke-width="2"/>
+      <g fill="#693e83" stroke="none"><circle cx="-12" cy="-9" r="4"/><circle cx="-12" cy="10" r="4"/><circle cx="10" cy="-1" r="4"/><circle cx="10" cy="-12" r="3"/></g>
+    </g>
+    <circle cx="160" cy="90" r="55" fill="#eee8f4" stroke="none"/>
+    <path d="M160 47q16 12 36 14v22q0 30-36 50-36-20-36-50V61q20-2 36-14Z" fill="white" stroke-width="3.5"/>
+    <path d="M143 88l12 12 23-26" stroke="#207e79" stroke-width="5"/>
+    <circle cx="304" cy="47" r="24" fill="#dff1ed" stroke="#207e79"/>
+    <path d="M298 36l16 11-16 11Z" fill="#207e79" stroke="#207e79"/>
+    <path d="M294 110h20l13 13v20l-13 13h-20l-13-13v-20Z" fill="#fbe9ed" stroke="#b44354"/>
+    <path d="M294 133h20" stroke="#b44354" stroke-width="5"/>
+  </g>
+</svg>

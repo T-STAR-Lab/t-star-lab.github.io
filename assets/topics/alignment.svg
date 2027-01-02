@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" width="1080" height="540">
+  <title>AI alignment</title>
+  <rect width="360" height="180" rx="10" fill="#f8f6fa"/>
+  <g fill="none" stroke="#693e83" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M90 48C171 48 152 90 215 90H260" stroke-width="3.5"/>
+    <path d="M90 132C171 132 152 90 215 90H260" stroke="#207e79" stroke-width="3.5"/>
+    <circle cx="265" cy="90" r="65" fill="#eee8f4" stroke="none"/>
+    <circle cx="265" cy="90" r="50" fill="white"/>
+    <circle cx="265" cy="90" r="33" fill="#e8dff0"/>
+    <circle cx="265" cy="90" r="16" fill="white"/>
+    <path d="M186 90h79" stroke="#207e79" stroke-width="3.5"/>
+    <path d="M252 80l13 10-13 10" stroke="#207e79" stroke-width="3.5"/>
+    <path d="M265 90l53-53m-21 21 2-17 16-15-1 15 15-1-15 16Z" fill="#693e83"/>
+    <g transform="translate(54 48)">
+      <path d="M-12-30v60M0-30v60M12-30v60M-30-12h60M-30 0h60M-30 12h60"/>
+      <rect x="-23" y="-23" width="46" height="46" rx="8" fill="#e8dff0"/>
+      <path d="M-12-9L10-1-12 10ZM10-1V-12" stroke-width="2"/>
+      <g fill="#693e83" stroke="none"><circle cx="-12" cy="-9" r="4"/><circle cx="-12" cy="10" r="4"/><circle cx="10" cy="-1" r="4"/><circle cx="10" cy="-12" r="3"/></g>
+    </g>
+    <g stroke="#207e79" fill="#dff1ed">
+      <circle cx="54" cy="132" r="29"/>
+      <circle cx="54" cy="124" r="9" fill="white"/>
+      <path d="M36 149c1-17 35-17 36 0" fill="white"/>
+    </g>
+  </g>
+</svg>

@@ -10,7 +10,7 @@
     <title>T-STAR Lab | Safe &amp; Trustworthy AI</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="theme.css" />
-    <link rel="stylesheet" href="style.css?v=20270102f" />
+    <link rel="stylesheet" href="style.css?v=20270102g" />
   </head>
   <body>
     <svg width="0" height="0" aria-hidden="true" class="symbols">
@@ -36,6 +36,16 @@
         <circle cx="8.2" cy="8.2" r="6" />
         <path d="m13 13 5 5M5.5 8.2h5.4M8.2 5.5v5.4" />
       </symbol>
+      <symbol id="scholar-icon" viewBox="0 0 24 24">
+        <path d="M12 1 0 10.5l4.6 3.7a7.7 7.7 0 0 1 14.8 0l4.6-3.7Z" />
+        <circle cx="12" cy="16.5" r="6.5" />
+      </symbol>
+      <symbol id="x-icon" viewBox="0 0 24 24">
+        <path fill-rule="evenodd" d="M2 2h6.7l5.1 6.8L19.6 2h2.2l-7 8.2L22.7 22H16l-5.6-8L3.5 22H1.3l8.1-9.5Zm3.1 1.6 11.8 16.8h2.8L7.9 3.6Z" />
+      </symbol>
+      <symbol id="github-icon" viewBox="0 0 24 24">
+        <path d="M12 .7a11.5 11.5 0 0 0-3.63 22.41c.58.1.79-.25.79-.55v-2.14c-3.2.7-3.88-1.36-3.88-1.36-.52-1.32-1.28-1.67-1.28-1.67-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.11-.74.41-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.69 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.59.23 2.76.11 3.05a4.46 4.46 0 0 1 1.18 3.08c0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.14v3.14c0 .3.21.66.8.55A11.5 11.5 0 0 0 12 .7Z"/>
+      </symbol>
     </svg>
     <a class="skip" href="#main" data-en="Skip to content" data-zh="跳至正文">Skip to content</a>
     <header>
@@ -53,7 +63,6 @@
           <span class="wordmark" aria-hidden="true">
             <img src="assets/tstar-logo.png" alt="" width="1536" height="1536" />
           </span>
-          <span class="lab-word">Lab</span>
         </a>
         <nav id="main-navigation" aria-label="Main navigation" data-aria-en="Main navigation" data-aria-zh="主导航">
           <a href="#home" data-en="Home" data-zh="首页" aria-current="page">Home</a>
@@ -88,8 +97,8 @@
                 <span lang="zh-CN"><span>清华大学安全与可信</span><span>人工智能实验室</span></span>
               </h1>
               <div class="lab-name" lang="zh-CN">Tsinghua Safe and Trustworthy AI Research Lab</div>
-              <p class="mission" lang="en">T-STAR Lab studies machine learning and AI safety at Tsinghua University. We investigate how AI systems learn, reason, and act, with a focus on evaluating frontier risks, aligning models with human intentions, and keeping autonomous agents under human control.</p>
-              <p class="mission" lang="zh-CN">T-STAR 实验室致力于机器学习与人工智能安全研究。我们研究人工智能系统的学习、推理与行为机制，重点关注前沿模型的风险评测、模型行为与人类意图的对齐，以及人类如何在智能体自主行动时保持控制。</p>
+              <p class="mission" lang="en">At T-STAR Lab, we study the mechanisms that give rise to unsafe behavior in AI systems. We investigate how training objectives shape the strategies models learn, when these strategies diverge from human intent, and how such deviations compound as agents interact with their environment. We use these insights to develop risk evaluations, alignment algorithms, and methods for human oversight.</p>
+              <p class="mission" lang="zh-CN">T-STAR 实验室致力于揭示人工智能系统安全风险的形成与演化机理。我们研究训练目标如何塑造模型的决策策略，这些策略在何种条件下会偏离人类意图，以及偏差如何在智能体与环境的持续交互中累积和放大。在此基础上，我们发展前沿风险评测方法、人工智能对齐算法和智能体安全控制技术。</p>
             </div>
           </div>
         </section>
@@ -105,41 +114,41 @@
           </div>
           <div id="focus-areas">
             <article class="direction" data-area="safety">
-              <a class="topic-figure" href="assets/topics/loss-of-control-framework.png" aria-haspopup="dialog"
-                aria-label="Enlarge the frontier risk evaluation framework and results" data-aria-en="Enlarge the frontier risk evaluation framework and results" data-aria-zh="放大前沿风险评测框架与结果图">
-                <img src="assets/topics/loss-of-control-preview.webp" loading="lazy" width="920" height="646"
-                  alt="Loss-of-control risk assessment and results. Across 13 frontier models, risk scores correlated with failure rates in simulated scenarios (Pearson r = 0.84)." data-alt-en="Loss-of-control risk assessment and results. Across 13 frontier models, risk scores correlated with failure rates in simulated scenarios (Pearson r = 0.84)." data-alt-zh="失控风险评测框架与结果。对 13 个前沿模型的评测显示，失控风险得分与模拟场景中实际失控率的皮尔逊相关系数为 0.84。" />
+              <a class="topic-figure" href="assets/topics/risk.svg" aria-haspopup="dialog"
+                aria-label="Enlarge diagram: Frontier Risk Evaluation" data-aria-en="Enlarge diagram: Frontier Risk Evaluation" data-aria-zh="放大前沿风险评测示意图">
+                <img src="assets/topics/risk.svg" width="1080" height="540"
+                  alt="Evaluations probe how a model responds to oversight and how it influences users." data-alt-en="Evaluations probe how a model responds to oversight and how it influences users." data-alt-zh="通过评测识别模型规避监督和操纵用户的风险。" />
                 <svg width="18" height="18" aria-hidden="true"><use href="#zoom" /></svg>
               </a>
               <div>
                 <h3 data-en="Frontier Risk Evaluation" data-zh="前沿风险评测">Frontier Risk Evaluation</h3>
-                <p data-en="We test whether frontier models deceive users, conceal capabilities, or behave differently under evaluation. We study which tests predict failures when models are deployed." data-zh="前沿模型会欺骗用户、隐藏能力，或在察觉评测时改变行为吗？我们研究如何识别这些行为，检验评测能否预测模型在实际使用中的风险。">We test whether frontier models deceive users, conceal capabilities, or behave differently under evaluation. We study which tests predict failures when models are deployed.</p>
+                <p data-en="We evaluate risks of loss of control and harmful manipulation in frontier AI systems. Through controlled experiments, we test when models evade oversight or steer users toward harmful decisions, and whether these behaviors persist in realistic settings." data-zh="我们评测前沿人工智能系统的失控风险与有害操纵风险。通过对照实验，我们研究模型在何种条件下会规避监督或诱导用户做出有害决策，并检验这些行为在真实应用场景中是否仍会出现。">We evaluate risks of loss of control and harmful manipulation in frontier AI systems. Through controlled experiments, we test when models evade oversight or steer users toward harmful decisions, and whether these behaviors persist in realistic settings.</p>
                 <a class="more" href="#publications/safety" data-en="Related publications →" data-zh="相关论文 →">Related publications →</a>
               </div>
             </article>
             <article class="direction" data-area="learning">
-              <a class="topic-figure" href="assets/papers/dynamics.webp" aria-haspopup="dialog"
-                aria-label="Enlarge the alignment dynamics diagram" data-aria-en="Enlarge the alignment dynamics diagram" data-aria-zh="放大对齐动力学示意图">
-                <img src="assets/papers/dynamics.webp" loading="lazy" width="3019" height="1698"
-                  alt="Alignment dynamics in language model fine-tuning. The diagram illustrates the rebound force, the driving force and the effect of prior training on re-alignment." data-alt-en="Alignment dynamics in language model fine-tuning. The diagram illustrates the rebound force, the driving force and the effect of prior training on re-alignment." data-alt-zh="大语言模型微调中的对齐动力学。图中展示了回弹力、驱动力，以及先前训练对模型重新对齐的影响。" />
+              <a class="topic-figure" href="assets/topics/alignment.svg" aria-haspopup="dialog"
+                aria-label="Enlarge diagram: AI Alignment" data-aria-en="Enlarge diagram: AI Alignment" data-aria-zh="放大人工智能对齐示意图">
+                <img src="assets/topics/alignment.svg" width="1080" height="540"
+                  alt="Alignment algorithms guide model decisions toward human goals." data-alt-en="Alignment algorithms guide model decisions toward human goals." data-alt-zh="对齐算法引导模型的决策趋向人类目标。" />
                 <svg width="18" height="18" aria-hidden="true"><use href="#zoom" /></svg>
               </a>
               <div>
                 <h3 data-en="AI Alignment" data-zh="人工智能对齐">AI Alignment</h3>
-                <p data-en="We study why fine-tuning can undo safety training. By tracking how behavior changes across training stages, we explore ways to preserve and recover alignment with human intentions." data-zh="为什么微调会让已经消失的不安全行为再次出现？我们追踪模型在各训练阶段的行为变化，探索如何保持和恢复模型与人类意图的对齐。">We study why fine-tuning can undo safety training. By tracking how behavior changes across training stages, we explore ways to preserve and recover alignment with human intentions.</p>
+                <p data-en="We develop algorithms that align model behavior with human intent through preference learning, reinforcement learning, and reasoning. In STAIR, we use feedback on individual reasoning steps to teach models to recognize risks and revise unsafe responses." data-zh="我们研究基于偏好学习、强化学习和推理的对齐算法，使模型在新情境下仍能遵循人类意图。例如，STAIR 利用推理步骤上的偏好反馈，引导模型通过自省推理识别风险并修正不安全的回答。">We develop algorithms that align model behavior with human intent through preference learning, reinforcement learning, and reasoning. In STAIR, we use feedback on individual reasoning steps to teach models to recognize risks and revise unsafe responses.</p>
                 <a class="more" href="#publications/learning" data-en="Related publications →" data-zh="相关论文 →">Related publications →</a>
               </div>
             </article>
             <article class="direction" data-area="agents">
-              <a class="topic-figure" href="assets/papers/p-star.webp" aria-haspopup="dialog"
-                aria-label="Enlarge the agent reasoning and verification diagram" data-aria-en="Enlarge the agent reasoning and verification diagram" data-aria-zh="放大智能体推理与行为验证示意图">
-                <img src="assets/papers/p-star.webp" loading="lazy" width="1921" height="1022"
-                  alt="Agents explore and decompose a problem, verify each step and revise their plan when a check fails." data-alt-en="Agents explore and decompose a problem, verify each step and revise their plan when a check fails." data-alt-zh="多智能体协作推理框架。各智能体探索并分解问题，逐步验证解答，验证未通过时重新规划。" />
+              <a class="topic-figure" href="assets/topics/control.svg" aria-haspopup="dialog"
+                aria-label="Enlarge diagram: Agent Safety &amp; Control" data-aria-en="Enlarge diagram: Agent Safety &amp; Control" data-aria-zh="放大智能体安全与控制示意图">
+                <img src="assets/topics/control.svg" width="1080" height="540"
+                  alt="Safety checks allow authorized actions to proceed and block unsafe actions." data-alt-en="Safety checks allow authorized actions to proceed and block unsafe actions." data-alt-zh="智能体执行动作前进行安全检查，放行获授权的操作并拦截危险操作。" />
                 <svg width="18" height="18" aria-hidden="true"><use href="#zoom" /></svg>
               </a>
               <div>
                 <h3 data-en="Agent Safety &amp; Control" data-zh="智能体安全与控制">Agent Safety &amp; Control</h3>
-                <p data-en="We study how to verify an agent’s decisions over long tasks, trace errors as they spread across multiple agents, and intervene before a mistake causes harm." data-zh="当智能体长时间自主执行任务时，人类如何保持控制？我们研究如何验证智能体的决策、追踪错误在多智能体间的传播，并在危害发生前及时干预。">We study how to verify an agent’s decisions over long tasks, trace errors as they spread across multiple agents, and intervene before a mistake causes harm.</p>
+                <p data-en="We study how risks emerge as agents plan, use tools, and coordinate with one another over long horizons. We develop methods to verify decisions, monitor actions, and intervene when agents exceed their authority or deviate from the user’s goal." data-zh="我们研究智能体在长期规划、工具调用和多智能体协作中如何产生和传递风险，探索决策验证、行为监测与干预方法，使人类能够及时识别并阻止越权操作或偏离任务目标的行为。">We study how risks emerge as agents plan, use tools, and coordinate with one another over long horizons. We develop methods to verify decisions, monitor actions, and intervene when agents exceed their authority or deviate from the user’s goal.</p>
                 <a class="more" href="#publications/agents" data-en="Related publications →" data-zh="相关论文 →">Related publications →</a>
               </div>
             </article>
@@ -173,15 +182,16 @@
                   </div>
                   <div class="pi-contact">
                     <div class="pi-emails">
+                      <span data-en="Email" data-zh="邮箱">Email</span>
                       <a href="mailto:dongyinpeng@mail.tsinghua.edu.cn">dongyinpeng@mail.tsinghua.edu.cn</a>
                       <a href="mailto:dongyinpeng@gmail.com">dongyinpeng@gmail.com</a>
                     </div>
                     <div class="pi-office"><span data-en="Office" data-zh="办公室">Office</span> <span data-en="Room 406, Building F, Zhongguancun Zhizao Street, 45 Chengfu Road, Haidian, Beijing" data-zh="北京市海淀区成府路45号中关村智造大街F座406室">Room 406, Building F, Zhongguancun Zhizao Street, 45 Chengfu Road, Haidian, Beijing</span></div>
                   </div>
                   <div class="pi-links">
-                    <a href="https://scholar.google.com/citations?user=6_4ad84AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
-                    <a href="https://twitter.com/dongyp13" target="_blank" rel="noopener">Twitter (X)</a>
-                    <a href="https://github.com/dongyp13" target="_blank" rel="noopener">GitHub</a>
+                    <a href="https://scholar.google.com/citations?user=6_4ad84AAAAJ&amp;hl=en" target="_blank" rel="noopener" class="profile-icon" title="Google Scholar" aria-label="Google Scholar"><svg width="22" height="22" aria-hidden="true"><use href="#scholar-icon"/></svg></a>
+                    <a href="https://twitter.com/dongyp13" target="_blank" rel="noopener" class="profile-icon" title="Twitter (X)" aria-label="Twitter (X)"><svg width="22" height="22" aria-hidden="true"><use href="#x-icon"/></svg></a>
+                    <a href="https://github.com/dongyp13" target="_blank" rel="noopener" class="profile-icon" title="GitHub" aria-label="GitHub"><svg width="22" height="22" aria-hidden="true"><use href="#github-icon"/></svg></a>
                   </div>
                 </div>
                 <a class="pi-photo" href="#people" aria-label="Yinpeng Dong" data-aria-en="Yinpeng Dong" data-aria-zh="董胤蓬">
@@ -207,13 +217,6 @@
 
             </section>
           </div>
-        <section class="highlights wrap">
-          <div class="section-head">
-            <h2 data-en="Research Highlights" data-zh="代表性成果">Research Highlights</h2>
-            <a class="more" href="#publications/selected" data-en="Selected papers →" data-zh="精选论文 →">Selected papers →</a>
-          </div>
-          <div id="featured"></div>
-        </section>
       </div>
       <div class="page interior wrap" id="publications" data-page="publications" hidden>
         <div class="page-masthead">
@@ -312,15 +315,16 @@
             </div>
             <div class="pi-contact">
               <div class="pi-emails">
+                <span data-en="Email" data-zh="邮箱">Email</span>
                 <a href="mailto:dongyinpeng@mail.tsinghua.edu.cn">dongyinpeng@mail.tsinghua.edu.cn</a>
                 <a href="mailto:dongyinpeng@gmail.com">dongyinpeng@gmail.com</a>
               </div>
               <div class="pi-office"><span data-en="Office" data-zh="办公室">Office</span> <span data-en="Room 406, Building F, Zhongguancun Zhizao Street, 45 Chengfu Road, Haidian, Beijing" data-zh="北京市海淀区成府路45号中关村智造大街F座406室">Room 406, Building F, Zhongguancun Zhizao Street, 45 Chengfu Road, Haidian, Beijing</span></div>
             </div>
             <div class="person-links">
-              <a href="https://scholar.google.com/citations?user=6_4ad84AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
-              <a href="https://twitter.com/dongyp13" target="_blank" rel="noopener">Twitter (X)</a>
-              <a href="https://github.com/dongyp13" target="_blank" rel="noopener">GitHub</a>
+              <a href="https://scholar.google.com/citations?user=6_4ad84AAAAJ&amp;hl=en" target="_blank" rel="noopener" class="profile-icon" title="Google Scholar" aria-label="Google Scholar"><svg width="22" height="22" aria-hidden="true"><use href="#scholar-icon"/></svg></a>
+              <a href="https://twitter.com/dongyp13" target="_blank" rel="noopener" class="profile-icon" title="Twitter (X)" aria-label="Twitter (X)"><svg width="22" height="22" aria-hidden="true"><use href="#x-icon"/></svg></a>
+              <a href="https://github.com/dongyp13" target="_blank" rel="noopener" class="profile-icon" title="GitHub" aria-label="GitHub"><svg width="22" height="22" aria-hidden="true"><use href="#github-icon"/></svg></a>
               <a href="https://dongyp13.github.io/cv/yinpeng_cv.pdf" target="_blank" rel="noopener" data-en="CV" data-zh="简历">CV</a>
             </div>
             <p data-en="Yinpeng Dong joined Tsinghua University’s College of AI in 2025. He received his B.E. in 2017 and Ph.D. in 2022 from Tsinghua’s Department of Computer Science and Technology, where he also worked as a postdoctoral researcher with Professor Jun Zhu." data-zh="董胤蓬于 2017 年和 2022 年在清华大学计算机科学与技术系获学士和博士学位，随后在该系从事博士后研究，合作导师为朱军教授。2025 年加入清华大学人工智能学院。">Yinpeng Dong joined Tsinghua University’s College of AI in 2025. He received his B.E. in 2017 and Ph.D. in 2022 from Tsinghua’s Department of Computer Science and Technology, where he also worked as a postdoctoral researcher with Professor Jun Zhu.</p>
@@ -959,7 +963,6 @@
             <span class="wordmark" aria-hidden="true">
               <img src="assets/tstar-logo.png" alt="" width="1536" height="1536" />
             </span>
-            <span class="lab-word">Lab</span>
           </a>
           <div>
             <a
@@ -980,7 +983,6 @@
             </a>
           </div>
           <a class="repo" href="#join" data-en="Openings" data-zh="招生信息">Openings</a>
-          <a class="email" href="mailto:dongyinpeng@mail.tsinghua.edu.cn">dongyinpeng@mail.tsinghua.edu.cn</a>
         </div>
               <div class="updates-footer">
                 <a class="social-link rednote-link" href="https://www.rednote.com/user/profile/616a6ee50000000002019209" target="_blank" rel="noopener noreferrer"
@@ -1008,6 +1010,6 @@
       </div>
     </footer>
     <script src="papers.js?v=20270102e"></script>
-    <script src="app.js?v=20270102d"></script>
+    <script src="app.js?v=20270102g"></script>
   </body>
 </html>
