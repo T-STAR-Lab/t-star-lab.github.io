@@ -115,7 +115,6 @@ const papers = [
   },
   {
     "areas": ["safety"],
-    "selected": true,
     "title": "Chatter Attack: Resource Consumption Attack for Large Language Models",
     "year": 2026,
     "award": "",
@@ -241,7 +240,6 @@ const papers = [
   },
   {
     "areas": ["safety", "agents"],
-    "selected": true,
     "title": "Position: Preparing for AI Systems That Deceive Developers",
     "year": 2026,
     "award": "",
@@ -661,6 +659,7 @@ const papers = [
   },
   {
     "areas": ["robustness"],
+    "selected": true,
     "title": "A Comprehensive Study on Robustness of Image Classification Models: Benchmarking and Rethinking",
     "year": 2025,
     "award": "",
@@ -925,6 +924,7 @@ const papers = [
   },
   {
     "areas": ["foundations", "robustness"],
+    "selected": true,
     "title": "Robust Classification via a Single Diffusion Model",
     "year": 2024,
     "award": "",
@@ -1226,7 +1226,6 @@ const papers = [
   },
   {
     "areas": ["foundations"],
-    "selected": true,
     "title": "GNOT: A General Neural Operator Transformer for Operator Learning",
     "year": 2023,
     "award": "",
@@ -1691,7 +1690,6 @@ const papers = [
   },
   {
     "areas": ["foundations", "robustness"],
-    "selected": true,
     "title": "Adversarial Distributional Training for Robust Deep Learning",
     "year": 2020,
     "award": "",
@@ -2093,14 +2091,13 @@ const papers = [
       }
     ],
     "figure": {
-      "file": "assets/papers/p-81.webp",
-      "thumb": "assets/papers/thumbs/p-81.webp",
-      "width": 640,
-      "height": 378,
-      "source": "https://openaccess.thecvf.com/content_cvpr_2018/papers/Dong_Boosting_Adversarial_Attacks_CVPR_2018_paper.pdf",
-      "number": 2,
-      "en": "Success rates at different momentum decay factors",
-      "zh": "不同动量衰减系数下的成功率"
+      "file": "assets/papers/momentum-examples.jpg",
+      "width": 484,
+      "height": 343,
+      "source": "https://arxiv.org/pdf/1710.06081#page=1",
+      "number": 1,
+      "en": "Original images, MI-FGSM perturbations, and adversarial examples with Inception v3 predictions",
+      "zh": "原始图像、MI-FGSM 扰动与对抗样本，以及 Inception v3 的分类结果"
     }
   },
   {

@@ -330,7 +330,7 @@ footer { background: var(--wash); border-top: 1px solid var(--line); }
 :is(.resource-links,.person-links) a:hover { text-decoration-color: var(--purple); }
 
 /* Publication controls and records */
-.search-controls, .search, .archive-info {
+.search-controls, .search {
   display: flex;
   align-items: center;
 }
@@ -362,14 +362,6 @@ footer { background: var(--wash); border-top: 1px solid var(--line); }
 .search input:focus { outline: none; }
 #reset-papers { grid-area: reset; color: var(--purple); font-size: 14px; font-weight: 530; }
 #reset-papers:hover { text-decoration: underline; text-underline-offset: 4px; }
-.archive-info {
-  flex-wrap: wrap;
-  gap: 20px;
-  justify-content: space-between;
-  padding-block: 25px;
-  border-top: 1px solid var(--line);
-  font-size: 14px;
-}
 .authors { font-size: 15px; margin: 9px 0 6px; }
 .authors strong { color: var(--ink); font-weight: 600; }
 .venue { font-size: 14px; color: var(--quiet); }
@@ -699,7 +691,6 @@ body:has(dialog[open]) { overflow: hidden; }
   .figure-window { margin: 20px auto; max-height: 49dvh; }
   .year-select label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .year-select { flex: none; }
-  .archive-info { gap: 12px; }
 }
 @media (max-width: 380px) {
   .nav-wrap { gap: 8px; }

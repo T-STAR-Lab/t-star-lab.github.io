@@ -4,7 +4,7 @@ const search = document.getElementById('search');
 const areaSelect = document.getElementById('area');
 const allPapers = document.getElementById('all-papers');
 const selectedPapers = document.getElementById('selected-papers');
-let selectedOnly = false;
+let selectedOnly = true;
 const yearSelect = document.getElementById('year');
 const escapeHTML = (value) =>
   String(value).replace(
@@ -151,7 +151,7 @@ function render(animate = false) {
 
   allPapers.setAttribute('aria-pressed', String(!selectedOnly));
   selectedPapers.setAttribute('aria-pressed', String(selectedOnly));
-  const key = language + result.map((p) => p.title).join('|');
+  const key = language + selectedOnly + result.map((p) => p.title).join('|');
   if (renderedKey === key) return;
   renderedKey = key;
   list.replaceChildren();
@@ -168,7 +168,7 @@ function render(animate = false) {
   }
   let currentYear;
   result.forEach((p, index) => {
-    if (p.year !== currentYear) {
+    if (!selectedOnly && p.year !== currentYear) {
       currentYear = p.year;
       const heading = document.createElement('h2');
       heading.className = 'paper-year';
@@ -193,8 +193,8 @@ function render(animate = false) {
     list.append(article);
   });
 }
-function resetPapers(animate = false, scope = '') {
-  selectedOnly = scope === 'selected';
+function resetPapers(animate = false, scope = '', subset = '') {
+  selectedOnly = !scope || scope === 'selected' || subset === 'selected';
   areaSelect.value = [...areaSelect.options].some(o => o.value === scope) ? scope : 'all';
   search.value = '';
   yearSelect.value = 'All';
@@ -203,7 +203,9 @@ function resetPapers(animate = false, scope = '') {
 search.addEventListener('input', () => render(true));
 yearSelect.addEventListener('change', () => render(true));
 function updateScope() {
-  const suffix = [areaSelect.value === 'all' ? '' : areaSelect.value, selectedOnly ? 'selected' : ''].filter(Boolean);
+  const suffix = areaSelect.value === 'all'
+    ? (selectedOnly ? [] : ['all'])
+    : (selectedOnly ? [areaSelect.value, 'selected'] : [areaSelect.value]);
   history.replaceState(null, '', ['#publications', ...suffix].join('/'));
   render(true);
 }
@@ -211,8 +213,8 @@ areaSelect.addEventListener('change', updateScope);
 allPapers.addEventListener('click', () => { selectedOnly = false; updateScope(); });
 selectedPapers.addEventListener('click', () => { selectedOnly = true; updateScope(); });
 document.getElementById('reset-papers').addEventListener('click', () => {
-  history.replaceState(null, '', '#publications');
-  resetPapers(true);
+  history.replaceState(null, '', selectedOnly ? '#publications' : '#publications/all');
+  resetPapers(true, selectedOnly ? 'selected' : 'all');
 });
 // Keep the landing page and the news archive in sync.
 const news = [...document.querySelectorAll('.news-list article')];
@@ -336,7 +338,7 @@ languageButton.addEventListener('click', () => {
 
 function showPage(initial = false) {
   if (!initial && figure.open) figure.close();
-  const [pageName, slug] = location.hash.slice(1).split('/');
+  const [pageName, slug, subset] = location.hash.slice(1).split('/');
   const route = pageName === 'research' ? 'home' : pageName === 'people' && slug === 'openings' ? 'join' : pageName;
   const aliases = {
     reasoning: 'agents',
@@ -364,11 +366,7 @@ function showPage(initial = false) {
     if (pageName === 'research')
       history.replaceState(null, '', '#home/' + (target.dataset.area || 'directions'));
   } else if (route === 'publications') {
-    resetPapers(false, slug);
-    if (location.hash.split('/')[2] === 'selected') {
-      selectedOnly = true;
-      render();
-    }
+    resetPapers(false, slug, subset);
   } else if (route === 'news' && section) {
     target = news.find((item) => item.dataset.story === (section === 'glean' ? 'icml26' : section));
   } else if (route === 'about') {
