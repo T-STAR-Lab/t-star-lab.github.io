@@ -509,14 +509,15 @@ const papers = [
     "year": 2026,
     "award": "",
     "authors": "Tianyu Liu, Dingyuan Dai, Weihao Xuan, Jialin Chen, Qingcheng Zeng, Rui Yang, Ada Fang, Zhen Yang, Peng Cui, Yinpeng Dong, Yuanqi Du, Marinka Zitnik, James Zou, and Jie Tang",
-    "venue": "SSRN preprint, 2026",
-    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7245280",
+    "venue": "Nature Reviews Computing",
+    "listing": true,
+    "url": "https://weihaoxuan.com/#:~:text=Towards%20an%20Agentic%20Era%20of%20AI",
     "links": [],
     "figure": {
       "file": "assets/papers/agentic-era.svg",
       "width": 800,
       "height": 392,
-      "source": "https://doi.org/10.2139/ssrn.7245280",
+      "source": "https://weihaoxuan.com/#:~:text=Towards%20an%20Agentic%20Era%20of%20AI",
       "number": null,
       "en": "Four functional contracts in agent design, illustrated from the review’s abstract",
       "zh": "依据综述摘要绘制的智能体架构四项功能示意图"

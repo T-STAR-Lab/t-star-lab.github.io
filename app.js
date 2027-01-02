@@ -123,13 +123,13 @@ function authorLine(paper) {
   const showRole = mark => parts.some(part => part.includes(mark) && isMember(part));
   const equal = showRole('*');
   const corresponding = showRole('#');
-  const authors = paper.authors.replace(/[*#]/g, mark => {
-    const visible = mark === '*' ? equal : corresponding;
-    return visible ? mark : '';
-  });
-  return authors.split(/(\bYinpeng Dong\b|[*#]+)/g)
-    .map((part, i) => i % 2 ? '<strong>' + escapeHTML(part) + '</strong>' : escapeHTML(part))
-    .join('');
+  return parts.map(part => {
+    const name = part.replace(/[*#]+$/, '');
+    let label = escapeHTML(name);
+    if (equal && part.includes('*')) label += '*';
+    if (corresponding && part.includes('#')) label += '<sup>#</sup>';
+    return name === 'Yinpeng Dong' ? '<strong>' + label + '</strong>' : label;
+  }).join('');
 }
 function awardLabel(paper) {
   return paper.award ? ` <span class="award">(${escapeHTML(paper.award)})</span>` : '';

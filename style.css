@@ -361,6 +361,7 @@ footer { background: var(--wash); border-top: 1px solid var(--line); }
 #reset-papers { grid-area: reset; color: var(--purple); font-size: 14px; font-weight: 530; }
 #reset-papers:hover { text-decoration: underline; text-underline-offset: 4px; }
 .authors { font-size: clamp(16px, 1.2vw, 17px); margin: 8px 0 5px; }
+.authors sup, .publication-legend sup { font-size: .74em; line-height: 0; vertical-align: super; }
 .authors strong { color: var(--ink); font-weight: 700; }
 .venue { font-size: clamp(16px, 1.2vw, 17px); font-weight: 500; color: #51415e; line-height: 1.5; }
 .award { display: inline-block; max-width: 100%; font-size: .85em; text-wrap: balance; }
