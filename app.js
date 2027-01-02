@@ -13,7 +13,6 @@ const escapeHTML = (value) =>
   );
 const pages = [...document.querySelectorAll('[data-page]')];
 const nav = document.querySelector('nav');
-const menu = document.getElementById('menu');
 const main = document.querySelector('main');
 let language = 'en';
 let renderedKey = '';
@@ -293,30 +292,6 @@ function updateTitle() {
   document.title = 'T-STAR Lab | ' + selected.textContent.trim();
 }
 
-function setMenu(open) {
-  nav.classList.toggle('open', open);
-  menu.setAttribute('aria-expanded', String(open));
-  const labels = language === 'en' ? ['Open navigation', 'Close navigation'] : ['打开导航', '关闭导航'];
-  menu.setAttribute('aria-label', labels[Number(open)]);
-}
-menu.addEventListener('click', () => {
-  const open = !nav.classList.contains('open');
-  setMenu(open);
-  if (open) nav.querySelector('a').focus();
-});
-document.addEventListener('keydown', (event) => {
-  if (event.key === 'Escape' && nav.classList.contains('open')) {
-    setMenu(false);
-    menu.focus();
-  }
-});
-function closeOutsideHeader(event) {
-  if (nav.classList.contains('open') && !event.target.closest('header')) setMenu(false);
-}
-document.addEventListener('pointerdown', closeOutsideHeader);
-document.addEventListener('focusin', closeOutsideHeader);
-matchMedia('(max-width: 900px)').addEventListener('change', () => setMenu(false));
-
 languageButton.addEventListener('click', () => {
   language = language === 'en' ? 'zh' : 'en';
   const en = language === 'en';
@@ -338,7 +313,6 @@ languageButton.addEventListener('click', () => {
   document
     .querySelectorAll('[data-alt-en]')
     .forEach((el) => el.setAttribute('alt', el.dataset[en ? 'altEn' : 'altZh']));
-  setMenu(false);
   renderNews();
   if (!document.getElementById('publications').hidden) render();
   updateTitle();
@@ -362,7 +336,6 @@ function showPage(initial = false) {
     if (anchor.hash === '#' + active.dataset.page) anchor.setAttribute('aria-current', 'page');
     else anchor.removeAttribute('aria-current');
   });
-  setMenu(false);
   updateTitle();
   let target;
   if (route === 'people' && ['students', 'teaching'].includes(section)) {
@@ -395,7 +368,6 @@ document.addEventListener('click', (event) => {
     return;
   event.preventDefault();
   if (anchor.hash === '#main') {
-    setMenu(false);
     main.focus({ preventScroll: true });
     window.scrollTo(0, 0);
     return;
