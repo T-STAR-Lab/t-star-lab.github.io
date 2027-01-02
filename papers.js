@@ -27,8 +27,8 @@ const papers = [
     "title": "RepoMirage: Probing Repository Context Reasoning in Code Agents with Perturbations",
     "year": 2026,
     "award": "",
-    "authors": "Hanyu Li*, Yichi Zhang*, Speed Zhu, Hang Su, Jun Zhu, and Yinpeng Dong",
-    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2026",
+    "authors": "Hanyu Li*, Yichi Zhang*, Speed Zhu, Hang Su, Jun Zhu, and Yinpeng Dong#",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS) Evaluations and Datasets Track, 2026",
     "url": "https://neurips.cc/virtual/2026/poster/139568",
     "links": [],
     "shortVenue": "NeurIPS 2026",
@@ -137,10 +137,48 @@ const papers = [
     "shortTitle": "Chatter Attack"
   },
   {
+    "areas": ["safety", "generative"],
+    "title": "Membership Inference in Fine-tuned Diffusion Language Models via Token-level Memorization Asymmetry",
+    "year": 2026,
+    "award": "",
+    "authors": "Shengfang Zhai, Leo Marchyok, Yuling Shi, Huanran Chen, Yinpeng Dong, Jiaheng Zhang, and Sanghyun Hong",
+    "venue": "Findings of the Association for Computational Linguistics: Conference on Empirical Methods in Natural Language Processing (EMNLP), 2026",
+    "url": "https://aclanthology.org/2026.findings-emnlp.194/",
+    "links": [],
+    "figure": {
+      "file": "assets/papers/token-memorization.jpg",
+      "width": 470,
+      "height": 317,
+      "source": "https://aclanthology.org/2026.findings-emnlp.194.pdf#page=3",
+      "number": 1,
+      "en": "Confidence logit differences across three masking ratios",
+      "zh": "三种掩码比例下的置信度差值分布"
+    }
+  },
+  {
+    "areas": ["safety"],
+    "title": "Before the Script, Set the Stage: How Worldview Simulation Amplifies Psychologically Grounded Persuasion in Multi-Turn Jailbreaking",
+    "year": 2026,
+    "award": "",
+    "authors": "Siyu Chen, Haoran Wang, Xiaojian Li, Yao Huang, Yinpeng Dong#, and Wei Xu#",
+    "venue": "Findings of the Association for Computational Linguistics: Conference on Empirical Methods in Natural Language Processing (EMNLP), 2026",
+    "url": "https://aclanthology.org/2026.findings-emnlp.1642/",
+    "links": [],
+    "figure": {
+      "file": "assets/papers/blueprint.jpg",
+      "width": 903,
+      "height": 332,
+      "source": "https://aclanthology.org/2026.findings-emnlp.1642.pdf#page=4",
+      "number": 2,
+      "en": "Worldview simulation and multi-turn persuasion in BLUEPRINT",
+      "zh": "BLUEPRINT 的世界观模拟与多轮说服流程"
+    }
+  },
+  {
     "areas": ["robustness"],
     "title": "Scaling Laws for Black-Box Adversarial Attacks",
     "year": 2026,
-    "authors": "Chuan Liu, Huanran Chen, Yichi Zhang, Jun Zhu, and Yinpeng Dong",
+    "authors": "Chuan Liu, Huanran Chen, Yichi Zhang, Jun Zhu, and Yinpeng Dong#",
     "venue": "European Conference on Computer Vision (ECCV), 2026",
     "shortVenue": "ECCV 2026",
     "url": "https://link.springer.com/chapter/10.1007/978-3-032-37531-5_36",
@@ -162,7 +200,7 @@ const papers = [
     "title": "GLEAN: Guideline-Grounded Evidence Accumulation for High-Stakes Agent Verification",
     "year": 2026,
     "award": "",
-    "authors": "Yichi Zhang#, Nabeel Seedat, Yinpeng Dong, Peng Cui, Jun Zhu, and Mihaela van der Schaar#",
+    "authors": "Yichi Zhang#, Nabeel Seedat, Yinpeng Dong#, Peng Cui, Jun Zhu, and Mihaela van der Schaar#",
     "venue": "International Conference on Machine Learning (ICML), PMLR 306, 158266–158287, 2026",
     "url": "https://proceedings.mlr.press/v306/zhang26fc.html",
     "links": [],
@@ -223,6 +261,235 @@ const papers = [
     },
     "shortVenue": "ICML 2026",
     "shortTitle": "AI Systems That Deceive Developers"
+  },
+  {
+    "areas": ["robustness", "foundations"],
+    "title": "Why Do Unlearnable Examples Work: A Novel Perspective of Mutual Information",
+    "year": 2026,
+    "award": "",
+    "authors": "Yifan Zhu*, Yibo Miao*, Yinpeng Dong, and Xiao-Shan Gao",
+    "venue": "International Conference on Learning Representations (ICLR), 2026",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/afb715947210f5656cbe8917fb8a55ce-Abstract-Conference.html",
+    "links": [],
+    "figure": {
+      "file": "assets/papers/unlearnable-mi.jpg",
+      "width": 770,
+      "height": 264,
+      "source": "https://arxiv.org/pdf/2603.03725#page=4",
+      "number": 1,
+      "en": "Mutual information estimates for clean and poisoned features",
+      "zh": "干净特征与投毒特征的互信息估计"
+    }
+  },
+  {
+    "areas": ["safety", "learning"],
+    "title": "Towards Safe Reasoning in Large Reasoning Models via Corrective Intervention",
+    "year": 2026,
+    "award": "",
+    "authors": "Yichi Zhang, Yue Ding, Jingwen Yang, Tianwei Luo, Dongbai Li, Ranjie Duan, Qiang Liu, Hang Su, Yinpeng Dong#, and Jun Zhu#",
+    "venue": "International Conference on Learning Representations (ICLR), 2026",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/57aabe6fa43e111fb827256c574611ee-Abstract-Conference.html",
+    "links": [],
+    "figure": {
+      "file": "assets/papers/ipo.jpg",
+      "width": 809,
+      "height": 294,
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/57aabe6fa43e111fb827256c574611ee-Paper-Conference.pdf#page=2",
+      "number": 1,
+      "en": "Intervened Preference Optimization for safer reasoning",
+      "zh": "通过干预式偏好优化提升推理安全性"
+    }
+  },
+  {
+    "areas": ["foundations"],
+    "title": "Unveiling the Basin-Like Loss Landscape in Large Language Models",
+    "year": 2026,
+    "award": "",
+    "authors": "Huanran Chen, Zeming Wei, Yao Huang, Yichi Zhang, Yinpeng Dong#, and Jun Zhu#",
+    "venue": "International Conference on Learning Representations (ICLR), 2026",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/efb7f7530e6630dc7dbbfb783207898a-Abstract-Conference.html",
+    "links": [],
+    "figure": {
+      "file": "assets/papers/basin-loss.jpg",
+      "width": 805,
+      "height": 234,
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/efb7f7530e6630dc7dbbfb783207898a-Paper-Conference.pdf#page=2",
+      "number": 1,
+      "en": "Loss landscapes of Llama, Qwen and Mistral",
+      "zh": "Llama、Qwen 和 Mistral 的损失曲面截面"
+    }
+  },
+  {
+    "areas": ["safety"],
+    "title": "Silent Leaks: Implicit Knowledge Extraction Attack on RAG Systems",
+    "year": 2026,
+    "award": "",
+    "authors": "Yuhao Wang*, Wenjie Qu*, Shengfang Zhai*, Yanze Jiang, Liu Zichen, Yue Liu, Yinpeng Dong, and Jiaheng Zhang",
+    "venue": "International Conference on Learning Representations (ICLR), 2026",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/2974844555dc383ea16c5f35833c7a57-Abstract-Conference.html",
+    "links": [],
+    "figure": {
+      "file": "assets/papers/silent-leaks.jpg",
+      "width": 811,
+      "height": 266,
+      "source": "https://arxiv.org/pdf/2505.15420#page=4",
+      "number": 2,
+      "en": "The IKEA framework for implicit knowledge extraction from RAG systems",
+      "zh": "面向检索增强生成系统的隐式知识提取框架 IKEA"
+    }
+  },
+  {
+    "areas": ["safety", "robustness"],
+    "title": "Understanding and Benchmarking the Trustworthiness in Multimodal LLMs for Video Understanding",
+    "year": 2026,
+    "award": "Oral",
+    "authors": "Youze Wang, Zijun Chen, Ruoyu Chen, Shishen Gu, Wenbo Hu, Jiayang Liu, Yinpeng Dong, Hang Su, Jun Zhu, Meng Wang, and Richang Hong",
+    "venue": "The Fortieth AAAI Conference on Artificial Intelligence (AAAI), 2026",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/41135",
+    "links": [
+      {
+        "label": "Code",
+        "url": "https://github.com/wangyouze/Trust-videoLLMs"
+      }
+    ],
+    "figure": {
+      "file": "assets/papers/trust-videollms.jpg",
+      "width": 1026,
+      "height": 352,
+      "source": "https://arxiv.org/pdf/2506.12336#page=3",
+      "number": 1,
+      "en": "Five dimensions of trustworthiness in Trust-videoLLMs",
+      "zh": "Trust-videoLLMs 的五个可信性评测维度"
+    }
+  },
+  {
+    "areas": ["safety", "generative"],
+    "title": "Any2Critical: Safety-Critical Scenario Generation from Arbitrary Real-World Driving Contexts",
+    "year": 2026,
+    "award": "",
+    "authors": "Yao Huang, Yubo Chen, Ruochen Zhang, Yitong Sun, Shouwei Ruan, Zhenyu Wu, Yinpeng Dong, and Xingxing Wei",
+    "venue": "The Fortieth AAAI Conference on Artificial Intelligence (AAAI), 2026",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40861",
+    "links": [
+      {
+        "label": "Code",
+        "url": "https://github.com/Steven-iai/Any2Critical"
+      }
+    ],
+    "figure": {
+      "file": "assets/papers/any2critical.svg",
+      "width": 840,
+      "height": 400,
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/download/40861/44822#page=6",
+      "number": null,
+      "en": "Collision rates by road geometry, plotted from Table 4",
+      "zh": "不同道路形状下的碰撞率，依据论文表 4 绘制"
+    }
+  },
+  {
+    "areas": ["safety", "agents"],
+    "title": "A Survey on Autonomy-Induced Security Risks in Large Model-Based Agents",
+    "year": 2026,
+    "award": "",
+    "authors": "Hang Su, Jun Luo, Chang Liu, Xiao Yang, Yichi Zhang, Yinpeng Dong, and Jun Zhu",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2026",
+    "url": "https://doi.org/10.1109/TPAMI.2026.3688650",
+    "links": [],
+    "figure": {
+      "file": "assets/papers/agent-autonomy.jpg",
+      "width": 1054,
+      "height": 540,
+      "source": "https://arxiv.org/pdf/2506.23844#page=5",
+      "number": 2,
+      "en": "Five levels of agent autonomy and associated security risks",
+      "zh": "智能体自主性的五个等级与相应安全风险"
+    }
+  },
+  {
+    "areas": ["robustness", "foundations"],
+    "title": "Improving Viewpoint Robustness for Visual Recognition via Adversarial Training",
+    "year": 2026,
+    "award": "",
+    "authors": "Shouwei Ruan, Yinpeng Dong, Hang Su, Ning Chen, Haibin Duan, and Xingxing Wei",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2026",
+    "url": "https://doi.org/10.1109/TPAMI.2026.3705256",
+    "links": [],
+    "figure": {
+      "file": "assets/papers/viat-journal.jpg",
+      "width": 1044,
+      "height": 355,
+      "source": "https://arxiv.org/pdf/2307.11528#page=2",
+      "number": 2,
+      "en": "Viewpoint-invariant adversarial training for visual recognition",
+      "zh": "视觉识别中的视角不变对抗训练流程"
+    }
+  },
+  {
+    "areas": ["safety", "generative"],
+    "title": "UniNDM: A Unified Noise-Driven Detection and Mitigation Framework Against Sexual Content in Text-to-Image Generation",
+    "year": 2026,
+    "award": "",
+    "authors": "Yao Huang, Yitong Sun, Huanran Chen, Ruochen Zhang, Shouwei Ruan, Ranjie Duan, Maoxun Yuan, Yinpeng Dong, Hui Xue, Xiaochun Cao, and Xingxing Wei",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2026",
+    "url": "https://doi.org/10.1109/TPAMI.2026.3713771",
+    "links": [
+      {
+        "label": "Code",
+        "url": "https://github.com/Aries-iai/UniNDM"
+      }
+    ],
+    "figure": {
+      "file": "assets/papers/unindm.svg",
+      "width": 840,
+      "height": 400,
+      "source": "https://arxiv.org/abs/2607.16828",
+      "number": null,
+      "en": "Average detection accuracy for four methods, plotted from Table I",
+      "zh": "四种方法的平均检测准确率，依据论文表 I 绘制"
+    }
+  },
+  {
+    "areas": ["robustness", "foundations"],
+    "title": "Exploring Aleatoric Uncertainty in Object Detection via Vision Foundation Models",
+    "year": 2026,
+    "award": "",
+    "authors": "Peng Cui, Guande He, Dan Zhang, Zhijie Deng, Yinpeng Dong, and Jun Zhu",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2026",
+    "url": "https://doi.org/10.1109/TPAMI.2026.3752490",
+    "links": [],
+    "figure": {
+      "file": "assets/papers/aleatoric.jpg",
+      "width": 1010,
+      "height": 391,
+      "source": "https://arxiv.org/pdf/2411.17767#page=2",
+      "number": 1,
+      "en": "Object-level uncertainty scores on MS COCO",
+      "zh": "MS COCO 中各目标的不确定性评分"
+    }
+  },
+  {
+    "areas": ["safety", "agents"],
+    "title": "MLA-Trust: Benchmarking Trustworthiness of Multimodal LLM Agents in GUI Environments",
+    "year": 2026,
+    "award": "",
+    "authors": "Xiao Yang*, Jiawei Chen*, Jun Luo, Zhengwei Fang, Yinpeng Dong, Hang Su, and Jun Zhu",
+    "venue": "International Journal of Computer Vision (IJCV), 2026",
+    "url": "https://doi.org/10.1007/s11263-026-03011-x",
+    "links": [
+      {
+        "label": "Project",
+        "url": "https://mla-trust.github.io/"
+      }
+    ],
+    "figure": {
+      "file": "assets/papers/mla-trust.png",
+      "width": 1000,
+      "height": 713,
+      "source": "https://mla-trust.github.io/",
+      "number": null,
+      "en": "MLA-Trust evaluation framework for GUI agents, from the project website",
+      "zh": "作者项目页展示的 MLA-Trust 图形界面智能体可信性评测框架"
+    }
   },
   {
     "areas": ["safety", "generative", "robustness"],
