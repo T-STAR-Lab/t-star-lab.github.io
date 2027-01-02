@@ -531,11 +531,19 @@ html:lang(zh) .news-list p[lang="en"] { display: none; }
   .lab-notes .rednote-id { grid-area: 2 / 2 / 3 / 4; }
   .lab-notes li + li { padding-top: 17px; border-top: 1px solid var(--line); }
 }
-.join { display: grid; grid-template-columns: 1fr 1fr; padding-top: 54px; }
-.contact-intro { padding-right: 14%; }
-.contact-intro p { font-size: 18px; margin-top: 22px; }
-.contact-card { border-left: 1px solid var(--line); padding-left: 14%; min-width: 0; }
-.contact-card h2 { margin: 14px 0 4px; }
+.join { display: grid; grid-template-columns: 1.25fr 1fr; padding-top: 32px; }
+.contact-intro { padding-right: 8%; }
+.contact-card { border-left: 1px solid var(--line); padding-left: 10%; min-width: 0; }
+.join h2 { font-size: 24px; }
+.join h3 { font-size: 18px; margin-top: 24px; }
+.contact-intro h3 { border-top: 1px solid var(--line); padding-top: 20px; }
+.join h2 + p, .join h3 + p { margin-top: 8px; }
+.seed-program { margin-top: 18px; padding-left: 18px; border-left: 3px solid var(--purple); }
+.seed-program h4 { margin: 0; font: 600 16px/1.5 var(--heading); }
+.seed-program p { margin: 6px 0 10px; font-size: 15px; }
+.seed-program p a { color: var(--purple); text-decoration: underline; text-underline-offset: 3px; }
+html:lang(en) .seed-program [lang="zh-CN"],
+html:lang(zh) .seed-program [lang="en"] { display: none; }
 .contact-address, .contact-secondary {
   display: block;
   width: fit-content;
@@ -641,7 +649,6 @@ body:has(dialog[open]) { overflow: hidden; }
   .person-copy p { grid-column: 1/-1; }
   .join { padding-top: 32px; }
   .contact-intro { padding: 0 0 32px; }
-  .contact-intro p { font-size: 16px; margin-top: 10px; }
   .contact-card { border: none; border-top: 1px solid var(--line); padding: 30px 0 0; }
 }
 @media (max-width: 560px) {
@@ -701,8 +708,6 @@ body:has(dialog[open]) { overflow: hidden; }
 footer .updates-footer { padding-block: 16px; }
 footer .footer-top { padding-bottom: 22px; }
 .news-year { color: var(--purple); font-size: 23px; padding-block: 24px 10px; }
-.contact-intro h3 { font-size: 18px; margin-top: 24px; }
-.contact-intro p { margin-top: 9px; font-size: 16px; }
 #paper-list .paper:not(.illustrated) { padding-left: 27%; }
 .archive-toolbar {
   grid-template-columns: 1fr auto;
