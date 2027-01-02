@@ -111,16 +111,19 @@ figure.addEventListener('click', (event) => {
     figure.close();
 });
 
-// Preserve the source byline, but show contribution markers only for the lab.
+// Equal credit applies to the full group. Correspondence is marked individually.
 const labAuthors = new Set([
   'Yinpeng Dong',
   ...Array.from(document.querySelectorAll('#students h3[data-en]'), el => el.dataset.en),
 ]);
 
 function authorLine(paper) {
-  const authors = paper.authors.split(/(, | and )/).map(part => {
-    const name = part.replace(/^and /, '').replace(/[*#]+$/, '');
-    return labAuthors.has(name) ? part : part.replace(/[*#]+$/, '');
+  const parts = paper.authors.split(/(, and |, | and )/);
+  const isMember = part => labAuthors.has(part.replace(/[*#]+$/, ''));
+  const showEqual = parts.some(part => part.includes('*') && isMember(part));
+  const authors = parts.map(part => {
+    const credit = showEqual ? part : part.replaceAll('*', '');
+    return isMember(part) ? credit : credit.replaceAll('#', '');
   }).join('');
   return escapeHTML(authors).replace(/\bYinpeng Dong\b/g, '<strong>$&</strong>');
 }
