@@ -145,7 +145,6 @@ html:lang(zh) .affiliations[lang="en"] { display: none; }
 .profile-icon { display: inline-grid; width: 34px; height: 34px; place-items: center; border-radius: 50%; }
 .profile-icon svg { fill: currentColor; }
 .profile-icon:hover, .profile-icon:focus-visible { background: var(--wash); color: var(--deep); }
-.person-links .profile-icon + a:not(.profile-icon) { margin-left: 5px; }
 .pi-links { display: flex; flex-wrap: wrap; }
 .pi-invite { align-self: start; margin-top: 20px; border-top: 1px solid var(--line); padding-top: 17px; }
 .pi-invite p { margin-top: 4px; font-size: 14.5px; line-height: 1.6; text-wrap: balance; }
@@ -441,15 +440,12 @@ footer { background: var(--wash); border-top: 1px solid var(--line); }
   text-underline-offset: 4px;
 }
 .student-list h3 a:is(:hover, :focus-visible) { text-decoration-color: currentColor; }
-.student-list p { font-size: 14px; line-height: 1.52; margin-top: 5px; color: var(--quiet); text-wrap: balance; }
-.student-list p:lang(zh) { word-break: keep-all; overflow-wrap: anywhere; }
 @media (max-width: 1040px) {
   .student-list { gap: 24px 2%; }
   .student-list h3 { font-size: 16px; }
 }
 @media (720px <= width < 768px) {
   .student-list h3 { font-size: 15px; }
-  .student-list p:lang(en) { font-size: 13px; }
 }
 @media (width < 720px) {
   .student-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 5%; }
@@ -735,13 +731,9 @@ footer .footer-top { padding-bottom: 22px; }
 .affiliations { color: var(--body); line-height: 1.65; }
 .person-copy .affiliations { margin-bottom: 12px; }
 .contact-card .affiliations { margin-top: 12px; }
-.member-role { display: block; font-size: 13px; color: var(--quiet); margin-top: 3px; }
-.member-role { color: var(--purple); }
+.member-role { display: block; font-size: 13px; color: var(--purple); margin-top: 3px; text-wrap: balance; }
 .member-links { display: flex; justify-content: center; gap: 4px 12px; flex-wrap: wrap; margin-top: 8px; font-size: 13px; color: var(--purple); }
 .member-links a:hover { text-decoration: underline; text-underline-offset: 3px; }
-.student-list p:lang(zh) { word-break: normal; }
 .student-list li { min-width: 0; }
 .paper-image { grid-template-columns: minmax(0,1fr); }
 .paper .paper-image img { width: 100%; height: auto; max-height: 153px; object-fit: contain; }
-
-.member-role { text-wrap: balance; }
