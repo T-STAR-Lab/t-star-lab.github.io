@@ -429,6 +429,7 @@ footer { background: var(--wash); border-top: 1px solid var(--line); }
 .student-photo.shengfang { object-position: center bottom; object-view-box: inset(29% 18% 31% 36%); }
 .student-photo.haoran, .student-photo.zhiyun { object-fit: contain; }
 .student-photo.zhiyun { padding-top: 4%; }
+.student-photo.ruanzhi { object-position: center 63%; object-view-box: inset(31.5% 31% 35% 9.5%); }
 .student-photo.rui { object-position: center 6%; }
 .winter { filter: brightness(1.24); }
 .student-list h3 { font-size: 17px; letter-spacing: -.015em; font-weight: 550; }
