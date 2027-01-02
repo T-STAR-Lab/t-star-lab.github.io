@@ -277,6 +277,9 @@ languageButton.addEventListener('click', () => {
   language = language === 'en' ? 'zh' : 'en';
   const en = language === 'en';
   document.documentElement.lang = en ? 'en' : 'zh-CN';
+  document.querySelectorAll('[data-href-en]').forEach((link) => {
+    link.href = en ? link.dataset.hrefEn : link.dataset.hrefZh;
+  });
   document.querySelectorAll('[data-en]').forEach((el) => {
     el.replaceChildren();
     el.dataset[language].split('\\n').forEach((line, i) => {
