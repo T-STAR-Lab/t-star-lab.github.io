@@ -1,6 +1,10 @@
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const list = document.getElementById('paper-list');
 const search = document.getElementById('search');
+const areaSelect = document.getElementById('area');
+const allPapers = document.getElementById('all-papers');
+const selectedPapers = document.getElementById('selected-papers');
+let selectedOnly = false;
 const yearSelect = document.getElementById('year');
 const escapeHTML = (value) =>
   String(value).replace(
@@ -89,18 +93,40 @@ figure.addEventListener('click', (event) => {
     figure.close();
 });
 
-function supplementaryLinks(paper) {
-  const labels = { Slide: '幻灯片', Poster: '海报', Video: '视频', Appendix: '附录' };
-  const links = paper.links
-    .filter(({ label }) => Object.hasOwn(labels, label))
-    .map(
-      ({ label, url }) =>
-        `<a href="${escapeHTML(url)}" target="_blank" rel="noopener">${language === 'zh' ? labels[label] : label}</a>`,
-    );
-  return links.length ? `<div class="paper-links">${links.join('')}</div>` : '';
+function renderHighlights() {
+  const highlights = papers.filter(p => p.highlight).sort((a, b) => a.highlight.order - b.highlight.order);
+  document.getElementById('featured').innerHTML = highlights.map(p => `
+    <article>
+      ${paperImage(p)}
+      <div>
+        <span class="feature-venue" lang="en">${escapeHTML(venueName(p))}</span>
+        <h3 lang="en"><a href="${escapeHTML(p.url)}" target="_blank" rel="noopener">${escapeHTML(p.highlight.title)}</a></h3>
+        <p>${escapeHTML(p.highlight[language])}</p>
+        ${supplementaryLinks(p)}
+      </div>
+    </article>`).join('');
 }
+
+function venueName(p) {
+  if (p.shortVenue) return p.shortVenue.split(' · ')[0];
+  if (/workshop|challenge/i.test(p.venue)) return p.venue.split(',')[0];
+  const acronym = p.venue.match(/\(([^)]+)\)/)?.[1];
+  return acronym ? acronym.replace(/ '\d+$/, '') + ' ' + p.year : p.venue;
+}
+
+function supplementaryLinks(paper) {
+  const labels = { Paper: '论文', Listing: '论文目录', Slide: '幻灯片', Poster: '海报', Video: '视频', Appendix: '附录', Code: '代码', Project: '项目', Dataset: '数据集' };
+  const links = [{ label: paper.listing ? 'Listing' : 'Paper', url: paper.url }, ...paper.links];
+  return '<div class="paper-links">' + links.map(({label, url}) =>
+    `<a href="${escapeHTML(url)}" target="_blank" rel="noopener">${escapeHTML(language === 'zh' ? labels[label] || label : label)} ↗</a>`
+  ).join('') + '</div>';
+}
+
+const memberNames = new Set(['Yinpeng Dong', ...Array.from(document.querySelectorAll('.student-photo'), img => img.alt)]);
 function authorLine(paper) {
-  return escapeHTML(paper.authors).replace(/Yinpeng Dong(?:[#*])?/g, '<strong>$&</strong>');
+  return paper.authors.split(/(, and |, | and )/).map(part =>
+    memberNames.has(part.replace(/[*#]+$/, '')) ? '<strong>' + escapeHTML(part) + '</strong>' : escapeHTML(part)
+  ).join('');
 }
 function titleLink(paper) {
   const hint = paper.listing ? (language === 'zh' ? '作者论文目录' : 'Author listing') : '';
@@ -119,10 +145,15 @@ function render(animate = false) {
   const words = query.split(/\s+/);
   const result = papers.filter(
     (p, index) =>
+      (!selectedOnly || p.selected) &&
+      (areaSelect.value === 'all' || p.areas.includes(areaSelect.value)) &&
       (yearSelect.value === 'All' || String(p.year) === yearSelect.value) &&
       words.every((word) => searchIndex[index].includes(word)),
   );
 
+  allPapers.setAttribute('aria-pressed', String(!selectedOnly));
+  selectedPapers.setAttribute('aria-pressed', String(selectedOnly));
+  document.getElementById('paper-count').textContent = language === 'zh' ? result.length + ' 篇' : result.length + (result.length === 1 ? ' paper' : ' papers');
   const key = language + result.map((p) => p.title).join('|');
   if (renderedKey === key) return;
   renderedKey = key;
@@ -158,7 +189,7 @@ function render(animate = false) {
         <h3 lang="en">${titleLink(p)}</h3>
         <p class="authors" lang="en">${authors}</p>
         <div class="venue" lang="en">
-          <span>${escapeHTML(p.venue)}</span>
+          <span title="${escapeHTML(p.venue)}">${escapeHTML(venueName(p))}</span>
           ${p.award ? `<span class="award">${escapeHTML(p.award)}</span>` : ''}
         </div>
         ${supplementaryLinks(p)}
@@ -166,18 +197,40 @@ function render(animate = false) {
     list.append(article);
   });
 }
-function resetPapers(animate = false) {
+function resetPapers(animate = false, scope = '') {
+  selectedOnly = scope === 'selected';
+  areaSelect.value = [...areaSelect.options].some(o => o.value === scope) ? scope : 'all';
   search.value = '';
   yearSelect.value = 'All';
   render(animate);
 }
 search.addEventListener('input', () => render(true));
 yearSelect.addEventListener('change', () => render(true));
-document.getElementById('reset-papers').addEventListener('click', () => resetPapers(true));
+function updateScope() {
+  const suffix = [areaSelect.value === 'all' ? '' : areaSelect.value, selectedOnly ? 'selected' : ''].filter(Boolean);
+  history.replaceState(null, '', ['#publications', ...suffix].join('/'));
+  render(true);
+}
+areaSelect.addEventListener('change', updateScope);
+allPapers.addEventListener('click', () => { selectedOnly = false; updateScope(); });
+selectedPapers.addEventListener('click', () => { selectedOnly = true; updateScope(); });
+document.getElementById('reset-papers').addEventListener('click', () => {
+  history.replaceState(null, '', '#publications');
+  resetPapers(true);
+});
 // Keep the landing page and the news archive in sync.
 const news = [...document.querySelectorAll('.news-list article')];
 const rednoteProfile = document.querySelector('.updates-footer .rednote-link').href;
+let previousYear;
 for (const article of news) {
+  const year = article.querySelector('time').dateTime.slice(0, 4);
+  if (year !== previousYear) {
+    const heading = document.createElement('h2');
+    heading.className = 'news-year';
+    heading.textContent = year;
+    article.before(heading);
+    previousYear = year;
+  }
   const { rednoteTitle, rednoteUrl } = article.dataset;
   if (!rednoteTitle) continue;
   const source = document.createElement('div');
@@ -281,6 +334,7 @@ languageButton.addEventListener('click', () => {
     .forEach((el) => el.setAttribute('alt', el.dataset[en ? 'altEn' : 'altZh']));
   setMenu(false);
   renderNews();
+  renderHighlights();
   if (!document.getElementById('publications').hidden) render();
   updateTitle();
 });
@@ -288,7 +342,7 @@ languageButton.addEventListener('click', () => {
 function showPage(initial = false) {
   if (!initial && figure.open) figure.close();
   const [pageName, slug] = location.hash.slice(1).split('/');
-  const route = pageName === 'research' ? 'home' : pageName;
+  const route = pageName === 'research' ? 'home' : pageName === 'people' && slug === 'openings' ? 'join' : pageName;
   const aliases = {
     reasoning: 'agents',
     evaluation: 'safety',
@@ -306,7 +360,7 @@ function showPage(initial = false) {
   setMenu(false);
   updateTitle();
   let target;
-  if (route === 'people' && ['openings', 'students', 'teaching'].includes(section)) {
+  if (route === 'people' && ['students', 'teaching'].includes(section)) {
     target = document.getElementById(section);
   } else if (route === 'home' && (section || pageName === 'research')) {
     target =
@@ -315,8 +369,11 @@ function showPage(initial = false) {
     if (pageName === 'research')
       history.replaceState(null, '', '#home/' + (target.dataset.area || 'directions'));
   } else if (route === 'publications') {
-    if (slug) history.replaceState(null, '', '#publications');
-    resetPapers();
+    resetPapers(false, slug);
+    if (location.hash.split('/')[2] === 'selected') {
+      selectedOnly = true;
+      render();
+    }
   } else if (route === 'news' && section) {
     target = news.find((item) => item.dataset.story === (section === 'glean' ? 'icml26' : section));
   } else if (route === 'about') {
@@ -354,4 +411,5 @@ document.getElementById('back-to-top').addEventListener('click', () => {
   main.focus({ preventScroll: true });
 });
 renderNews();
+renderHighlights();
 showPage(true);

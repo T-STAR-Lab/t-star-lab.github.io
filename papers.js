@@ -1,5 +1,7 @@
 const papers = [
   {
+    "areas": ["agents", "foundations"],
+    "selected": true,
     "title": "STAR-PólyaMath: Multi-Agent Reasoning under Persistent Meta-Strategic Supervision",
     "year": 2026,
     "award": "Spotlight",
@@ -21,6 +23,7 @@ const papers = [
     "shortTitle": "STAR-PólyaMath"
   },
   {
+    "areas": ["safety", "agents"],
     "title": "RepoMirage: Probing Repository Context Reasoning in Code Agents with Perturbations",
     "year": 2026,
     "award": "",
@@ -42,6 +45,9 @@ const papers = [
     "shortTitle": "RepoMirage"
   },
   {
+    "areas": ["safety", "learning", "agents"],
+    "selected": true,
+    "highlight": {"order": 3, "title": "TraceMRT", "en": "Tests whether monitors can spot hidden goals in a model’s reasoning.", "zh": "检验监测系统能否从模型的推理过程中识别隐藏目标。"},
     "title": "Stress Testing Chain-of-Thought Monitoring Against Covert Misalignment",
     "year": 2026,
     "award": "",
@@ -63,6 +69,8 @@ const papers = [
     "shortTitle": "TraceMRT"
   },
   {
+    "areas": ["learning"],
+    "selected": true,
     "title": "Alignment Dynamics in LLM Fine-Tuning",
     "year": 2026,
     "award": "",
@@ -84,6 +92,7 @@ const papers = [
     "shortTitle": "Alignment Dynamics"
   },
   {
+    "areas": ["foundations"],
     "title": "Nexus: Same Pretraining Loss, Better Downstream Generalization via Common Minima",
     "year": 2026,
     "award": "",
@@ -105,6 +114,8 @@ const papers = [
     "shortTitle": "Nexus"
   },
   {
+    "areas": ["safety"],
+    "selected": true,
     "title": "Chatter Attack: Resource Consumption Attack for Large Language Models",
     "year": 2026,
     "award": "",
@@ -126,6 +137,19 @@ const papers = [
     "shortTitle": "Chatter Attack"
   },
   {
+    "areas": ["robustness"],
+    "title": "Scaling Laws for Black-Box Adversarial Attacks",
+    "year": 2026,
+    "authors": "Chuan Liu, Huanran Chen, Yichi Zhang, Jun Zhu, and Yinpeng Dong",
+    "venue": "European Conference on Computer Vision (ECCV), 2026",
+    "shortVenue": "ECCV 2026",
+    "url": "https://link.springer.com/chapter/10.1007/978-3-032-37531-5_36",
+    "links": []
+  },
+  {
+    "areas": ["agents"],
+    "selected": true,
+    "highlight": {"order": 2, "title": "GLEAN", "en": "Checks a sequence of agent decisions against expert guidelines as evidence accumulates.", "zh": "逐步汇总智能体的决策证据，依据专家指南核验其行为。"},
     "title": "GLEAN: Guideline-Grounded Evidence Accumulation for High-Stakes Agent Verification",
     "year": 2026,
     "award": "",
@@ -147,6 +171,7 @@ const papers = [
     "shortTitle": "GLEAN"
   },
   {
+    "areas": ["safety", "agents"],
     "title": "MemPot: Defending Against Memory Extraction Attack with Optimized Honeypots",
     "year": 2026,
     "award": "",
@@ -168,6 +193,8 @@ const papers = [
     "shortTitle": "MemPot"
   },
   {
+    "areas": ["safety", "agents"],
+    "selected": true,
     "title": "Position: Preparing for AI Systems That Deceive Developers",
     "year": 2026,
     "award": "",
@@ -189,6 +216,7 @@ const papers = [
     "shortTitle": "AI Systems That Deceive Developers"
   },
   {
+    "areas": ["safety", "generative", "robustness"],
     "title": "Red-Teaming Text-to-Image Systems by Rule-based Preference Modeling",
     "year": 2025,
     "award": "",
@@ -208,6 +236,7 @@ const papers = [
     }
   },
   {
+    "areas": ["learning", "foundations"],
     "title": "Mitigating Overthinking in Large Reasoning Models via Manifold Steering",
     "year": 2025,
     "award": "",
@@ -228,6 +257,9 @@ const papers = [
     "shortVenue": "NeurIPS 2025"
   },
   {
+    "areas": ["safety", "agents"],
+    "selected": true,
+    "highlight": {"order": 1, "title": "DeceptionBench", "en": "Tests when AI systems mislead people across a range of real-world scenarios.", "zh": "在多种现实场景中，评测人工智能系统何时会误导人类。"},
     "title": "DeceptionBench: A Comprehensive Benchmark for AI Deception Behaviors in Real-world Scenarios",
     "year": 2025,
     "award": "",
@@ -249,6 +281,8 @@ const papers = [
     "shortTitle": "DeceptionBench"
   },
   {
+    "areas": ["safety", "learning"],
+    "selected": true,
     "title": "STAIR: Improving Safety Alignment with Introspective Reasoning",
     "year": 2025,
     "award": "Oral, Accept rate ~1%",
@@ -270,6 +304,7 @@ const papers = [
     "shortTitle": "STAIR"
   },
   {
+    "areas": ["generative", "robustness"],
     "title": "Efficient Input-level Backdoor Defense on Text-to-Image Synthesis via Neuron Activation Variation",
     "year": 2025,
     "award": "Highlight, Accept rate ~2%",
@@ -289,6 +324,7 @@ const papers = [
     }
   },
   {
+    "areas": ["safety", "robustness"],
     "title": "AdvDreamer Unveils: Are Vision-Language Models Truly Ready for Real-World 3D Variations?",
     "year": 2025,
     "award": "Highlight, Accept rate ~2%",
@@ -308,6 +344,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Exploring the Generalizability of Factual Hallucination Mitigation via Enhancing Precise Knowledge Utilization",
     "year": 2025,
     "award": "",
@@ -327,6 +364,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Breaking the Ceiling: Exploring the Potential of Jailbreak Attacks through Expanding Strategy Space",
     "year": 2025,
     "award": "",
@@ -346,6 +384,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "A Comprehensive Study on Robustness of Image Classification Models: Benchmarking and Rethinking",
     "year": 2025,
     "award": "",
@@ -365,6 +404,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Face3DAdv: Exploiting Robust Adversarial 3D Patches on Physical Face Recognition",
     "year": 2025,
     "award": "",
@@ -384,6 +424,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Real-World Adversarial Defense Against Patch Attacks Based on Diffusion Model",
     "year": 2025,
     "award": "",
@@ -403,6 +444,7 @@ const papers = [
     }
   },
   {
+    "areas": ["foundations", "robustness"],
     "title": "Distributionally Location-Aware Transferable Adversarial Patches for Facial Images",
     "year": 2025,
     "award": "",
@@ -422,6 +464,9 @@ const papers = [
     }
   },
   {
+    "areas": ["safety", "robustness"],
+    "selected": true,
+    "highlight": {"order": 4, "title": "MultiTrust", "en": "Evaluates how multimodal models handle conflicting or misleading visual and textual inputs.", "zh": "从多个维度评测多模态大模型处理图像和文本时的可信性。"},
     "title": "MultiTrust: A Comprehensive Benchmark Towards Trustworthy Multimodal Large Language Models",
     "year": 2024,
     "award": "",
@@ -442,6 +487,8 @@ const papers = [
     "shortVenue": "NeurIPS 2024"
   },
   {
+    "areas": ["safety", "generative"],
+    "selected": true,
     "title": "T2VSafetyBench: Evaluating the Safety of Text-to-Video Generative Models",
     "year": 2024,
     "award": "",
@@ -461,6 +508,7 @@ const papers = [
     }
   },
   {
+    "areas": ["generative", "foundations", "robustness"],
     "title": "Diffusion Models are Certifiably Robust Classifiers",
     "year": 2024,
     "award": "",
@@ -480,6 +528,7 @@ const papers = [
     }
   },
   {
+    "areas": ["safety", "generative"],
     "title": "Membership Inference on Text-to-Image Diffusion Models via Conditional Likelihood Discrepancy",
     "year": 2024,
     "award": "",
@@ -499,6 +548,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Improving Robustness of 3D Point Cloud Recognition from a Fourier Perspective",
     "year": 2024,
     "award": "",
@@ -518,6 +568,7 @@ const papers = [
     }
   },
   {
+    "areas": ["foundations"],
     "title": "Omniview-Tuning: Boosting Viewpoint Invariance of Vision-Language Pre-training Models",
     "year": 2024,
     "award": "Oral",
@@ -537,6 +588,7 @@ const papers = [
     }
   },
   {
+    "areas": ["generative", "robustness"],
     "title": "DIFFender: Diffusion-Based Adversarial Defense against Patch Attacks",
     "year": 2024,
     "award": "",
@@ -556,6 +608,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Natural Language Induced Adversarial Images",
     "year": 2024,
     "award": "",
@@ -575,6 +628,7 @@ const papers = [
     }
   },
   {
+    "areas": ["safety", "learning", "robustness"],
     "title": "Making Them Ask and Answer: Jailbreaking Large Language Models in Few Queries via Disguise and Reconstruction",
     "year": 2024,
     "award": "",
@@ -594,6 +648,7 @@ const papers = [
     }
   },
   {
+    "areas": ["foundations", "robustness"],
     "title": "Robust Classification via a Single Diffusion Model",
     "year": 2024,
     "award": "",
@@ -613,6 +668,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Efficient Black-box Adversarial Attacks via Bayesian Optimization Guided by a Function Prior",
     "year": 2024,
     "award": "",
@@ -632,6 +688,7 @@ const papers = [
     }
   },
   {
+    "areas": ["safety", "robustness"],
     "title": "Machine Vision Therapy: Multimodal Large Language Models Can Enhance Visual Robustness via Denoising In-Context Learning",
     "year": 2024,
     "award": "",
@@ -651,6 +708,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Toward Availability Attacks in 3D Point Clouds",
     "year": 2024,
     "award": "",
@@ -670,6 +728,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Exploring the Transferability of Visual Prompting for Multimodal Large Language Models",
     "year": 2024,
     "award": "Highlight, Accept rate ~2.8%",
@@ -689,6 +748,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Towards Transferable Targeted 3D Adversarial Attack in the Physical World",
     "year": 2024,
     "award": "",
@@ -708,6 +768,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Focus on Hiders: Exploring Hidden Threats for Enhancing Adversarial Training",
     "year": 2024,
     "award": "",
@@ -727,6 +788,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Rethinking Model Ensemble in Transfer-based Adversarial Attacks",
     "year": 2024,
     "award": "",
@@ -746,6 +808,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Embodied Active Defense: Leveraging Recurrent Feedback to Counter Adversarial Patches",
     "year": 2024,
     "award": "",
@@ -765,6 +828,8 @@ const papers = [
     }
   },
   {
+    "areas": ["safety", "robustness"],
+    "selected": true,
     "title": "How Robust is Google’s Bard to Adversarial Image Attacks?",
     "year": 2023,
     "award": "",
@@ -784,6 +849,7 @@ const papers = [
     }
   },
   {
+    "areas": ["foundations"],
     "title": "Learning Sample Difficulty from Pre-trained Models for Reliable Prediction",
     "year": 2023,
     "award": "",
@@ -803,6 +869,7 @@ const papers = [
     }
   },
   {
+    "areas": ["foundations"],
     "title": "Towards Viewpoint-Invariant Visual Recognition via Adversarial Training",
     "year": 2023,
     "award": "",
@@ -822,6 +889,7 @@ const papers = [
     }
   },
   {
+    "areas": ["foundations"],
     "title": "Root Pose Decomposition Towards Generic Non-rigid 3D Reconstruction with Monocular Videos",
     "year": 2023,
     "award": "",
@@ -841,6 +909,7 @@ const papers = [
     }
   },
   {
+    "areas": ["safety", "generative", "robustness"],
     "title": "Text-to-Image Diffusion Models can be Easily Backdoored through Multimodal Data Poisoning",
     "year": 2023,
     "award": "Oral",
@@ -860,6 +929,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "The Art of Defense: Letting Networks Fool the Attacker",
     "year": 2023,
     "award": "",
@@ -879,6 +949,8 @@ const papers = [
     }
   },
   {
+    "areas": ["foundations"],
+    "selected": true,
     "title": "GNOT: A General Neural Operator Transformer for Operator Learning",
     "year": 2023,
     "award": "",
@@ -898,6 +970,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Benchmarking Robustness of 3D Object Detection to Common Corruptions in Autonomous Driving",
     "year": 2023,
     "award": "",
@@ -917,6 +990,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Towards Effective Adversarial Textured 3D Meshes on Physical Face Recognition",
     "year": 2023,
     "award": "Highlight, Accept rate ~2.5%",
@@ -936,6 +1010,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Understanding the Robustness of 3D Object Detectors with Bird’s-Eye-View Representations in Autonomous Driving",
     "year": 2023,
     "award": "",
@@ -955,6 +1030,7 @@ const papers = [
     }
   },
   {
+    "areas": ["foundations"],
     "title": "Compacting Binary Neural Networks by Sparse Kernel Selection",
     "year": 2023,
     "award": "",
@@ -974,6 +1050,8 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
+    "selected": true,
     "title": "ViewFool: Evaluating the Robustness of Visual Recognition to Adversarial Viewpoints",
     "year": 2022,
     "award": "",
@@ -998,6 +1076,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Pre-trained Adversarial Perturbations",
     "year": 2022,
     "award": "",
@@ -1017,6 +1096,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Isometric 3D Adversarial Examples in the Physical World",
     "year": 2022,
     "award": "",
@@ -1036,6 +1116,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Kallima: A Clean-label Framework for Textual Backdoor Attacks",
     "year": 2022,
     "award": "",
@@ -1055,6 +1136,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Boosting Transferability of Targeted Adversarial Examples via Hierarchical Generative Networks",
     "year": 2022,
     "award": "",
@@ -1074,6 +1156,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "BadDet: Backdoor Attacks on Object Detection",
     "year": 2022,
     "award": "Best Paper Award",
@@ -1093,6 +1176,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Towards Generalizable Detection of Face Forgery via Self-Guided Model-Agnostic Learning",
     "year": 2022,
     "award": "",
@@ -1112,6 +1196,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "AutoDA: Automated Decision-based Iterative Adversarial Attacks",
     "year": 2022,
     "award": "",
@@ -1131,6 +1216,7 @@ const papers = [
     }
   },
   {
+    "areas": ["foundations", "robustness"],
     "title": "GSmooth: Certified Robustness against Semantic Transformations via Generalized Randomized Smoothing",
     "year": 2022,
     "award": "",
@@ -1150,6 +1236,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Two Coupled Rejection Metrics Can Tell Adversarial Examples Apart",
     "year": 2022,
     "award": "",
@@ -1169,6 +1256,7 @@ const papers = [
     }
   },
   {
+    "areas": ["foundations", "robustness"],
     "title": "Exploring Memorization in Adversarial Training",
     "year": 2022,
     "award": "",
@@ -1193,6 +1281,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Query-Efficient Black-box Adversarial Attacks Guided by a Transfer-based Prior",
     "year": 2021,
     "award": "",
@@ -1212,6 +1301,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Accumulative Poisoning Attacks on Real-time Data",
     "year": 2021,
     "award": "",
@@ -1231,6 +1321,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Black-box Detection of Backdoor Attacks with Limited Information and Data",
     "year": 2021,
     "award": "",
@@ -1263,6 +1354,7 @@ const papers = [
     }
   },
   {
+    "areas": ["generative", "robustness"],
     "title": "Towards Face Encryption by Generating Adversarial Identity Masks",
     "year": 2021,
     "award": "",
@@ -1282,6 +1374,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Improving Transferability of Adversarial Patches on Face Recognition with Generative Models",
     "year": 2021,
     "award": "",
@@ -1301,6 +1394,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Bag of Tricks for Adversarial Training",
     "year": 2021,
     "award": "",
@@ -1320,6 +1414,8 @@ const papers = [
     }
   },
   {
+    "areas": ["foundations", "robustness"],
+    "selected": true,
     "title": "Adversarial Distributional Training for Robust Deep Learning",
     "year": 2020,
     "award": "",
@@ -1348,6 +1444,7 @@ const papers = [
     }
   },
   {
+    "areas": ["foundations", "robustness"],
     "title": "Understanding and Exploring the Network with Stochastic Architectures",
     "year": 2020,
     "award": "",
@@ -1367,6 +1464,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Boosting Adversarial Training with Hypersphere Embedding",
     "year": 2020,
     "award": "",
@@ -1386,6 +1484,8 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
+    "selected": true,
     "title": "Benchmarking Adversarial Robustness on Image Classification",
     "year": 2020,
     "award": "Oral",
@@ -1418,6 +1518,7 @@ const papers = [
     }
   },
   {
+    "areas": ["foundations"],
     "title": "Rethinking Softmax Cross-Entropy Loss for Adversarial Robustness",
     "year": 2020,
     "award": "",
@@ -1437,6 +1538,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Improving Black-box Adversarial Attacks with a Transfer-based Prior",
     "year": 2019,
     "award": "",
@@ -1456,6 +1558,8 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
+    "selected": true,
     "title": "Evading Defenses to Transferable Adversarial Examples by Translation-Invariant Attacks",
     "year": 2019,
     "award": "Oral",
@@ -1488,6 +1592,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Efficient Decision-based Black-box Adversarial Attacks on Face Recognition",
     "year": 2019,
     "award": "",
@@ -1516,6 +1621,7 @@ const papers = [
     }
   },
   {
+    "areas": ["foundations", "robustness"],
     "title": "Stochastic Quantization for Learning Accurate Low-bit Deep Neural Networks",
     "year": 2019,
     "award": "",
@@ -1535,6 +1641,7 @@ const papers = [
     }
   },
   {
+    "areas": ["foundations"],
     "title": "Batch Virtual Adversarial Training for Graph Convolutional Networks",
     "year": 2019,
     "award": "",
@@ -1554,6 +1661,7 @@ const papers = [
     }
   },
   {
+    "areas": ["foundations"],
     "title": "Towards Interpretable Deep Neural Networks by Leveraging Adversarial Examples",
     "year": 2019,
     "award": "",
@@ -1574,6 +1682,7 @@ const papers = [
     "listing": true
   },
   {
+    "areas": ["foundations"],
     "title": "Composite Binary Decomposition Networks",
     "year": 2019,
     "award": "",
@@ -1593,6 +1702,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Adversarial Vision Challenge",
     "year": 2018,
     "award": "",
@@ -1612,6 +1722,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Towards Robust Detection of Adversarial Examples",
     "year": 2018,
     "award": "Spotlight",
@@ -1631,6 +1742,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Adversarial Attacks and Defences Competition",
     "year": 2018,
     "award": "",
@@ -1650,6 +1762,7 @@ const papers = [
     }
   },
   {
+    "areas": ["foundations"],
     "title": "Learning Visual Knowledge Memory Networks for Visual Question Answering",
     "year": 2018,
     "award": "",
@@ -1669,6 +1782,7 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
     "title": "Defense against Adversarial Attacks Using High-Level Representation Guided Denoiser",
     "year": 2018,
     "award": "",
@@ -1688,6 +1802,8 @@ const papers = [
     }
   },
   {
+    "areas": ["robustness"],
+    "selected": true,
     "title": "Boosting Adversarial Attacks with Momentum",
     "year": 2018,
     "award": "Spotlight",
@@ -1712,6 +1828,7 @@ const papers = [
     }
   },
   {
+    "areas": ["foundations"],
     "title": "Learning Accurate Low-Bit Deep Neural Networks with Stochastic Quantization",
     "year": 2017,
     "award": "Oral, Best Paper Nomination",
@@ -1740,6 +1857,7 @@ const papers = [
     }
   },
   {
+    "areas": ["foundations"],
     "title": "Forecast the Plausible Paths in Crowd Scenes",
     "year": 2017,
     "award": "",
@@ -1759,6 +1877,7 @@ const papers = [
     }
   },
   {
+    "areas": ["foundations"],
     "title": "Improving Interpretability of Deep Neural Networks with Semantic Information",
     "year": 2017,
     "award": "",
@@ -1787,6 +1906,7 @@ const papers = [
     }
   },
   {
+    "areas": ["foundations"],
     "title": "Efficient and Robust Semi-supervised Learning over a Sparse-Regularized Graph",
     "year": 2016,
     "award": "",
@@ -1806,6 +1926,7 @@ const papers = [
     }
   },
   {
+    "areas": ["foundations"],
     "title": "Feature Engineering and Ensemble Modeling for Paper Acceptance Rank Prediction",
     "year": 2016,
     "award": "",
@@ -1826,6 +1947,7 @@ const papers = [
     "listing": true
   },
   {
+    "areas": ["foundations"],
     "title": "Crowd Scene Understanding with Coherent Recurrent Neural Networks",
     "year": 2016,
     "award": "",
